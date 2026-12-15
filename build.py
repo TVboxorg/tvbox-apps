@@ -37,6 +37,8 @@ UI = {
                dl_btn_repo="查看仓库下载", dl_btn_official="官方下载",
                forum_btn="网盘下载（论坛）",
                forum_note="网盘链接为论坛网友分享，版本可能滞后，请优先官方下载。",
+               baidu_btn="百度网盘下载",
+               baidu_note="百度网盘为本站镜像的官方安装包（{ver}，同步于 {date}），与官方 Release 一致；新版发布后镜像可能短暂滞后。",
                src_btn="查看源码仓库",
                note="下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。",
                foot1="本站只做开源应用的目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。",
@@ -56,6 +58,8 @@ UI = {
                dl_btn_repo="Download via repository", dl_btn_official="Official download",
                forum_btn="Netdisk mirror (forum)",
                forum_note="The netdisk link is shared by forum members and may lag behind; prefer the official download.",
+               baidu_btn="Baidu Netdisk download",
+               baidu_note="Baidu Netdisk mirror of the official package ({ver}, synced {date}); it may lag briefly after a new release.",
                src_btn="Source repository",
                note="Downloads go straight to the developer's official release page; we host no binaries. Check the CPU architecture first (most TV boxes are arm64-v8a).",
                foot1="A directory of open-source apps with daily version sync. Downloads link to official releases only — we host no installers and list no pirated sources or cracked builds.",
@@ -75,6 +79,8 @@ UI = {
                dl_btn_repo="查看倉庫下載", dl_btn_official="官方下載",
                forum_btn="網盤下載（論壇）",
                forum_note="網盤連結為論壇網友分享，版本可能滯後，請優先官方下載。",
+               baidu_btn="百度網盤下載",
+               baidu_note="百度網盤為本站鏡像的官方安裝包（{ver}，同步於 {date}），與官方 Release 一致；新版發布後鏡像可能短暫滯後。",
                src_btn="查看原始碼倉庫",
                note="下載連結直達開發者官方發布頁，本站不託管安裝包。安裝前請核對架構（多數盒子為 arm64-v8a）。",
                foot1="本站只做開源應用的目錄與版本同步，下載直達開發者官方 Release，不託管任何安裝包，不收錄盜版介面與破解版。",
@@ -249,10 +255,18 @@ def build(cfg, cache):
                 dl_label = ui["dl_btn_repo"]
             else:
                 dl_label = ui["dl_btn_official"]
+            baidu_url = app.get("baidu_share_url", "")
+            if baidu_url and app.get("baidu_pwd"):
+                baidu_url += ("&" if "?" in baidu_url else "?") + "pwd=" + app["baidu_pwd"]
             forum_url = app.get("forum_thread_url", "")
-            forum_btn = (f'\n<a class="btn ghost" href="{esc(forum_url)}" rel="noopener">{esc(ui["forum_btn"])}</a>'
-                         if forum_url else "")
-            forum_note = f'<p class="note">{esc(ui["forum_note"])}</p>' if forum_url else ""
+            if baidu_url:
+                forum_btn = f'\n<a class="btn ghost" href="{esc(baidu_url)}" rel="noopener">{esc(ui["baidu_btn"])}</a>'
+                forum_note = '<p class="note">' + esc(ui["baidu_note"].format(
+                    ver=app.get("baidu_version", ""), date=app.get("baidu_synced", ""))) + "</p>"
+            else:
+                forum_btn = (f'\n<a class="btn ghost" href="{esc(forum_url)}" rel="noopener">{esc(ui["forum_btn"])}</a>'
+                             if forum_url else "")
+                forum_note = f'<p class="note">{esc(ui["forum_note"])}</p>' if forum_url else ""
             tagline, intro, install = (field(app, lang, k) for k in ("tagline", "intro", "install"))
             path = f"/app/{app['slug']}.html"
             ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],

@@ -46,7 +46,11 @@
    "install_en": "Download the stable APK (arm64-v8a for most boxes, armeabi-v7a for older ones), then sign in by scanning the code or entering it on another device.",
    "tagline_tw": "為 Android TV 而生的 YouTube 客戶端",
    "intro_tw": "SmartTube 是專為 Android TV 和電視盒子打造的 YouTube 第三方客戶端，整個介面按遙控器操作重新設計，不用在電視上模擬滑鼠點網頁版。它支援登入自己的 Google 賬號同步訂閱和歷史，播放時可以跳過片頭片尾等片段，畫質和字幕選項也比官方 TV 版更細。專案完全開源，更新節奏很快，穩定版和測試版分開發布，普通使用者裝穩定版即可。家裡盒子主要看 YouTube 的話，它基本是必裝項。注意它與 Google 無隸屬關係，賬號登入走官方授權流程。細節上它還支援倍速、畫質鎖定和兒童模式，家裡有老人小孩時可以把介面簡化。賬號同步後，手機上看到一半的影片能在電視上接著看，這是官方 TV 版一直做得不好的地方。",
-   "install_tw": "下載 stable 版 APK，盒子多數選 arm64-v8a，老盒子選 armeabi-v7a；裝好後掃碼或輸碼登入賬號。"
+   "install_tw": "下載 stable 版 APK，盒子多數選 arm64-v8a，老盒子選 armeabi-v7a；裝好後掃碼或輸碼登入賬號。",
+   "baidu_share_url": "https://pan.baidu.com/s/1cGAtMKTWjlqxuvWgG1cd3g",
+   "baidu_pwd": "hw57",
+   "baidu_version": "32.97s",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "点播",
@@ -62,7 +66,11 @@
    "install_en": "Deploy the Jellyfin server first, then install this client and sign in with your server address; choose the release APK, not the debug build.",
    "tagline_tw": "自建媒體庫的電視端官方客戶端",
    "intro_tw": "Jellyfin 是開源的自建媒體伺服器，自己在 NAS 或電腦上搭好服務端，電影、劇集、音樂就變成一個私人的流媒體庫。這個倉庫是它的 Android TV 官方客戶端，裝在盒子上登入自家伺服器，就能用海報牆瀏覽和播放，支援字幕、轉碼和多使用者。相比把檔案拷來拷去，Jellyfin 的好處是進度同步和後設資料刮削都自動完成。它適合已經有 NAS、想把本地收藏正規化管理的人；沒有伺服器的話需要先部署 Jellyfin 服務端，客戶端單獨裝是沒法用的。客戶端本身免費且無廣告，服務端也開源，整套方案沒有任何訂閱費。盒子效能一般時可以讓服務端轉碼，千兆區域網下直通播放原盤檔案也沒問題，字幕和音軌切換都在播放頁內完成。",
-   "install_tw": "先部署 Jellyfin 服務端，再裝此客戶端，輸入伺服器地址和賬號登入；下載選 release 版 APK，不要選 debug。"
+   "install_tw": "先部署 Jellyfin 服務端，再裝此客戶端，輸入伺服器地址和賬號登入；下載選 release 版 APK，不要選 debug。",
+   "baidu_share_url": "https://pan.baidu.com/s/1zjOf7G6Qrt0mBjXI6D2ZZg",
+   "baidu_pwd": "2fsg",
+   "baidu_version": "v0.20.2",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "点播",
@@ -78,7 +86,11 @@
    "install_en": "Install the official APK; on a box, pair an air mouse or Bluetooth mouse for easier control, and export subscriptions locally for backup.",
    "tagline_tw": "輕量無廣告的流媒體前端",
    "intro_tw": "NewPipe 是老牌開源流媒體前端，不依賴 Google 服務就能看 YouTube 等平臺內容，體積小、啟動快、沒有廣告。它支援後臺播放、畫中畫、訂閱本地儲存和下載，隱私上不追蹤使用者。介面是手機式設計，在盒子上用遙控器操作不如 SmartTube 順手，但配合滑鼠或飛鼠完全可用，不少人把它當盒子上的備用播放器。專案由社群長期維護，更新穩定。需要注意，部分平臺的介面變動偶爾會導致解析失敗，等官方版本修復即可，不要去下所謂的修復版。它還支援把訂閱匯出成檔案備份，換裝置不丟失。需要注意的是它沒有賬號系統，所有資料都存在本地，解除安裝前記得匯出訂閱和播放列表。",
-   "install_tw": "下載官方 APK 直接安裝；盒子上建議配飛鼠或藍芽滑鼠操作，訂閱資料可本地匯出備份。"
+   "install_tw": "下載官方 APK 直接安裝；盒子上建議配飛鼠或藍芽滑鼠操作，訂閱資料可本地匯出備份。",
+   "baidu_share_url": "https://pan.baidu.com/s/1QpaQIqcltrios2Y9jNwWkg",
+   "baidu_pwd": "olmo",
+   "baidu_version": "v0.29.3",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "直播",
@@ -142,7 +154,11 @@
    "install_en": "Download the app-default release APK for your architecture; advanced options can be adjusted through an mpv.conf configuration file.",
    "tagline_tw": "極客向的高效能播放器",
    "intro_tw": "mpv-android 是桌面端傳奇播放器 mpv 的 Android 移植，基於 libmpv，解碼能力和畫質處理在同類裡數一數二，支援各種字幕格式和外掛音軌。它的介面極簡，設定項偏極客，很多高階功能要靠配置檔案開啟，適合願意調教播放器的人。盒子上播放高位元速率本地檔案時，它的流暢度和相容性表現很好。下載時注意區分版本：普通使用者選 default 版，allstorage 是特殊許可權版本，debug 版不要裝。它對高幀率和高位元速率檔案的處理尤其穩，硬解失敗時軟解的效率也比多數播放器高。字幕渲染質量是它的一大優勢，複雜特效字幕基本能還原桌面端效果。",
-   "install_tw": "下載 app-default 對應架構的 release APK；高階設定可透過 mpv.conf 配置檔案調整。"
+   "install_tw": "下載 app-default 對應架構的 release APK；高階設定可透過 mpv.conf 配置檔案調整。",
+   "baidu_share_url": "https://pan.baidu.com/s/1y2q6kroeFBOeNvFF3DsKeA",
+   "baidu_pwd": "ft6p",
+   "baidu_version": "2026-09-17",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "工具",
@@ -158,7 +174,11 @@
    "install_en": "Install the Just.Player APK; on older systems choose the variant with the legacy suffix.",
    "tagline_tw": "基於 ExoPlayer 的簡潔播放器",
    "intro_tw": "Just Player 是基於谷歌 ExoPlayer 的開源播放器，作者的目標很剋制：只做播放這一件事，做到順手。它支援常見的影片格式、字幕、倍速和畫中畫，介面乾淨沒有廣告，體積也小。盒子上用它播本地和區域網檔案，啟動快、遙控器操作邏輯簡單，適合給家人用，不用教複雜設定。它的短板是格式相容不如 VLC 全面，冷門編碼可能播不了。兩個播放器可以共存，Just Player 日常主力，VLC 兜底疑難檔案。它還支援手勢快進和長按倍速，配飛鼠操作時很順手。專案程式碼量不大，更新節奏穩健，屬於裝上就不用再管的那類工具。",
-   "install_tw": "下載 Just.Player 的 APK 安裝即可；老系統選帶 legacy 字尾的版本。"
+   "install_tw": "下載 Just.Player 的 APK 安裝即可；老系統選帶 legacy 字尾的版本。",
+   "baidu_share_url": "https://pan.baidu.com/s/12bVO8dkzxW6z5D29yrpjiQ",
+   "baidu_pwd": "yu5h",
+   "baidu_version": "v0.220",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "工具",
@@ -175,7 +195,11 @@
    "tagline_tw": "跨平臺隔空投送，區域網傳檔案",
    "intro_tw": "LocalSend 是開源的跨平臺檔案傳輸工具，相當於安卓和電腦之間也能用的隔空投送。手機、電腦、盒子裝上它，連同一個區域網，就能互相傳送檔案和文字，不用登入賬號，不經過雲端伺服器。給盒子傳 APK、傳字幕、傳照片，用它比插 U 盤方便得多。它支援 Windows、macOS、Linux、Android 和 iOS，家裡裝置越雜越能體現價值。傳輸走區域網加密通道，速度取決於路由器，傳大檔案也穩。它還支援傳送剪貼簿文字和連結，手機上覆制的地址可以直接發到盒子。接收端可以設定自動接收或逐個確認，家裡多人共用盒子時建議開確認，避免誤傳。",
    "install_tw": "各裝置都裝 LocalSend 並連同一 Wi-Fi；盒子上下載 android 對應架構 APK。",
-   "forum_thread_url": "https://www.tvbox.org/thread-29860-1-1.html"
+   "forum_thread_url": "https://www.tvbox.org/thread-29860-1-1.html",
+   "baidu_share_url": "https://pan.baidu.com/s/1p6kGEjOUDQ0t5UVYqgViDw",
+   "baidu_pwd": "0jvx",
+   "baidu_version": "v1.19.1",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "工具",
@@ -207,7 +231,11 @@
    "install_en": "Install app-release-universal.apk; grant storage permission on first launch to manage USB drives and network shares.",
    "tagline_tw": "乾淨好用的開原始檔管理器",
    "intro_tw": "Material Files 是開原始檔管理器，介面遵循 Material Design，沒有廣告和臃腫功能。它支援本地儲存、外部 U 盤、以及 SMB、SFTP 等網路位置，還能當壓縮包檢視器和文字編輯器用。盒子上管理下載的 APK、字幕和影片檔案，它比系統自帶的檔案管理器順手，遙控器焦點移動也正常。下載時選 universal 版通用包即可，fdroid 版是給 F-Droid 渠道的。作者是中國開發者，中文支援完整。它還支援按名稱、大小、時間排序和隱藏檔案顯示，找剛下載的安裝包很快。書籤功能可以把常用目錄釘住，遙控器少按很多下。",
-   "install_tw": "下載 app-release-universal.apk 安裝；首次開啟授予儲存許可權後即可管理 U 盤和區域網共享。"
+   "install_tw": "下載 app-release-universal.apk 安裝；首次開啟授予儲存許可權後即可管理 U 盤和區域網共享。",
+   "baidu_share_url": "https://pan.baidu.com/s/1vYp3WXa17mBNBHnlXwjcPQ",
+   "baidu_pwd": "5k3d",
+   "baidu_version": "v1.7.5",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "文件",
@@ -223,7 +251,11 @@
    "install_en": "Install Syncthing on each device, exchange device IDs, and share folders with the sync direction you want; pick the APK matching the box's architecture.",
    "tagline_tw": "裝置間自動同步資料夾",
    "intro_tw": "Syncthing 是開源的去中心化檔案同步工具，裝置之間直接同步資料夾，不經過任何雲伺服器。Syncthing-Fork 是它在安卓上的活躍維護版本，裝在盒子和電腦、手機上配好同步目錄，照片、文件、字幕包就能自動保持一致。它的同步是增量的，只傳變化的部分，區域網裡速度很快。適合不想把檔案放網盤、又需要多裝置一致的人。設定時注意盒子的儲存許可權和後臺執行限制，同步目錄別選系統關鍵路徑。它支援版本保留，誤刪檔案能從同步端找回舊版本。盒子長期開機時它就是一個安靜的同步節點，功耗可以忽略，適合放字幕包和配置檔案這類小檔案自動分發。",
-   "install_tw": "各裝置裝 Syncthing 後互加裝置 ID，共享資料夾並選好同步方向；盒子選對應架構 APK。"
+   "install_tw": "各裝置裝 Syncthing 後互加裝置 ID，共享資料夾並選好同步方向；盒子選對應架構 APK。",
+   "baidu_share_url": "https://pan.baidu.com/s/1IKErlKINOPuCVTSDYS5tBg",
+   "baidu_pwd": "5ljm",
+   "baidu_version": "v2.2.0.2",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "文件",
@@ -239,7 +271,11 @@
    "install_en": "Deploy the Nextcloud server first, then sign in from the client with your server address; on the box, download the generic APK.",
    "tagline_tw": "自建雲盤的安卓客戶端",
    "intro_tw": "Nextcloud 是開源的自建雲盤方案，在自己的伺服器或 NAS 上部署服務端，檔案、照片、日曆、聯絡人就都歸自己管。這個倉庫是它的安卓客戶端，裝在盒子上可以瀏覽和播放雲盤裡的媒體檔案，也能把盒子的檔案傳回伺服器。它適合已經部署 Nextcloud 的使用者，把盒子變成家庭雲的一個終端。沒有服務端的話客戶端無法單獨使用。下載時 generic 版是通用包，gplay 版是給谷歌商店渠道的，盒子上選 generic。它還支援自動上傳照片和檔案離線收藏，盒子斷網時也能看已快取內容。服務端應用市場裡還有大量外掛，日曆、筆記、相簿都能擴充套件。",
-   "install_tw": "先部署 Nextcloud 服務端，客戶端登入伺服器地址；盒子下載 generic 版 APK。"
+   "install_tw": "先部署 Nextcloud 服務端，客戶端登入伺服器地址；盒子下載 generic 版 APK。",
+   "baidu_share_url": "https://pan.baidu.com/s/1dXKvvFzujhlo10GIn0b0lA",
+   "baidu_pwd": "6fsc",
+   "baidu_version": "35.1.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "文件",
@@ -255,7 +291,11 @@
    "install_en": "Deploy the Immich server with Docker first, then install the client and sign in; download the release APK matching the box's architecture.",
    "tagline_tw": "自建相簿，電視上看家庭照片",
    "intro_tw": "Immich 是開源的自建照片管理方案，體驗對標谷歌相簿：自動備份、人臉識別、時間線瀏覽都在自己的伺服器上完成。它的安卓客戶端裝在盒子上，登入自家 Immich 服務，就能在電視大屏上翻看家庭相簿和影片，比投屏方便。專案這兩年非常活躍，功能迭代快，但服務端部署有一定門檻，需要 Docker 環境。適合有 NAS、重視照片隱私的家庭。客戶端單獨裝沒有用，必須先有 Immich 服務端。它的人臉和場景搜尋都在本地服務端完成，照片不出家門。電視上看相簿時支援幻燈片播放，家庭聚會時開啟就是很好的氛圍屏。",
-   "install_tw": "先用 Docker 部署 Immich 服務端，再裝客戶端登入；盒子下載對應架構 release APK。"
+   "install_tw": "先用 Docker 部署 Immich 服務端，再裝客戶端登入；盒子下載對應架構 release APK。",
+   "baidu_share_url": "https://pan.baidu.com/s/1WsGvwo7iRWy9SpCwQVSFHw",
+   "baidu_pwd": "xdxg",
+   "baidu_version": "v3.4.2",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "系统",
@@ -271,7 +311,11 @@
    "install_en": "Download the GitHub universal APK or the one for your architecture; after installing, run pkg update to refresh the package sources.",
    "tagline_tw": "安卓上的 Linux 終端環境",
    "intro_tw": "Termux 是安卓上的終端模擬器和 Linux 環境，不需要 root 就能裝 Python、Node、SSH 等大量命令列工具。裝在盒子上，它可以用來跑指令碼、做網路診斷、掛輕量服務，是極客玩家的瑞士軍刀。它的包管理器和桌面 Linux 類似，軟體源維護活躍。需要注意，Termux 的 GitHub 版和應用商店版簽名不同，混裝會衝突，選定一個來源長期用。普通使用者用不上它，但想把盒子當小伺服器折騰的人離不開。它還可以裝 SSH 服務端，讓電腦遠端登入盒子維護；也能跑定時指令碼做自動備份。注意安卓的後臺限制，長期任務要給它加電池最佳化白名單。",
-   "install_tw": "下載 github 版 universal 或對應架構 APK；裝好後先 pkg update 更新軟體源。"
+   "install_tw": "下載 github 版 universal 或對應架構 APK；裝好後先 pkg update 更新軟體源。",
+   "baidu_share_url": "https://pan.baidu.com/s/1Yz4AjMF1oECYEfstsVZerg",
+   "baidu_pwd": "t766",
+   "baidu_version": "v0.118.3",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "系统",
@@ -287,7 +331,11 @@
    "install_en": "Download the client APK from f-droid.org; on first launch, let the repositories finish syncing before searching for apps.",
    "tagline_tw": "開源應用商店本尊",
    "intro_tw": "F-Droid 是最知名的開源安卓應用商店，只收錄自由開源軟體，每個應用都標註許可證和反特性（比如是否含追蹤器）。裝在盒子上，它能自動檢查和更新從它這裡裝的應用，省去逐個去 GitHub 下載的麻煩。它的軟體源以手機應用為主，電視適配的應用需要自己甄別，但作為開源應用的發現和更新渠道，它依然是首選。官方下載在 f-droid.org，GitHub 倉庫是客戶端原始碼。它每個應用頁都標註原始碼連結和構建方式，透明度是其他商店沒有的。盒子上建議開啟自動更新檢查，配合 Obtainium 分工：F-Droid 管商店應用，Obtainium 管 GitHub 應用。",
-   "install_tw": "從 f-droid.org 下載客戶端 APK 安裝；首次開啟等軟體源同步完成再搜尋應用。"
+   "install_tw": "從 f-droid.org 下載客戶端 APK 安裝；首次開啟等軟體源同步完成再搜尋應用。",
+   "baidu_share_url": "https://pan.baidu.com/s/1W3Gw6U9Wqvw6xhwVRD8FRw",
+   "baidu_pwd": "vd8s",
+   "baidu_version": "1.18.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "系统",
@@ -303,7 +351,11 @@
    "install_en": "Install the APK for your architecture, then paste an app's GitHub repository address to start tracking its updates.",
    "tagline_tw": "直接從 GitHub 追更新",
    "intro_tw": "Obtainium 解決一個很實際的問題：很多開源應用只在 GitHub 釋出，裝完之後沒人提醒更新。它讓你把應用的 GitHub 倉庫地址加進去，之後自動檢查新版並一鍵下載安裝，相當於給 GitHub 應用補上了應用商店的更新機制。盒子上裝的 SmartTube、LocalSend 等都能用它統一追更新。它還支援 F-Droid、GitLab 等多個來源。介面是手機式設計，盒子上配飛鼠操作更順。下載選對應架構的 release 包。它支援批次匯入應用列表，換盒子時一份配置就能把追蹤清單搬過去。更新檢查頻率可調，建議設為每天一次，既及時又不打擾。",
-   "install_tw": "下載對應架構 APK 安裝，新增應用時貼上其 GitHub 倉庫地址即可追蹤更新。"
+   "install_tw": "下載對應架構 APK 安裝，新增應用時貼上其 GitHub 倉庫地址即可追蹤更新。",
+   "baidu_share_url": "https://pan.baidu.com/s/1h3g_0op8adMQezzQvP_uqg",
+   "baidu_pwd": "u4eh",
+   "baidu_version": "v1.7.5",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "系统",
@@ -319,7 +371,11 @@
    "install_en": "Install app-release.apk; after the first repository sync you can search for and install open-source apps.",
    "tagline_tw": "更清爽的 F-Droid 客戶端",
    "intro_tw": "Droid-ify 是 F-Droid 的第三方客戶端，介面比官方客戶端更現代清爽，搜尋和瀏覽體驗更好，同樣只從 F-Droid 軟體源獲取開源應用。它支援新增自定義軟體源、自動更新檢查和應用詳情檢視。盒子上如果覺得官方 F-Droid 客戶端老氣，可以換它，應用資料和來源是一致的。專案完全開源，更新穩定。注意它和官方客戶端裝的是同一個軟體源的應用，更新管理二選一即可，別兩個同時管同一批應用。它還支援深色模式和應用分享，介面在電視大屏上放大後依然清晰。軟體源同步速度比官方客戶端快一些，弱網環境下體驗差別明顯。",
-   "install_tw": "下載 app-release.apk 安裝，首次同步軟體源後即可搜尋安裝開源應用。"
+   "install_tw": "下載 app-release.apk 安裝，首次同步軟體源後即可搜尋安裝開源應用。",
+   "baidu_share_url": "https://pan.baidu.com/s/1i3G93mDv3Du1LIAV0xjuDw",
+   "baidu_pwd": "hfpi",
+   "baidu_version": "v0.7.8",
+   "baidu_synced": "2026-12-16"
   },
   {
    "name": "Findroid",
@@ -335,7 +391,11 @@
    "install_en": "Deploy a Jellyfin server first, then install the APK and sign in with the server address; note the minimum server version it requires.",
    "tagline_tw": "原生介面的第三方 Jellyfin 客戶端",
    "intro_tw": "Findroid 是第三方 Jellyfin 安卓客戶端，介面用原生方式重做，海報牆、劇集列表和播放頁都比套網頁的官方移動版更利落。它需要先有一臺 Jellyfin 服務端，登入自家伺服器後就能瀏覽電影和劇集，觀看進度會同步回服務端，手機上看一半，盒子上能接著看。專案還處在較早階段，作者自己也提醒會有 bug，適合願意嚐鮮、想給盒子換個清爽介面的 Jellyfin 使用者；追求穩妥的人繼續用官方 Android TV 客戶端更省心。它不提供任何內容，片庫完全來自你自己的伺服器。下載認準官方倉庫的 Release，第三方打包站不要碰，免得裝到被改過的版本。",
-   "install_tw": "先部署 Jellyfin 服務端，再下載 APK 安裝，填伺服器地址登入；注意它對服務端版本有最低要求。"
+   "install_tw": "先部署 Jellyfin 服務端，再下載 APK 安裝，填伺服器地址登入；注意它對服務端版本有最低要求。",
+   "baidu_share_url": "https://pan.baidu.com/s/1Gmgc_PeuoQrtWfDTAwnAxw",
+   "baidu_pwd": "ckp3",
+   "baidu_version": "v1.2.1",
+   "baidu_synced": "2026-12-16"
   },
   {
    "name": "Nova Video Player",
@@ -368,7 +428,11 @@
    "tagline_tw": "基於 Media3 的現代安卓播放器",
    "intro_tw": "Next Player 是用 Kotlin 寫的安卓原生播放器，底層基於谷歌的 Media3，介面是乾淨的 Material 風格，沒有廣告，許可權也剋制。它支援本地和網路播放、字幕與音軌切換、畫中畫和後臺播放，日常播盒子裡的檔案完全夠用。專案仍在開發中，作者明說會有 bug，更新倒是很勤。適合想要一個現代、輕快播放器的人，尤其是不喜歡老式介面、又用不上 VLC 那麼多冷門格式支援的場景。冷門編碼和複雜特效字幕不是它的強項，遇到播不了的檔案，換 mpv 系播放器兜底。下載只認官方倉庫，簽名指紋在專案頁有公示，可自行核對。",
    "install_tw": "從官方 Release 下載對應架構 APK，盒子多選 arm64-v8a 或 universal 通用包。",
-   "forum_thread_url": "https://www.tvbox.org/thread-28783-1-1.html"
+   "forum_thread_url": "https://www.tvbox.org/thread-28783-1-1.html",
+   "baidu_share_url": "https://pan.baidu.com/s/1AxAHXezEEW98tsw_xKHrQQ",
+   "baidu_pwd": "16qp",
+   "baidu_version": "v0.21.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "name": "mpvKt",
@@ -400,7 +464,11 @@
    "install_en": "Install the official release APK and pair an air mouse on the box; use the stable build rather than nightly ones.",
    "tagline_tw": "不依賴谷歌服務的 YouTube 前端",
    "intro_tw": "LibreTube 是安卓上的 YouTube 第三方前端，不需要谷歌服務和賬號就能看影片，訂閱、播放列表都存在本地，還支援後臺播放、畫中畫和下載。它內建了跳過贊助片段等社群功能，隱私上儘量不讓谷歌追蹤你。介面是手機式設計，在盒子上用遙控器操作不算順手，配飛鼠或藍芽滑鼠體驗會好很多，定位更像是盒子上的備用觀看渠道，或者手機和平板的主力。它與 Google 沒有隸屬關係，介面變動時偶爾會解析失敗，等官方更新修復即可，千萬別去下所謂的修復版。訂閱資料記得定期匯出備份，換裝置時能直接匯入。盒子上建議把它和 SmartTube 搭配，一個主力一個備用。",
-   "install_tw": "下載官方 Release 的 APK 安裝，盒子上建議配飛鼠；裝穩定版，別裝 nightly 每日構建。"
+   "install_tw": "下載官方 Release 的 APK 安裝，盒子上建議配飛鼠；裝穩定版，別裝 nightly 每日構建。",
+   "baidu_share_url": "https://pan.baidu.com/s/1euEPj6Eju-8_I8eT8HSJBA",
+   "baidu_pwd": "o8up",
+   "baidu_version": "v32.1",
+   "baidu_synced": "2026-12-16"
   },
   {
    "name": "PipePipe",
@@ -784,7 +852,11 @@
    "install_en": "Install the APK, paste a video link, then choose quality and format to save it locally.",
    "tagline_tw": "基於 yt-dlp 的影片下載器",
    "intro_tw": "Seal 是安卓上口碑很好的開源下載器，核心是著名的 yt-dlp，支援把許多影片站點的公開內容下載到本地，選清晰度、只要音訊、嵌入字幕這些選項都齊全。裝在盒子上或手機上，把想留存的講座、公開課、自己上傳的影片存下來離線看，不受網路波動影響。介面是 Material You 風格，操作直觀，下載模板可以儲存常用引數。請只下載自己有權儲存的內容，遵守各站點條款。站點介面變動時解析可能暫時失敗，等作者更新即可，別去裝來路不明的修復版。它還支援從分享選單直接接收連結，在其他應用裡看到影片順手就能存。用起來很順手。",
-   "install_tw": "下載 APK 安裝，貼上影片連結後選擇清晰度與格式下載到本地。"
+   "install_tw": "下載 APK 安裝，貼上影片連結後選擇清晰度與格式下載到本地。",
+   "baidu_share_url": "https://pan.baidu.com/s/1EiTpiDLxOhIeT5ijP4KLGQ",
+   "baidu_pwd": "8vyp",
+   "baidu_version": "v1.13.1",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "工具",
@@ -816,7 +888,11 @@
    "install_en": "Download the build for your platform; on the box use the Android version, then paste a link or import a torrent.",
    "tagline_tw": "支援多協議的現代下載器",
    "intro_tw": "Gopeed 是國產開源下載器，介面現代，支援 HTTP、磁力連結、種子等多種協議，還能透過擴充套件處理更多站點。它有 Windows、macOS、Linux 和安卓版本，裝在盒子上可以接管大檔案下載，斷點續傳和限速都支援。下載好的影片直接用盒子播放器開啟，不用在電腦和電視之間倒騰。它適合需要一個全能下載工具、又不想用臃腫商業軟體的人。種子與磁力只用於下載自己有權獲取的內容。盒子儲存空間有限，大檔案建議下載到外接硬碟，並留意散熱與長期寫入的穩定性。任務列表清晰，速度和剩餘時間一目瞭然，家人也能看懂進度。",
-   "install_tw": "下載對應平臺安裝包；盒子選安卓版，裝好後貼上連結或匯入種子。"
+   "install_tw": "下載對應平臺安裝包；盒子選安卓版，裝好後貼上連結或匯入種子。",
+   "baidu_share_url": "https://pan.baidu.com/s/1RaPPO2ynOMjTbyIW5MPoJg",
+   "baidu_pwd": "7n2a",
+   "baidu_version": "v2.0.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "工具",
@@ -832,7 +908,11 @@
    "install_en": "Download the build for your platform; on Android, set it as the handler for browser downloads after installing.",
    "tagline_tw": "輕量快速的開源下載管理器",
    "intro_tw": "AB Download Manager 是一款開源下載管理器，主打多執行緒加速和斷點續傳，介面乾淨沒有廣告。它支援瀏覽器整合，點下載連結就能自動接管，佇列、限速、分類儲存這些下載管理的基本功都齊全。裝在盒子上下載大體積安裝包或公開資料時，多執行緒能把家裡寬頻跑滿，比瀏覽器自帶下載穩得多。它適合經常下大檔案、受夠了商業下載軟體彈窗的人。注意多執行緒對部分伺服器不友好，遇到下載異常可以降低執行緒數。下載來源請認準官方，檔案下完先核對大小再安裝使用。下載分類能按檔案型別自動歸檔，安裝包和影片不會混在一起。這點很實用。",
-   "install_tw": "下載對應平臺版本；安卓版裝好後可設為瀏覽器下載的接管工具。"
+   "install_tw": "下載對應平臺版本；安卓版裝好後可設為瀏覽器下載的接管工具。",
+   "baidu_share_url": "https://pan.baidu.com/s/1eW3ryQvZpVOeOkw0CIb_vQ",
+   "baidu_pwd": "0xc6",
+   "baidu_version": "v1.12.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "工具",
@@ -1008,7 +1088,11 @@
    "install_en": "Download the APK from the official releases and grant media permission to browse photos and videos on the box.",
    "tagline_tw": "支援動圖與影片的開源相簿",
    "intro_tw": "Aves 是開源相簿裡口碑很好的一個，照片、影片、動圖都能看，時間線和相簿檢視切換流暢，放大檢視細節時也不卡。它支援檢視圖片的拍攝資訊和位置資料，按格式、大小篩選媒體檔案，整理盒子裡的截圖和家庭照片很方便。專案用 BSD-3-Clause 許可證，更新非常頻繁，問題修復快。盒子上插 U 盤看照片時，用它比系統相簿順手，遙控器翻頁和縮放都正常。它還能把圖片設為桌布、批次分享和刪除，日常相簿該做的事基本齊全。需要注意它主要管理本地媒體，沒有云備份功能，照片的長期儲存還是要靠 NAS 或網盤，Aves 負責的是在電視大屏上好看好找。",
-   "install_tw": "從官方 Release 下載 APK 安裝，授予媒體許可權後即可瀏覽盒子裡的照片和影片。"
+   "install_tw": "從官方 Release 下載 APK 安裝，授予媒體許可權後即可瀏覽盒子裡的照片和影片。",
+   "baidu_share_url": "https://pan.baidu.com/s/10zDuNLueJhJwgnPKZtDV6g",
+   "baidu_pwd": "rtcd",
+   "baidu_version": "v1.15.14",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "文件",
@@ -1024,7 +1108,11 @@
    "install_en": "Download the APK whose name starts with photos from the official releases, sign in, and enable automatic backup.",
    "tagline_tw": "端到端加密的開源雲相簿",
    "intro_tw": "Ente Photos 是主打隱私的雲相簿，照片上傳前就在裝置上加密，服務商也看不到內容，這一點和主流網盤相簿完全不同。它的客戶端和服務端都開源，服務端採用 AGPL 許可證，不放心官方雲的話可以自己部署。裝在盒子上登入賬號，就能在電視上翻看手機備份過來的家庭照片和影片，時間線、相簿、搜尋都有。免費額度有限，照片多的家庭可能需要付費擴容，或者走自建路線。下載時注意倉庫裡有多個產品的釋出包，選 photos 開頭的那個。盒子端更適合當觀看終端，備份主力還是手機；家裡老人想在電視上看孫輩照片，開啟它比投屏穩定得多，也不用每次都連手機。",
-   "install_tw": "從官方 Release 下載 photos 開頭的 APK 安裝，註冊或登入賬號後開啟自動備份。"
+   "install_tw": "從官方 Release 下載 photos 開頭的 APK 安裝，註冊或登入賬號後開啟自動備份。",
+   "baidu_share_url": "https://pan.baidu.com/s/1UWAuevmXO4Zkl0Ka8sbFtw",
+   "baidu_pwd": "64y9",
+   "baidu_version": "photos-v1.3.72",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "文件",
@@ -1136,7 +1224,11 @@
    "install_en": "Download the APK from the official releases, start the service via wireless debugging or computer ADB, then authorise other apps to use it.",
    "tagline_tw": "免 root 呼叫系統級介面",
    "intro_tw": "Shizuku 是安卓玩機圈的基礎設施：它透過 ADB 或無線除錯啟動一個服務，讓普通應用能呼叫原本需要 root 才能用的系統介面，比如管理應用許可權、凍結軟體、讀取更完整的系統資訊。很多系統工具都依賴它工作，裝一次，多個應用受益。專案採用 Apache-2.0 許可證，作者是知名的安卓開發者。盒子上用它之前要先開啟開發者選項的無線除錯，配對一次即可，重啟後需要重新啟動服務，這是它的使用成本。需要說明的是，它的正式版釋出間隔較長，近一年多沒有新版，但功能本身穩定，盒子系統版本變化不大時照常可用。只從官方倉庫下載，第三方打包的所謂增強版不要碰，系統級工具的來源必須乾淨。",
-   "install_tw": "從官方 Release 下載 APK，盒子上透過無線除錯或電腦 ADB 啟動服務後即可授權其他應用使用。"
+   "install_tw": "從官方 Release 下載 APK，盒子上透過無線除錯或電腦 ADB 啟動服務後即可授權其他應用使用。",
+   "baidu_share_url": "https://pan.baidu.com/s/1QO-0Y9q1_vpPcgl1SWqfRg",
+   "baidu_pwd": "6vgq",
+   "baidu_version": "v13.6.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "系统",
@@ -1472,7 +1564,11 @@
    "install_en": "Download the Magisk APK from the official Releases page (not app-debug); unlock the bootloader and back up the stock boot image before flashing.",
    "tagline_tw": "最主流的 systemless Root 方案",
    "intro_tw": "Magisk 是安卓上最主流的 Root 方案，核心思路是 systemless：不直接改系統分割槽，而是修補 boot 映象，在啟動時掛載自己的模組，解除安裝後能相對乾淨地還原。它提供 Root 授權管理、模組系統和隱藏 Root 痕跡的工具，盒子想刪預裝、改系統設定、裝需要 Root 的工具，基本繞不開它。風險也要講透：解鎖載入程式通常會清除資料，刷錯映象可能開不了機，操作前必須備份原廠韌體並確認機型方法。普通看電視的使用者完全用不上 Root，不要為了好奇去刷。專案以 GPL 協議開源並持續更新，下載只認官方倉庫，所謂一鍵 Root 工具站打包的版本千萬別碰。",
-   "install_tw": "下載官方 Release 的 Magisk APK（不要選 app-debug）；刷入前務必解鎖載入程式並備份原廠 boot 映象。"
+   "install_tw": "下載官方 Release 的 Magisk APK（不要選 app-debug）；刷入前務必解鎖載入程式並備份原廠 boot 映象。",
+   "baidu_share_url": "https://pan.baidu.com/s/1Y4blamoP0HdXKZ_HoWruQA",
+   "baidu_pwd": "c15m",
+   "baidu_version": "v31.1",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "系统",
@@ -1488,7 +1584,11 @@
    "install_en": "Download the manager APK from the official Releases page; flashing needs an image matching your kernel, so confirm GKI compatibility and back up first.",
    "tagline_tw": "核心級 Root 方案",
    "intro_tw": "KernelSU 是把 Root 能力做進核心的方案，和 Magisk 修補 boot 映象的路線不同，它在核心層管理授權，隱藏性和效能表現有自己的優勢，同樣支援模組系統。它對裝置條件要求更明確：主要面向支援 GKI 通用核心的較新裝置，老盒子、廠商魔改核心的裝置往往刷不了，動手前先查清自己的核心版本和相容情況。刷機風險和所有 Root 方案一樣，解鎖清資料、映象不對可能變磚，備份原廠韌體是底線。已經在用 Magisk 且穩定的人沒有遷移的必要；新裝置選方案時，KernelSU 值得和 Magisk 一起比較。專案以 GPL 協議開源，管理器和核心映象都只從官方倉庫下載。",
-   "install_tw": "下載官方 Release 的管理器 APK；實際刷入需要與裝置核心匹配的映象，動手前先確認 GKI 相容情況並備份。"
+   "install_tw": "下載官方 Release 的管理器 APK；實際刷入需要與裝置核心匹配的映象，動手前先確認 GKI 相容情況並備份。",
+   "baidu_share_url": "https://pan.baidu.com/s/18ScS_GUe7C0KxyqEj2qpcQ",
+   "baidu_pwd": "hudq",
+   "baidu_version": "v3.3.2",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "系统",
@@ -1585,7 +1685,11 @@
    "install_en": "Download the koreader-android-arm64 package from the official Releases page (arm for old boxes), then open ebooks from the file browser.",
    "tagline_tw": "硬核的開源電子書閱讀器",
    "intro_tw": "KOReader 是開源電子書閱讀器，起家於 Kindle、Kobo 等墨水屏裝置，安卓版同樣完整：PDF、EPUB、DjVu、FB2 等格式都支援，PDF 重排、雙欄裁切、詞典查詢、閱讀進度統計這些硬核功能一應俱全。盒子接大電視看 PDF 文件、掃描版書籍時，它的排版控制比多數閱讀應用細得多，遙控器翻頁也順手。介面偏極客，選單層級多，第一次用需要適應；純看網路小說的話它並不對口，它強在本地檔案。專案以 AGPL 協議開源，更新非常勤，官方 Release 按架構分包，多數盒子下 arm64 版。它還支援透過 OPDS 連線自建書庫，家裡有 NAS 的人可以把書庫搬到電視上。",
-   "install_tw": "下載官方 Release 的 koreader-android-arm64 包（老盒子選 arm 版）；裝好後在檔案瀏覽器裡開啟電子書即可。"
+   "install_tw": "下載官方 Release 的 koreader-android-arm64 包（老盒子選 arm 版）；裝好後在檔案瀏覽器裡開啟電子書即可。",
+   "baidu_share_url": "https://pan.baidu.com/s/1uMTF2eGFwP29kk3ZHo9R0A",
+   "baidu_pwd": "i6rs",
+   "baidu_version": "v2026.07.1",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "工具",
@@ -1601,7 +1705,11 @@
    "install_en": "Download the APK for your architecture from the official Releases page (arm64-v8a for most boxes); judge the legality of content-source extensions yourself.",
    "tagline_tw": "開源漫畫閱讀器，Tachiyomi 繼任者",
    "intro_tw": "Mihon 是 Tachiyomi 的繼任者，開源漫畫閱讀器，書架管理、閱讀器體驗和更新提醒都做得很成熟：雙頁、長條、右到左翻頁等漫畫閱讀模式齊全，還能同步閱讀進度到外部服務。裝在盒子上，大屏看漫畫的沉浸感是手機給不了的，遙控器翻頁也夠用，配飛鼠選章節更方便。它本身不內建漫畫內容，內容靠擴充套件接入來源，擴充套件和來源的合法性請使用者自行甄別，本站只推薦閱讀自己有權訪問的內容，也可以直接匯入本地漫畫檔案看。專案以 Apache 協議開源，官方 Release 提供多個架構包和 foss 版，普通使用者下 arm64 版即可，更新前記得備份書架資料。",
-   "install_tw": "下載官方 Release 對應架構的 APK（多數盒子選 arm64-v8a）；內容來源擴充套件請自行甄別合法性。"
+   "install_tw": "下載官方 Release 對應架構的 APK（多數盒子選 arm64-v8a）；內容來源擴充套件請自行甄別合法性。",
+   "baidu_share_url": "https://pan.baidu.com/s/1xDCmYAuBKay0Abd8F_sWLw",
+   "baidu_pwd": "3xxf",
+   "baidu_version": "v0.21.3",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "pegasus-frontend",
@@ -1857,7 +1965,11 @@
    "install_en": "Download the APK for your architecture from the official releases; pair an air mouse on the box and export playlist backups regularly.",
    "tagline_tw": "YouTube Music 的開源第三方客戶端",
    "intro_tw": "Metrolist 是 InnerTune 的活躍後繼分支，一個開源的 YouTube Music 第三方客戶端：不用谷歌服務就能搜歌、建歌單、後臺播放，介面是現代的 Material 風格。它在盒子上屬於手機式介面，遙控器操作不算順手，配飛鼠會好很多，定位更像是把電視當大屏音樂播放器，歌詞和封面在大屏上確實好看。支援本地歌單、下載和歌詞顯示，更新非常勤。需要知道的是，它與 Google 沒有隸屬關係，介面變動時偶爾會解析失敗，等官方版本修復即可，別下所謂修復版。下載認準官方倉庫 Release。家裡主要聽 YouTube Music 的人，它是目前開源選擇裡維護最穩的一個。",
-   "install_tw": "從官方 Release 下載對應架構 APK；盒子上建議配飛鼠操作，歌單資料記得定期匯出備份。"
+   "install_tw": "從官方 Release 下載對應架構 APK；盒子上建議配飛鼠操作，歌單資料記得定期匯出備份。",
+   "baidu_share_url": "https://pan.baidu.com/s/1In6c9QuesG7Hylu7zsok6A",
+   "baidu_pwd": "sp2f",
+   "baidu_version": "v14.1.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "gramophone",
@@ -2017,7 +2129,11 @@
    "install_en": "Download the build for your platform from official releases; on a box take the Android APK and sign in by scanning with your own Bilibili account.",
    "tagline_tw": "跨平臺的第三方嗶哩嗶哩客戶端",
    "intro_tw": "PiliPlus 是用 Flutter 寫的第三方嗶哩嗶哩客戶端，安卓、iOS、Windows、Linux 都能跑，更新勤得不像個人專案。它把官方應用裡臃腫的推薦和廣告都砍掉，留下看影片、追番、看直播、刷動態這些正事，彈幕、倍速、畫質選擇也齊全。盒子上裝它，主要是圖個清爽：介面雖然是手機和平板式的佈局，配飛鼠操作完全夠用，投到大屏看番劇和紀錄片很舒服。它與嗶哩嗶哩沒有隸屬關係，內容和賬號權益都來自官方介面，會員該開還得開。下載只認官方倉庫，第三方打包站的所謂去廣告版別碰。介面變動時偶爾會出小毛病，跟隨官方版本更新即可。",
-   "install_tw": "從官方 Release 下載對應平臺安裝包，盒子選 Android 版 APK；登入用自己的嗶哩嗶哩賬號掃碼。"
+   "install_tw": "從官方 Release 下載對應平臺安裝包，盒子選 Android 版 APK；登入用自己的嗶哩嗶哩賬號掃碼。",
+   "baidu_share_url": "https://pan.baidu.com/s/1jNEn-GIP21pqeDYBxDgvzA",
+   "baidu_pwd": "occv",
+   "baidu_version": "2.2.1",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "bilipai",
@@ -2049,7 +2165,11 @@
    "install_en": "Download the build for your platform from official releases, and only import rules for sources you are entitled to use.",
    "tagline_tw": "自定義規則的番劇採集與彈幕播放器",
    "intro_tw": "Kazumi 是基於自定義規則的番劇應用，用 XPath 規則去採集和播放你指定的站點，後設資料來自 Bangumi，彈幕接的是彈彈play，還支援實時超解析度。它的定位更像一個可程式設計的播放器外殼：規則怎麼寫、源從哪來，完全由使用者決定，本站不提供也不推薦任何盜版資源規則，只應接入自己有權觀看的來源。拋開內容來源不談，它的產品完成度很高，追番列表、歷史、下載、DLNA 投屏都齊全，安卓和桌面端都有。盒子上配飛鼠看番，彈幕和超分對老番畫質有肉眼可見的幫助。規則失效是常態，站點改版就得更新規則，這點要有心理準備。下載認準官方倉庫。",
-   "install_tw": "從官方 Release 下載對應平臺安裝包；規則只匯入自己有權使用的來源。"
+   "install_tw": "從官方 Release 下載對應平臺安裝包；規則只匯入自己有權使用的來源。",
+   "baidu_share_url": "https://pan.baidu.com/s/1VxcxIsGCrUBbptYRi6FvRg",
+   "baidu_pwd": "0nyy",
+   "baidu_version": "2.5.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "animeko",
@@ -2417,7 +2537,11 @@
    "install_en": "Download the build for each device from the official releases; on the box use the Android APK, enable the accessibility permission on the controlled side, then share its ID and password.",
    "tagline_tw": "可自建伺服器的開源遠端桌面",
    "intro_tw": "RustDesk 是開源遠端桌面，定位就是替代 TeamViewer 和 AnyDesk：電腦、手機、盒子裝上它，輸入對方的 ID 和密碼就能遠端看屏和操作，不用註冊賬號。家裡老人盒子出問題，你在自己電腦上就能接管排查，不必影片指揮按遙控器。它支援 Windows、macOS、Linux、Android 和 iOS，檔案傳輸、剪貼簿同步都有。預設走官方中繼伺服器，介意的話可以自己在 NAS 或雲伺服器上搭中繼，資料全程加密。專案用 AGPL-3.0 許可證，更新非常勤。提醒一句，遠端控制許可權很大，密碼別設太簡單，也不要把 ID 隨手發給陌生人，謹防冒充客服的詐騙。",
-   "install_tw": "各裝置從官方 Release 下載對應版本；盒子選安卓 APK，被控端開啟無障礙等許可權後把 ID 和密碼告訴控制端。"
+   "install_tw": "各裝置從官方 Release 下載對應版本；盒子選安卓 APK，被控端開啟無障礙等許可權後把 ID 和密碼告訴控制端。",
+   "baidu_share_url": "https://pan.baidu.com/s/1YYJeAfu7bf2qP59xTLyC8Q",
+   "baidu_pwd": "ihc5",
+   "baidu_version": "1.5.5",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "avnc",
