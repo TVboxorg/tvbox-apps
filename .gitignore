@@ -5,3 +5,4 @@ __pycache__/
 sync.log
 .DS_Store
 expand/
+build.py.bak

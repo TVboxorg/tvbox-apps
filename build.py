@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""TVBox 开源应用目录：同步 GitHub 数据并生成静态站。
+"""TVBox 开源应用目录：同步 GitHub 数据并生成三语静态站（简体 / 英文 / 繁体）。
 
 用法:
   python3 build.py            # 用 data/cache.json 生成 dist/
   python3 build.py --sync     # 先从 GitHub API 同步版本/Star/许可证，再生成
 环境变量 GITHUB_TOKEN 可选；无 token 时匿名限流 60 次/小时。
-应用扩到 100 个后每轮只同步最久未同步的 SYNC_LIMIT 个（默认 25，
-约 50 次请求），其余保留缓存，数日轮完一圈。同步失败保留旧缓存。
+200 个应用每轮只同步最久未同步的 SYNC_LIMIT 个（默认 50，约 100 次请求，
+匿名额度下可能中途限流，失败保留旧缓存、已同步的不回滚），4 天轮完一圈。
+繁体字段（*_tw）由 OpenCC s2twp 预转换存入 apps.json，构建本身零依赖。
 """
 import argparse, html, json, os, shutil, sys, urllib.request, urllib.error
 from datetime import date
@@ -14,6 +15,66 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
+
+LANGS = {
+    "zh": {"prefix": "", "html_lang": "zh-CN", "meta_lang": "zh-CN"},
+    "en": {"prefix": "/en", "html_lang": "en", "meta_lang": "en"},
+    "tw": {"prefix": "/tw", "html_lang": "zh-TW", "meta_lang": "zh-TW"},
+}
+CAT_EN = {"点播": "Video", "直播": "Live TV", "电视游戏": "TV Games", "音乐电台": "Music & Radio",
+          "学习与健康": "Learning & Health", "工具": "Tools", "文件": "Files", "系统": "System"}
+CAT_TW = {"点播": "點播", "直播": "直播", "电视游戏": "電視遊戲", "音乐电台": "音樂電台",
+          "学习与健康": "學習與健康", "工具": "工具", "文件": "檔案", "系统": "系統"}
+UI = {
+    "zh": dict(logo_span="开源应用", nav_dir="应用目录", nav_forum="社区论坛", nav_tut="知识教程",
+               nav_gh="GitHub 开源", h1="电视盒子开源应用目录",
+               hero="为 TVBox 与 Android TV 精选 {n} 个正版开源应用：中文介绍、版本每日同步、下载直达开发者官方 Release。只收录应用本身，不碰盗版接口与破解版。",
+               search_ph="搜索应用，如 SmartTube、文件、投屏", all="全部", more="加载更多应用",
+               more_left="加载更多应用（还剩 {n} 个）", empty="没有匹配的应用，换个关键词试试。",
+               see_dl="见官方下载", icon_alt="{name} 图标", banner_alt="{name} GitHub 仓库预览图",
+               crumb_dir="应用目录", version="版本", updated="更新", license="开源许可证",
+               about="这个应用怎么样", install="安装要点", dl_btn="官方下载（GitHub Release）",
+               src_btn="查看源码仓库",
+               note="下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。",
+               foot1="本站只做开源应用的目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。",
+               foot2="TVBox.org 电视盒子开源官网", foot3="应用数据来自 GitHub API，每日同步 · 目录代码开源（MIT）",
+               site_name="TVBox 开源应用",
+               title_home="TVBox 开源应用 - 电视盒子与 Android TV 开源应用目录",
+               desc_home="为电视盒子与 Android TV 精选的开源应用目录：中文介绍、版本同步、下载直达开发者官方 Release。",
+               not_found="页面不存在", back="回应用目录"),
+    "en": dict(logo_span="Open-Source Apps", nav_dir="App Directory", nav_forum="Forum", nav_tut="Tutorials",
+               nav_gh="GitHub", h1="Open-Source Apps for TV Boxes & Android TV",
+               hero="{n} hand-picked open-source apps for TVBox and Android TV: English write-ups, versions synced daily, downloads straight from each developer's official GitHub release. Apps only — no pirated sources, no cracked builds.",
+               search_ph="Search apps, e.g. SmartTube, files, casting", all="All", more="Load more apps",
+               more_left="Load more apps ({n} left)", empty="No matching apps. Try another keyword.",
+               see_dl="See official download", icon_alt="{name} icon", banner_alt="{name} GitHub repository preview",
+               crumb_dir="App Directory", version="Version", updated="Updated", license="Open-source license",
+               about="What it's like", install="Install notes", dl_btn="Official download (GitHub Release)",
+               src_btn="Source repository",
+               note="Downloads go straight to the developer's official release page; we host no binaries. Check the CPU architecture first (most TV boxes are arm64-v8a).",
+               foot1="A directory of open-source apps with daily version sync. Downloads link to official releases only — we host no installers and list no pirated sources or cracked builds.",
+               foot2="TVBox.org — the TV box open-source home", foot3="App data from the GitHub API, synced daily · Directory code is open source (MIT)",
+               site_name="TVBox Open-Source Apps",
+               title_home="TVBox Open-Source Apps — App Directory for TV Boxes & Android TV",
+               desc_home="Hand-picked open-source apps for TV boxes and Android TV: English write-ups, daily version sync, downloads straight from official GitHub releases.",
+               not_found="Page not found", back="Back to the directory"),
+    "tw": dict(logo_span="開源應用", nav_dir="應用目錄", nav_forum="社區論壇", nav_tut="知識教程",
+               nav_gh="GitHub 開源", h1="電視盒子開源應用目錄",
+               hero="為 TVBox 與 Android TV 精選 {n} 個正版開源應用：繁體介紹、版本每日同步、下載直達開發者官方 Release。只收錄應用本身，不碰盜版介面與破解版。",
+               search_ph="搜尋應用，如 SmartTube、檔案、投屏", all="全部", more="載入更多應用",
+               more_left="載入更多應用（還剩 {n} 個）", empty="沒有符合的應用，換個關鍵字試試。",
+               see_dl="見官方下載", icon_alt="{name} 圖示", banner_alt="{name} GitHub 倉庫預覽圖",
+               crumb_dir="應用目錄", version="版本", updated="更新", license="開源授權",
+               about="這個應用怎麼樣", install="安裝要點", dl_btn="官方下載（GitHub Release）",
+               src_btn="查看原始碼倉庫",
+               note="下載連結直達開發者官方發布頁，本站不託管安裝包。安裝前請核對架構（多數盒子為 arm64-v8a）。",
+               foot1="本站只做開源應用的目錄與版本同步，下載直達開發者官方 Release，不託管任何安裝包，不收錄盜版介面與破解版。",
+               foot2="TVBox.org 電視盒子開源官網", foot3="應用資料來自 GitHub API，每日同步 · 目錄程式碼開源（MIT）",
+               site_name="TVBox 開源應用",
+               title_home="TVBox 開源應用 - 電視盒子與 Android TV 開源應用目錄",
+               desc_home="為電視盒子與 Android TV 精選的開源應用目錄：繁體介紹、版本同步、下載直達開發者官方 Release。",
+               not_found="頁面不存在", back="回應用目錄"),
+}
 
 def load_json(p, default):
     try:
@@ -31,7 +92,7 @@ def gh(path):
         return json.load(r)
 
 def sync(apps, cache):
-    limit = int(os.environ.get("SYNC_LIMIT", "25"))
+    limit = int(os.environ.get("SYNC_LIMIT", "50"))
     queue = sorted(apps, key=lambda a: cache.get(a["slug"], {}).get("synced_at", ""))
     if len(queue) > limit:
         print(f"[sync] {len(apps)} apps, this run syncs {limit} oldest")
@@ -53,13 +114,12 @@ def sync(apps, cache):
             entry["updated"] = (rel.get("published_at") or "")[:10] or entry.get("updated", "")
             entry["release_url"] = rel.get("html_url", "")
         except urllib.error.HTTPError as e:
-            if e.code == 404:  # 无正式 Release，保留配置里的官方下载地址
+            if e.code == 404:
                 entry.setdefault("version", "")
             else:
                 print(f"[sync] {repo} release failed: {e}", file=sys.stderr)
         except Exception as e:
             print(f"[sync] {repo} release failed: {e}", file=sys.stderr)
-        # 图标与仓库预览图下载到本站托管，避免外链加载失败
         for kind, url in [("icons", f"https://github.com/{repo.split('/')[0]}.png?size=128"),
                           ("banners", f"https://opengraph.githubassets.com/1/{repo}")]:
             try:
@@ -80,89 +140,144 @@ def stars_fmt(n):
     n = int(n or 0)
     return f"{n/1000:.1f}k" if n >= 10000 else str(n)
 
-def head(title, desc, url, site, extra=""):
+def field(app, lang, key):
+    if lang == "zh":
+        return app.get(key, "")
+    return app.get(f"{key}_{lang}") or app.get(key, "")
+
+def cat_label(cat, lang):
+    if lang == "en": return CAT_EN.get(cat, cat)
+    if lang == "tw": return CAT_TW.get(cat, cat)
+    return cat
+
+def alternates(site, path):
+    """path 以 / 开头（简体路径），生成 hreflang 三语 + x-default。"""
+    out = []
+    for lang, cfg in LANGS.items():
+        out.append(f'<link rel="alternate" hreflang="{cfg["html_lang"]}" href="{site["domain"]}{cfg["prefix"]}{path}">')
+    out.append(f'<link rel="alternate" hreflang="x-default" href="{site["domain"]}{path}">')
+    return "".join(out)
+
+def head(title, desc, url, site, lang, path, extra=""):
+    ui, cfg = UI[lang], LANGS[lang]
+    p = cfg["prefix"]
+    switch = " · ".join(
+        f'<a href="{LANGS[l]["prefix"]}{path}">{label}</a>'
+        for l, label in [("zh", "简体"), ("tw", "繁體"), ("en", "EN")] if l != lang)
     return f"""<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<html lang="{cfg['html_lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-<meta name="language" content="zh-CN">
+<meta name="language" content="{cfg['meta_lang']}">
 <link rel="canonical" href="{esc(url)}">
+{alternates(site, path)}
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{esc(url)}">
-<meta property="og:site_name" content="{esc(site['name'])}">
+<meta property="og:site_name" content="{esc(ui['site_name'])}">
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
 <link rel="stylesheet" href="/assets/style.css">{extra}</head><body>
-<header class="top"><a class="logo" href="/">TVBox <span>开源应用</span></a>
-<nav><a href="/">应用目录</a><a href="{esc(site['main_site'])}/forum.php">社区论坛</a><a href="{esc(site['main_site'])}/forum-15-1.html">知识教程</a><a href="https://github.com/TVboxorg/tvbox-apps" rel="noopener">GitHub 开源</a></nav></header>"""
+<header class="top"><a class="logo" href="{p}/">TVBox <span>{esc(ui['logo_span'])}</span></a>
+<nav><a href="{p}/">{esc(ui['nav_dir'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a><a href="{esc(site['main_site'])}/forum-15-1.html">{esc(ui['nav_tut'])}</a><a href="https://github.com/TVboxorg/tvbox-apps" rel="noopener">{esc(ui['nav_gh'])}</a><span class="langsw">{switch}</span></nav></header>"""
 
-def foot(site):
-    return f"""<footer><p>本站只做开源应用的中文目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。</p>
-<p><a href="{esc(site['main_site'])}">TVBox.org 电视盒子开源官网</a> · 应用数据来自 GitHub API，每日同步 · 目录代码开源（MIT）</p></footer>
+def foot(site, lang):
+    ui = UI[lang]
+    return f"""<footer><p>{esc(ui['foot1'])}</p>
+<p><a href="{esc(site['main_site'])}">{esc(ui['foot2'])}</a> · {esc(ui['foot3'])}</p></footer>
 <script src="/assets/app.js"></script></body></html>"""
+
+# 广告位预留容器（暂不放广告代码，用户裁决后启用）：首页网格下方、详情页 banner 下方
+AD_SLOT = '<div class="ad-slot" data-ad-slot="reserved" hidden></div>'
 
 def build(cfg, cache):
     site, apps = cfg["site"], cfg["apps"]
     if DIST.exists(): shutil.rmtree(DIST)
-    (DIST / "app").mkdir(parents=True)
     shutil.copytree(ROOT / "assets", DIST / "assets")
-    cards = []
-    for app in apps:
-        c = cache.get(app["slug"], {})
-        owner = app["repo"].split("/")[0]
-        icon = f"/assets/icons/{app['slug']}.png" if (ROOT/"assets"/"icons"/f"{app['slug']}.png").exists() else f"https://github.com/{owner}.png?size=128"
-        cards.append(f"""<article class="card" data-cat="{esc(app['category'])}" data-name="{esc(app['name'].lower())} {esc(app['tagline'])}">
-<a class="card-main" href="/app/{app['slug']}.html"><img class="icon" src="{icon}" alt="{esc(app['name'])} 图标" loading="lazy">
-<div><h2>{esc(app['name'])}</h2><p>{esc(app['tagline'])}</p></div></a>
-<div class="meta"><span class="tag">{esc(app['category'])}</span><span>★ {stars_fmt(c.get('stars'))}</span><span>{esc(c.get('version') or '见官方下载')}</span></div></article>""")
-    cats = "".join(f'<button data-filter="{esc(x)}">{esc(x)}</button>' for x in ["全部"] + cfg["categories"])
-    index = head(f"{site['name']} - 电视盒子与 Android TV 开源应用目录", site["description"], site["domain"] + "/", site) + f"""
-<main><section class="hero"><h1>电视盒子开源应用目录</h1>
-<p>为 TVBox 与 Android TV 精选 {len(apps)} 个正版开源应用：中文介绍、版本每日同步、下载直达开发者官方 Release。只收录应用本身，不碰盗版接口与破解版。</p>
-<div class="tools"><input id="q" type="search" placeholder="搜索应用，如 SmartTube、文件、投屏" aria-label="搜索应用">
+    urls = []
+    for lang, lcfg in LANGS.items():
+        ui, p = UI[lang], lcfg["prefix"]
+        outdir = DIST / p.strip("/") if p else DIST
+        (outdir / "app").mkdir(parents=True, exist_ok=True)
+        cards = []
+        for app in apps:
+            c = cache.get(app["slug"], {})
+            owner = app["repo"].split("/")[0]
+            icon = f"/assets/icons/{app['slug']}.png" if (ROOT/"assets"/"icons"/f"{app['slug']}.png").exists() else f"https://github.com/{owner}.png?size=128"
+            tagline = field(app, lang, "tagline")
+            cards.append(f"""<article class="card" data-cat="{esc(cat_label(app['category'], lang))}" data-name="{esc(app['name'].lower())} {esc(tagline)} {esc(app['tagline'])}">
+<a class="card-main" href="{p}/app/{app['slug']}.html"><img class="icon" src="{icon}" alt="{esc(ui['icon_alt'].format(name=app['name']))}" loading="lazy">
+<div><h2>{esc(app['name'])}</h2><p>{esc(tagline)}</p></div></a>
+<div class="meta"><span class="tag">{esc(cat_label(app['category'], lang))}</span><span>★ {stars_fmt(c.get('stars'))}</span><span>{esc(c.get('version') or ui['see_dl'])}</span></div></article>""")
+        cats = f'<button data-filter="*">{esc(ui["all"])}</button>' + "".join(
+            f'<button data-filter="{esc(cat_label(x, lang))}">{esc(cat_label(x, lang))}</button>' for x in cfg["categories"])
+        index = head(ui["title_home"], ui["desc_home"], f"{site['domain']}{p}/", site, lang, "/") + f"""
+<main><section class="hero"><h1>{esc(ui['h1'])}</h1>
+<p>{esc(ui['hero'].format(n=len(apps)))}</p>
+<div class="tools"><input id="q" type="search" placeholder="{esc(ui['search_ph'])}" aria-label="{esc(ui['search_ph'])}">
 <div class="filters">{cats}</div></div></section>
 <section class="grid">{''.join(cards)}</section>
-<p class="morewrap"><button id="more" type="button">加载更多应用</button></p>
-<p class="empty" hidden>没有匹配的应用，换个关键词试试。</p></main>""" + foot(site)
-    (DIST / "index.html").write_text(index, encoding="utf-8")
+{AD_SLOT}
+<p class="morewrap"><button id="more" type="button" data-more="{esc(ui['more'])}" data-more-left="{esc(ui['more_left'])}">{esc(ui['more'])}</button></p>
+<p class="empty" hidden>{esc(ui['empty'])}</p></main>""" + foot(site, lang)
+        (outdir / "index.html").write_text(index, encoding="utf-8")
+        urls.append("/")
 
-    for app in apps:
-        c = cache.get(app["slug"], {})
-        owner, repo_name = app["repo"].split("/")
-        icon = f"/assets/icons/{app['slug']}.png" if (ROOT/"assets"/"icons"/f"{app['slug']}.png").exists() else f"https://github.com/{owner}.png?size=128"
-        banner = f"/assets/banners/{app['slug']}.png" if (ROOT/"assets"/"banners"/f"{app['slug']}.png").exists() else f"https://opengraph.githubassets.com/1/{app['repo']}"
-        dl = c.get("release_url") or app["download_url"]
-        ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],
-              "applicationCategory": app["category"], "operatingSystem": "Android TV / Android",
-              "softwareVersion": c.get("version", ""), "license": c.get("license", ""),
-              "url": f"{site['domain']}/app/{app['slug']}.html", "downloadUrl": dl,
-              "description": app["tagline"]}
-        page = head(f"{app['name']} - {app['tagline']} | {site['name']}", app["intro"][:110],
-                    f"{site['domain']}/app/{app['slug']}.html", site,
-                    f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>') + f"""
-<main class="detail"><p class="crumb"><a href="/">应用目录</a> / {esc(app['category'])} / {esc(app['name'])}</p>
-<div class="dhead"><img class="icon big" src="{icon}" alt="{esc(app['name'])} 图标">
-<div><h1>{esc(app['name'])}</h1><p class="tagline">{esc(app['tagline'])}</p>
-<div class="meta"><span class="tag">{esc(app['category'])}</span><span>★ {stars_fmt(c.get('stars'))}</span>
-<span>版本 {esc(c.get('version') or '见官方下载')}</span><span>更新 {esc(c.get('updated') or c.get('pushed_at') or '-')}</span>
-<span>{esc(c.get('license') or '开源许可证')}</span></div></div></div>
-<img class="banner" src="{banner}" alt="{esc(app['name'])} GitHub 仓库预览图" loading="lazy">
-<section><h2>这个应用怎么样</h2><p>{esc(app['intro'])}</p></section>
-<section><h2>安装要点</h2><p>{esc(app['install'])}</p></section>
-<div class="actions"><a class="btn" href="{esc(dl)}" rel="noopener">官方下载（GitHub Release）</a>
-<a class="btn ghost" href="https://github.com/{esc(app['repo'])}" rel="noopener">查看源码仓库</a></div>
-<p class="note">下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。</p>
-</main>""" + foot(site)
-        (DIST / "app" / f"{app['slug']}.html").write_text(page, encoding="utf-8")
+        for app in apps:
+            c = cache.get(app["slug"], {})
+            owner = app["repo"].split("/")[0]
+            icon = f"/assets/icons/{app['slug']}.png" if (ROOT/"assets"/"icons"/f"{app['slug']}.png").exists() else f"https://github.com/{owner}.png?size=128"
+            banner = f"/assets/banners/{app['slug']}.png" if (ROOT/"assets"/"banners"/f"{app['slug']}.png").exists() else f"https://opengraph.githubassets.com/1/{app['repo']}"
+            dl = c.get("release_url") or app["download_url"]
+            tagline, intro, install = (field(app, lang, k) for k in ("tagline", "intro", "install"))
+            path = f"/app/{app['slug']}.html"
+            ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],
+                  "applicationCategory": cat_label(app["category"], lang),
+                  "operatingSystem": "Android TV / Android",
+                  "softwareVersion": c.get("version", ""), "license": c.get("license", ""),
+                  "inLanguage": lcfg["html_lang"],
+                  "url": f"{site['domain']}{p}{path}", "downloadUrl": dl,
+                  "description": tagline}
+            page = head(f"{app['name']} - {tagline} | {ui['site_name']}", intro[:110],
+                        f"{site['domain']}{p}{path}", site, lang, path,
+                        f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>') + f"""
+<main class="detail"><p class="crumb"><a href="{p}/">{esc(ui['crumb_dir'])}</a> / {esc(cat_label(app['category'], lang))} / {esc(app['name'])}</p>
+<div class="dhead"><img class="icon big" src="{icon}" alt="{esc(ui['icon_alt'].format(name=app['name']))}">
+<div><h1>{esc(app['name'])}</h1><p class="tagline">{esc(tagline)}</p>
+<div class="meta"><span class="tag">{esc(cat_label(app['category'], lang))}</span><span>★ {stars_fmt(c.get('stars'))}</span>
+<span>{esc(ui['version'])} {esc(c.get('version') or ui['see_dl'])}</span><span>{esc(ui['updated'])} {esc(c.get('updated') or c.get('pushed_at') or '-')}</span>
+<span>{esc(c.get('license') or ui['license'])}</span></div></div></div>
+<img class="banner" src="{banner}" alt="{esc(ui['banner_alt'].format(name=app['name']))}" loading="lazy">
+{AD_SLOT}
+<section><h2>{esc(ui['about'])}</h2><p>{esc(intro)}</p></section>
+<section><h2>{esc(ui['install'])}</h2><p>{esc(install)}</p></section>
+<div class="actions"><a class="btn" href="{esc(dl)}" rel="noopener">{esc(ui['dl_btn'])}</a>
+<a class="btn ghost" href="https://github.com/{esc(app['repo'])}" rel="noopener">{esc(ui['src_btn'])}</a></div>
+<p class="note">{esc(ui['note'])}</p>
+</main>""" + foot(site, lang)
+            (outdir / "app" / f"{app['slug']}.html").write_text(page, encoding="utf-8")
+        urls += [f"/app/{a['slug']}.html" for a in apps]
 
-    urls = [site["domain"] + "/"] + [f"{site['domain']}/app/{a['slug']}.html" for a in apps]
     today = date.today().isoformat()
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
-         "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    seen, entries = set(), []
+    for path in urls:
+        if path in seen: continue
+        seen.add(path)
+        for lang, lcfg in LANGS.items():
+            alts = "".join(
+                f'<xhtml:link rel="alternate" hreflang="{c["html_lang"]}" href="{site["domain"]}{c["prefix"]}{path}"/>'
+                for c in LANGS.values())
+            alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{site["domain"]}{path}"/>'
+            entries.append(f"<url><loc>{site['domain']}{lcfg['prefix']}{path}</loc><lastmod>{today}</lastmod>{alts}</url>")
+    sm = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+          'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(entries) + "\n</urlset>\n")
     (DIST / "sitemap.xml").write_text(sm, encoding="utf-8")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site['domain']}/sitemap.xml\n", encoding="utf-8")
-    (DIST / "404.html").write_text(head("页面不存在 | " + site["name"], "页面不存在", site["domain"] + "/404.html", site) +
-        '<main class="detail"><h1>页面不存在</h1><p><a href="/">回应用目录</a></p></main>' + foot(site), encoding="utf-8")
-    print(f"built {len(apps)} apps -> {DIST}")
+    ui = UI["zh"]
+    (DIST / "404.html").write_text(head(f"{ui['not_found']} | {ui['site_name']}", ui["not_found"],
+        site["domain"] + "/404.html", site, "zh", "/404.html") +
+        f'<main class="detail"><h1>{esc(ui["not_found"])}</h1><p><a href="/">{esc(ui["back"])}</a></p></main>' + foot(site, "zh"),
+        encoding="utf-8")
+    print(f"built {len(apps)} apps x {len(LANGS)} langs -> {DIST}")
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--sync", action="store_true"); args = ap.parse_args()

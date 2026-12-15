@@ -701,5 +701,789 @@
   "license": "Apache-2.0",
   "version": "v0.21.3",
   "release_url": "https://github.com/mihonapp/mihon/releases/tag/v0.21.3"
+ },
+ "pegasus-frontend": {
+  "stars": 2000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "azahar": {
+  "stars": 9000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "melonds-android": {
+  "stars": 1800,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "flycast": {
+  "stars": 2700,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "vita3k": {
+  "stars": 6100,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "armsx2": {
+  "stars": 2800,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "scummvm": {
+  "stars": 2900,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "mupen64plus-ae": {
+  "stars": 500,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "supertuxkart": {
+  "stars": 5500,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "mindustry": {
+  "stars": 30000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "artemis": {
+  "stars": 4400,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "apollo": {
+  "stars": 12000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "luanti": {
+  "stars": 14000,
+  "license": "LGPL-2.1",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "unciv": {
+  "stars": 12000,
+  "license": "MPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "shattered-pixel-dungeon": {
+  "stars": 7000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "metrolist": {
+  "stars": 16000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "gramophone": {
+  "stars": 2400,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "retro-music": {
+  "stars": 5400,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "radiodroid": {
+  "stars": 1100,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "voice-audiobook": {
+  "stars": 3400,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "auxio": {
+  "stars": 4600,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "phonograph-plus": {
+  "stars": 800,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "podcini": {
+  "stars": 200,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "symphony": {
+  "stars": 1700,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "vanilla-music": {
+  "stars": 1400,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "piliplus": {
+  "stars": 22000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "bilipai": {
+  "stars": 5700,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "kazumi": {
+  "stars": 46000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "animeko": {
+  "stars": 23000,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "wholphin": {
+  "stars": 3500,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "streamyfin": {
+  "stars": 5400,
+  "license": "MPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "fladder": {
+  "stars": 2800,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "universal-media-server": {
+  "stars": 2700,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "gerbera": {
+  "stars": 1400,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "castbay": {
+  "stars": 130,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "bazarr": {
+  "stars": 4500,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "subtitle-edit": {
+  "stars": 15000,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "audiobookshelf-server": {
+  "stars": 15000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "seerr": {
+  "stars": 13500,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "swiftfin": {
+  "stars": 4000,
+  "license": "MPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "shairport-sync": {
+  "stars": 9100,
+  "license": "MIT-style",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "iina": {
+  "stars": 47500,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "komga": {
+  "stars": 6900,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "owntv": {
+  "stars": 1000,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "iptvnator": {
+  "stars": 8000,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "threadfin": {
+  "stars": 1800,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "dispatcharr": {
+  "stars": 4600,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "obs-studio": {
+  "stars": 81000,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "mediamtx": {
+  "stars": 21000,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "xtra": {
+  "stars": 2400,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "rustdesk": {
+  "stars": 135000,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "avnc": {
+  "stars": 1200,
+  "license": "GPL-3.0-or-later",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "droidvnc-ng": {
+  "stars": 2500,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "deskflow": {
+  "stars": 32000,
+  "license": "GPL-2.0 (with OpenSSL exception)",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "wifi-analyzer": {
+  "stars": 5200,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "iperf3": {
+  "stars": 8900,
+  "license": "BSD-3-Clause",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "librespeed": {
+  "stars": 15000,
+  "license": "LGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "croc": {
+  "stars": 41000,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "magic-wormhole": {
+  "stars": 23000,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "syncthing": {
+  "stars": 92000,
+  "license": "MPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "handbrake": {
+  "stars": 25000,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "losslesscut": {
+  "stars": 47000,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "home-assistant": {
+  "stars": 93000,
+  "license": "Apache-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "duplicati": {
+  "stars": 15000,
+  "license": "MIT (core; small proprietary directory in repo)",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "kopia": {
+  "stars": 15000,
+  "license": "Apache-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "restic": {
+  "stars": 38000,
+  "license": "BSD-2-Clause",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "seafile-server": {
+  "stars": 15000,
+  "license": "AGPL-3.0 core / Apache-2.0 web UI (community edition)",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "nextcloud-server": {
+  "stars": 38000,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "photoprism": {
+  "stars": 40000,
+  "license": "AGPL-3.0 (community edition; Plus features paid)",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "librera-reader": {
+  "stars": 2000,
+  "license": "GPL-3.0-or-later",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "calibre-web": {
+  "stars": 18600,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "kavita": {
+  "stars": 12300,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "stirling-pdf": {
+  "stars": 98000,
+  "license": "MIT core (open-core; some directories under separate terms)",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "simple-tv-launcher": {
+  "stars": 114,
+  "license": "Apache-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "leankeyboard": {
+  "stars": 360,
+  "license": "MIT",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "fcitx5-android": {
+  "stars": 6023,
+  "license": "LGPL-2.1",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "aurora-store": {
+  "stars": 3439,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "neo-store": {
+  "stars": 5852,
+  "license": "GPL-3.0-or-later",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "canta": {
+  "stars": 8502,
+  "license": "LGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "shelter": {
+  "stars": 3716,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "neo-backup": {
+  "stars": 3976,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "vector": {
+  "stars": 13586,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "mmrl": {
+  "stars": 2300,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "key-mapper": {
+  "stars": 2937,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "trackercontrol": {
+  "stars": 2795,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "invizible-pro": {
+  "stars": 2929,
+  "license": "GPL-3.0-or-later",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "bitwarden": {
+  "stars": 9793,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "keepassdx": {
+  "stars": 7910,
+  "license": "GPL-3.0-or-later",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "aegis": {
+  "stars": 13810,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "breezy-weather": {
+  "stars": 12358,
+  "license": "LGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "fossify-clock": {
+  "stars": 745,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "muzei": {
+  "stars": 4981,
+  "license": "Apache-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "ankidroid": {
+  "stars": 12470,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "gcompris": {
+  "stars": 63,
+  "license": "AGPL-3.0-only",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "kiwix": {
+  "stars": 1598,
+  "license": "GPL-3.0-or-later",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "opentracks": {
+  "stars": 1401,
+  "license": "Apache-2.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "fitotrack": {
+  "stars": 0,
+  "license": "GPL-3.0-or-later",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
+ },
+ "gadgetbridge": {
+  "stars": 4600,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "",
+  "release_url": "",
+  "synced_at": ""
  }
 }

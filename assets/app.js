@@ -1,15 +1,16 @@
-(function(){var q=document.getElementById('q');if(!q)return;var cat='全部',shown=48,STEP=48;
+(function(){var q=document.getElementById('q');if(!q)return;var cat='*',shown=48,STEP=48;
 var cards=[].slice.call(document.querySelectorAll('.card')),more=document.getElementById('more');
 function apply(){var kw=q.value.trim().toLowerCase(),n=0,total=0;
 cards.forEach(function(c){
-var ok=(cat==='全部'||c.dataset.cat===cat)&&(!kw||c.dataset.name.indexOf(kw)>-1);
+var ok=(cat==='*'||c.dataset.cat===cat)&&(!kw||c.dataset.name.toLowerCase().indexOf(kw)>-1);
 if(ok){total++;if(total<=shown){c.style.display='';n++;}else c.style.display='none';}
 else c.style.display='none';});
 var e=document.querySelector('.empty');if(e)e.hidden=total>0;
-if(more){more.hidden=total<=shown;more.textContent='加载更多应用（还剩 '+(total-shown)+' 个）';}}
+if(more){more.hidden=total<=shown;
+more.textContent=total>shown?more.dataset.moreLeft.replace('{n}',total-shown):more.dataset.more;}}
 q.addEventListener('input',function(){shown=STEP;apply();});
 document.querySelectorAll('.filters button').forEach(function(b){
-if(b.dataset.filter==='全部')b.classList.add('on');
+if(b.dataset.filter==='*')b.classList.add('on');
 b.addEventListener('click',function(){cat=b.dataset.filter;shown=STEP;
 document.querySelectorAll('.filters button').forEach(function(x){x.classList.toggle('on',x===b);});apply();});});
 if(more)more.addEventListener('click',function(){shown+=STEP;apply();});
