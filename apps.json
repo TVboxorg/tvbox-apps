@@ -2,7 +2,7 @@
  "apps": [
   {
    "category": "点播",
-   "download_url": "https://github.com/q215613905/TVBoxOS/releases",
+   "download_url": "https://github.com/q215613905/TVBoxOS",
    "install": "下载 APK 后在盒子上允许未知来源安装；首次打开按提示完成基础设置，配置只添加自己有权使用的来源。",
    "intro": "TVBoxOS 是 TVBox 开源播放壳的一个社区维护分支，定位很明确：它只提供播放器外壳和配置解析能力，本身不内置任何影视内容。装好之后界面是为遥控器设计的横屏布局，分类、搜索、历史记录都在一屏内完成，盒子用户不用在手机式竖屏应用里来回切换。对想弄清 TVBox 到底是什么的人，这个仓库也是最直接的入口，源码、提交记录和许可证都公开可查。需要提醒的是，配置来源请自行甄别合法性，本站不提供也不推荐任何盗版接口源；只用它播放自己有权的媒体内容，才是这个开源壳的正确用法。从维护角度看，它的代码结构相对清晰，想研究播放壳如何解析配置、如何调用播放内核的人，可以直接读源码学习。盒子性能参差不齐，这类轻量壳对低配设备的友好程度，恰恰是它长期有人维护的原因。",
    "name": "TVBoxOS",
@@ -18,8 +18,8 @@
   },
   {
    "category": "点播",
-   "download_url": "https://github.com/FongMi/TV/releases",
-   "install": "从官方 Release 下载对应架构 APK（多数盒子选 arm64-v8a）；覆盖安装前先备份自己的配置。",
+   "download_url": "https://github.com/FongMi/TV",
+   "install": "官方仓库未发布 Release 安装包，APK 需按仓库说明自行构建或从可信渠道获取（多数盒子选 arm64-v8a）；覆盖安装前先备份自己的配置。",
    "intro": "FongMi TV 是目前更新最活跃的 TVBox 系分支之一，仓库提交频繁，播放内核、弹幕、倍速、画中画等细节一直在迭代。它同样只是播放壳，不自带内容，价值在于把盒子上的点播体验做完整：遥控器焦点移动顺滑，海报墙加载快，播放页的选集和清晰度切换不用退出全屏。适合已经在用 TVBox、想跟进新版修复和功能的人。下载请认准官方仓库的 Release，第三方打包站的所谓增强版常被塞广告甚至后门。和所有播放壳一样，内容来源的合法性由使用者自己负责。它的设置项也比较全，播放器内核、缓冲、字幕样式都能细调，老用户能调出自己顺手的组合。更新频繁意味着偶尔会有小回归，稳妥做法是等正式版发布几天再升级，并保留上一版安装包以便回退。",
    "name": "FongMi TV",
    "repo": "FongMi/TV",
@@ -27,10 +27,10 @@
    "tagline": "更新活跃的 TVBox 系播放壳",
    "tagline_en": "An actively updated TVBox-family player shell",
    "intro_en": "FongMi TV is one of the most actively maintained TVBox forks, with frequent commits improving the playback core, danmaku comments, speed controls and picture-in-picture. Like its relatives it is only a shell and contains no content; its value is a complete on-demand experience on a box, with smooth remote focus, fast poster walls and episode or quality switching without leaving full screen. It suits existing TVBox users who want current fixes. Download only from the official releases, since third-party 'enhanced' builds often carry ads or worse, and remember that source legality is on the user. Settings go deep, covering player core, buffering and subtitle styling, so regulars can tune it to taste. Frequent updates occasionally bring small regressions, so waiting a few days after a release and keeping the previous APK for rollback is the sensible routine.",
-   "install_en": "Download the APK for your architecture from the official releases (arm64-v8a for most boxes) and back up your own configuration before upgrading.",
+   "install_en": "The official repo publishes no release APKs; build from source per the repo instructions or use a trusted channel (arm64-v8a for most boxes), and back up your configuration before upgrading.",
    "tagline_tw": "更新活躍的 TVBox 系播放殼",
    "intro_tw": "FongMi TV 是目前更新最活躍的 TVBox 系分支之一，倉庫提交頻繁，播放核心、彈幕、倍速、畫中畫等細節一直在迭代。它同樣只是播放殼，不自帶內容，價值在於把盒子上的點播體驗做完整：遙控器焦點移動順滑，海報牆載入快，播放頁的選集和清晰度切換不用退出全屏。適合已經在用 TVBox、想跟進新版修復和功能的人。下載請認準官方倉庫的 Release，第三方打包站的所謂增強版常被塞廣告甚至後門。和所有播放殼一樣，內容來源的合法性由使用者自己負責。它的設定項也比較全，播放器核心、緩衝、字幕樣式都能細調，老使用者能調出自己順手的組合。更新頻繁意味著偶爾會有小回歸，穩妥做法是等正式版釋出幾天再升級，並保留上一版安裝包以便回退。",
-   "install_tw": "從官方 Release 下載對應架構 APK（多數盒子選 arm64-v8a）；覆蓋安裝前先備份自己的配置。"
+   "install_tw": "官方倉庫未發布 Release 安裝包，APK 需按倉庫說明自行建置或從可信渠道取得（多數盒子選 arm64-v8a）；覆蓋安裝前先備份自己的設定。"
   },
   {
    "category": "点播",
@@ -98,7 +98,7 @@
   },
   {
    "category": "直播",
-   "download_url": "https://tvheadend.org/projects/tvheadend/wiki/Download",
+   "download_url": "https://tvheadend.org/",
    "install": "在 Linux 服务器或 NAS 上按官方文档安装，配好调谐器后在 Kodi 里添加 Tvheadend PVR 客户端。",
    "intro": "Tvheadend 是运行在 Linux 上的开源电视服务器，配合电视棒、卫星接收卡等合法硬件信号源，它能把电视频道转成局域网流，盒子上的 Kodi 等客户端就能收看和录制。它支持节目单、定时录制和多路分发，是自建家庭电视系统的核心组件。这个软件本身不提供任何频道内容，信号从哪来完全取决于你自己的硬件和订阅。它面向的是愿意折腾 Linux 服务的用户，普通盒子用户看看即可；有 DVB 设备和 NAS 的人，它值得认真研究。它还支持把录制好的节目自动转存和命名，配合 Jellyfin 或 Kodi 的资料库，就形成完整的家庭电视闭环。部署前先确认调谐器驱动在你的 Linux 发行版上可用，这是最容易卡住的一步。",
    "name": "Tvheadend",
@@ -174,7 +174,8 @@
    "install_en": "Install LocalSend on each device and join the same Wi-Fi network; on the box, download the Android APK for its architecture.",
    "tagline_tw": "跨平臺隔空投送，區域網傳檔案",
    "intro_tw": "LocalSend 是開源的跨平臺檔案傳輸工具，相當於安卓和電腦之間也能用的隔空投送。手機、電腦、盒子裝上它，連同一個區域網，就能互相傳送檔案和文字，不用登入賬號，不經過雲端伺服器。給盒子傳 APK、傳字幕、傳照片，用它比插 U 盤方便得多。它支援 Windows、macOS、Linux、Android 和 iOS，家裡裝置越雜越能體現價值。傳輸走區域網加密通道，速度取決於路由器，傳大檔案也穩。它還支援傳送剪貼簿文字和連結，手機上覆制的地址可以直接發到盒子。接收端可以設定自動接收或逐個確認，家裡多人共用盒子時建議開確認，避免誤傳。",
-   "install_tw": "各裝置都裝 LocalSend 並連同一 Wi-Fi；盒子上下載 android 對應架構 APK。"
+   "install_tw": "各裝置都裝 LocalSend 並連同一 Wi-Fi；盒子上下載 android 對應架構 APK。",
+   "forum_thread_url": "https://www.tvbox.org/thread-29860-1-1.html"
   },
   {
    "category": "工具",
@@ -210,11 +211,11 @@
   },
   {
    "category": "文件",
-   "download_url": "https://github.com/Catfriend1/syncthing-android/releases",
+   "download_url": "https://github.com/researchxxl/syncthing-android/releases",
    "install": "各设备装 Syncthing 后互加设备 ID，共享文件夹并选好同步方向；盒子选对应架构 APK。",
    "intro": "Syncthing 是开源的去中心化文件同步工具，设备之间直接同步文件夹，不经过任何云服务器。Syncthing-Fork 是它在安卓上的活跃维护版本，装在盒子和电脑、手机上配好同步目录，照片、文档、字幕包就能自动保持一致。它的同步是增量的，只传变化的部分，局域网里速度很快。适合不想把文件放网盘、又需要多设备一致的人。设置时注意盒子的存储权限和后台运行限制，同步目录别选系统关键路径。它支持版本保留，误删文件能从同步端找回旧版本。盒子长期开机时它就是一个安静的同步节点，功耗可以忽略，适合放字幕包和配置文件这类小文件自动分发。",
    "name": "Syncthing-Fork",
-   "repo": "Catfriend1/syncthing-android",
+   "repo": "researchxxl/syncthing-android",
    "slug": "syncthing-fork",
    "tagline": "设备间自动同步文件夹",
    "tagline_en": "Automatic folder sync between your devices",
@@ -366,7 +367,8 @@
    "install_en": "Download the APK for your architecture from the official releases; most boxes take arm64-v8a or the universal package.",
    "tagline_tw": "基於 Media3 的現代安卓播放器",
    "intro_tw": "Next Player 是用 Kotlin 寫的安卓原生播放器，底層基於谷歌的 Media3，介面是乾淨的 Material 風格，沒有廣告，許可權也剋制。它支援本地和網路播放、字幕與音軌切換、畫中畫和後臺播放，日常播盒子裡的檔案完全夠用。專案仍在開發中，作者明說會有 bug，更新倒是很勤。適合想要一個現代、輕快播放器的人，尤其是不喜歡老式介面、又用不上 VLC 那麼多冷門格式支援的場景。冷門編碼和複雜特效字幕不是它的強項，遇到播不了的檔案，換 mpv 系播放器兜底。下載只認官方倉庫，簽名指紋在專案頁有公示，可自行核對。",
-   "install_tw": "從官方 Release 下載對應架構 APK，盒子多選 arm64-v8a 或 universal 通用包。"
+   "install_tw": "從官方 Release 下載對應架構 APK，盒子多選 arm64-v8a 或 universal 通用包。",
+   "forum_thread_url": "https://www.tvbox.org/thread-28783-1-1.html"
   },
   {
    "name": "mpvKt",
@@ -454,7 +456,7 @@
    "repo": "FreeTubeApp/FreeTube",
    "category": "点播",
    "tagline": "桌面端注重隐私的 YouTube 播放器",
-   "download_url": "https://github.com/FreeTubeApp/FreeTube/releases",
+   "download_url": "https://github.com/FreeTubeApp/FreeTube",
    "install": "这是桌面应用，装在 Windows/macOS/Linux 电脑上；盒子用户可配合串流或投屏在大屏观看。",
    "intro": "FreeTube 是桌面端的开源 YouTube 播放器，主打隐私：不用登录谷歌账号，订阅和历史都存在本地，播放时不带广告和追踪。它支持订阅分组、播放列表、画中画等完整功能，更新非常活跃，目前仍标注为 Beta 版。它没有安卓版，盒子上装不了，收录它是因为不少盒子用户的观看链路里有一台电脑——在电脑上用 FreeTube 整理订阅，再通过串流或投屏送到电视，是很常见的组合。只想在盒子上直接看的人，应该选 SmartTube 或 LibreTube 这类安卓客户端。下载认准官方仓库，Beta 阶段偶有小毛病，订阅数据记得导出备份。",
    "tagline_en": "A privacy-minded YouTube player for the desktop",
@@ -582,15 +584,15 @@
    "repo": "advplyr/audiobookshelf-app",
    "category": "音乐电台",
    "tagline": "自建有声书与播客服务的官方客户端",
-   "download_url": "https://github.com/advplyr/audiobookshelf-app/releases",
-   "install": "先部署 Audiobookshelf 服务端，再装此客户端登录；目前仍是 Beta 版，下载选官方 Release 的 APK。",
+   "download_url": "https://github.com/advplyr/audiobookshelf-app",
+   "install": "先部署 Audiobookshelf 服务端，再装此客户端登录；目前仍是 Beta 版，安装包见官方仓库说明。",
    "intro": "Audiobookshelf 是自建有声书和播客服务器，这个仓库是它的官方安卓客户端。服务端部署在 NAS 或服务器上管理你的有声书和播客订阅，客户端负责播放、下载离线听、同步进度，倍速、睡眠定时这些听书刚需都有。装在盒子上，睡前在电视上放一章有声书，或者白天当播客播放器，都很顺手。客户端目前仍是 Beta 状态，功能在持续补齐，偶有小问题要有心理准备。没有服务端的话它单独装了没法用，顺序别搞反。有声书和播客请使用自己有权收听的内容，进度同步依赖服务端正常运行。播客订阅通过 RSS 添加，更新会自动同步到服务端。",
    "tagline_en": "Official client for your audiobook and podcast server",
    "intro_en": "Audiobookshelf is a self-hosted server for audiobooks and podcasts, and this is its official Android client. The server on your NAS or computer manages the library and podcast subscriptions, while the client plays, downloads for offline listening, syncs progress, and covers the essentials like playback speed and a sleep timer. On a box it works nicely for a chapter before bed on the TV, or as a daytime podcast player. The client is still in beta, so features are still arriving and the occasional glitch should not surprise you. It does nothing on its own: without the server there is nothing to sign in to, so install in the right order. Listen only to content you are entitled to, remember progress sync depends on the server being up, and add podcasts by RSS so new episodes arrive automatically.",
-   "install_en": "Deploy the Audiobookshelf server first, then install this client and sign in; it is still beta, so take the APK from official releases.",
+   "install_en": "Deploy the Audiobookshelf server first, then install this client and sign in; it is still beta, so follow the official repo for install packages.",
    "tagline_tw": "自建有聲書與播客服務的官方客戶端",
    "intro_tw": "Audiobookshelf 是自建有聲書和播客伺服器，這個倉庫是它的官方安卓客戶端。服務端部署在 NAS 或伺服器上管理你的有聲書和播客訂閱，客戶端負責播放、下載離線聽、同步進度，倍速、睡眠定時這些聽書剛需都有。裝在盒子上，睡前在電視上放一章有聲書，或者白天當播客播放器，都很順手。客戶端目前仍是 Beta 狀態，功能在持續補齊，偶有小問題要有心理準備。沒有服務端的話它單獨裝了沒法用，順序別搞反。有聲書和播客請使用自己有權收聽的內容，進度同步依賴服務端正常執行。播客訂閱透過 RSS 新增，更新會自動同步到服務端。",
-   "install_tw": "先部署 Audiobookshelf 服務端，再裝此客戶端登入；目前仍是 Beta 版，下載選官方 Release 的 APK。"
+   "install_tw": "先部署 Audiobookshelf 伺服器端，再裝此用戶端登入；目前仍是 Beta 版，安裝包見官方倉庫說明。"
   },
   {
    "name": "Finamp",
@@ -642,7 +644,7 @@
   },
   {
    "category": "工具",
-   "download_url": "https://github.com/KDE/kdeconnect-android/releases",
+   "download_url": "https://github.com/KDE/kdeconnect-android",
    "install": "盒子和手机/电脑都装 KDE Connect，连同一局域网后互相配对并按需开启插件权限。",
    "intro": "KDE Connect 最初是 KDE 桌面与安卓手机的互联工具，装到电视盒子上同样好用。配对之后，手机可以当盒子的触控板和键盘，输入搜索关键词不用再用遥控器逐字选；剪贴板能在设备间同步，手机上复制的链接直接粘到盒子。文件发送、远程控制媒体播放、查看通知这些插件按需开启，不用的关掉即可。它适合家里有 Linux 电脑或多台安卓设备的人，盒子、手机、电脑形成一个互通的小圈子。注意两台设备要在同一局域网，盒子后台限制太严时连接会断，需要把应用加入电池优化白名单。配对时核对验证码再确认，避免连到邻居的设备。",
    "name": "KDE Connect",
@@ -674,7 +676,7 @@
   },
   {
    "category": "文件",
-   "download_url": "https://github.com/RobinLinus/snapdrop/releases",
+   "download_url": "https://github.com/RobinLinus/snapdrop",
    "install": "盒子与手机浏览器打开 Snapdrop 官方站点，连同一 Wi-Fi 后点选设备发送。",
    "intro": "Snapdrop 是局域网网页传文件的代表作，后来许多同类工具都受它启发。用法没有门槛：设备连同一个 Wi-Fi，浏览器打开页面，彼此就会出现在屏幕上，点对方头像选文件即可发送，文字也能直接发。它不依赖账号和云端，文件通过 WebRTC 在设备间直传。对盒子用户，它的价值在于零安装，临时把手机里的安装包、图片发到电视上看，一分钟搞定。项目更新节奏比 PairDrop 慢一些，新设备兼容遇到问题可以换 PairDrop 试试。盒子浏览器性能弱时传大文件要耐心，期间保持页面在前台。它也是理解同类工具原理的好样本，代码量不大且完全公开。",
    "name": "Snapdrop",
@@ -1534,7 +1536,8 @@
    "install_en": "Get the Android build from Dolphin's official download page; performance demands are high, so confirm your processor and memory are up to it first.",
    "tagline_tw": "GameCube 與 Wii 模擬器",
    "intro_tw": "Dolphin 是 GameCube 和 Wii 的開源模擬器，開發了近二十年，相容性和畫質增強都做到了同類頂尖：解析度提升、抗鋸齒、寬屏補丁都能把老遊戲在電視上呈現得比原機清晰。安卓版裝在效能較強的盒子或電視上，配個藍芽手柄就能玩。它對硬體要求不低，低端盒子跑多數遊戲會卡頓，裝之前先掂量自己裝置的效能。同樣要強調，Dolphin 只是模擬器本身，不含任何遊戲，遊戲請使用自己合法擁有的光碟轉儲副本，本站不提供盜版遊戲。下載走官網下載頁，那裡有正式版和開發版，普通使用者選正式版，開發版更新快但偶爾有迴歸問題。",
-   "install_tw": "到 Dolphin 官網下載頁獲取安卓版；盒子效能要求較高，裝前先確認處理器和記憶體夠用。"
+   "install_tw": "到 Dolphin 官網下載頁獲取安卓版；盒子效能要求較高，裝前先確認處理器和記憶體夠用。",
+   "forum_thread_url": "https://www.tvbox.org/thread-27980-1-1.html"
   },
   {
    "category": "电视游戏",
@@ -1843,12 +1846,12 @@
   {
    "slug": "metrolist",
    "name": "Metrolist",
-   "repo": "mostafaalagamy/Metrolist",
+   "repo": "MetrolistGroup/Metrolist",
    "category": "音乐电台",
    "tagline": "YouTube Music 的开源第三方客户端",
    "intro": "Metrolist 是 InnerTune 的活跃后继分支，一个开源的 YouTube Music 第三方客户端：不用谷歌服务就能搜歌、建歌单、后台播放，界面是现代的 Material 风格。它在盒子上属于手机式界面，遥控器操作不算顺手，配飞鼠会好很多，定位更像是把电视当大屏音乐播放器，歌词和封面在大屏上确实好看。支持本地歌单、下载和歌词显示，更新非常勤。需要知道的是，它与 Google 没有隶属关系，接口变动时偶尔会解析失败，等官方版本修复即可，别下所谓修复版。下载认准官方仓库 Release。家里主要听 YouTube Music 的人，它是目前开源选择里维护最稳的一个。",
    "install": "从官方 Release 下载对应架构 APK；盒子上建议配飞鼠操作，歌单数据记得定期导出备份。",
-   "download_url": "https://github.com/mostafaalagamy/Metrolist/releases",
+   "download_url": "https://github.com/MetrolistGroup/Metrolist/releases",
    "tagline_en": "An open-source third-party YouTube Music client",
    "intro_en": "Metrolist is the actively maintained successor fork of InnerTune, an open-source third-party YouTube Music client: search, playlists and background playback without Google services, in a modern Material interface. On a box the phone-shaped UI is not ideal for a remote, and an air mouse helps a lot; think of it as turning the TV into a big-screen music player, where lyrics and cover art genuinely look good. Local playlists, downloads and lyrics are supported, and updates are frequent. Know that it has no affiliation with Google, and interface changes occasionally break extraction until an official fix lands, so avoid so-called repaired builds. Download from the official releases. For households whose listening lives on YouTube Music, it is currently the most steadily maintained open-source option available.",
    "install_en": "Download the APK for your architecture from the official releases; pair an air mouse on the box and export playlist backups regularly.",
@@ -1991,14 +1994,14 @@
    "category": "音乐电台",
    "tagline": "老牌开源音乐播放器，插件扩展",
    "intro": "Vanilla Music 是安卓上资历很老的开源音乐播放器，特点是本体极简、靠插件扩展：歌词、封面、标签编辑等功能都是独立插件，需要哪个装哪个。它播本地文件，界面朴素但逻辑清楚，装在盒子上配飞鼠，接音响放 U 盘收藏很稳，低配盒子也跑得动。项目维护多年，更新不算勤但一直没停，中文支持完整。它的颜值比不上 Retro Music 这类新派播放器，胜在轻量和可定制，老用户黏性很强。没有账号和广告，隐私干净。下载认准官方 Release 或 F-Droid，插件也在同一渠道获取。喜欢极简本体加按需扩展这种思路的人，它依然值得一装。",
-   "install": "从官方 Release 或 F-Droid 下载 APK；按需安装同渠道插件，盒子上建议配飞鼠操作。",
-   "download_url": "https://github.com/vanilla-music/vanilla/releases",
+   "install": "从 F-Droid 下载 APK；按需安装同渠道插件，盒子上建议配飞鼠操作。",
+   "download_url": "https://github.com/vanilla-music/vanilla",
    "tagline_en": "A veteran open-source music player extended by plugins",
    "intro_en": "Vanilla Music is a long-serving open-source Android music player whose character is a minimal core extended by plugins: lyrics, cover art and tag editing are separate add-ons you install only if wanted. It plays local files with a plain but clear interface, sits happily on a box with an air mouse feeding speakers from a USB collection, and runs fine on weak hardware. Maintained for years with unhurried but continuing updates and complete Chinese support, it cannot match newer players like Retro Music for looks, but wins on lightness and customisability, which is why its users stay loyal. No account, no ads, clean privacy. Download from the official releases or F-Droid, where the plugins live in the same channel. For anyone who likes a minimal core plus on-demand extensions, it remains worth installing.",
-   "install_en": "Download the APK from the official releases or F-Droid; add plugins from the same channel as needed and pair an air mouse on the box.",
+   "install_en": "Download the APK from F-Droid; add plugins from the same channel as needed and pair an air mouse on the box.",
    "tagline_tw": "老牌開源音樂播放器，外掛擴充套件",
    "intro_tw": "Vanilla Music 是安卓上資歷很老的開源音樂播放器，特點是本體極簡、靠外掛擴充套件：歌詞、封面、標籤編輯等功能都是獨立外掛，需要哪個裝哪個。它播本地檔案，介面樸素但邏輯清楚，裝在盒子上配飛鼠，接音響放 U 盤收藏很穩，低配盒子也跑得動。專案維護多年，更新不算勤但一直沒停，中文支援完整。它的顏值比不上 Retro Music 這類新派播放器，勝在輕量和可定製，老使用者黏性很強。沒有賬號和廣告，隱私乾淨。下載認準官方 Release 或 F-Droid，外掛也在同一渠道獲取。喜歡極簡本體加按需擴充套件這種思路的人，它依然值得一裝。",
-   "install_tw": "從官方 Release 或 F-Droid 下載 APK；按需安裝同渠道外掛，盒子上建議配飛鼠操作。"
+   "install_tw": "從 F-Droid 下載 APK；按需安裝同渠道外掛，盒子上建議配飛鼠操作。"
   },
   {
    "slug": "piliplus",
@@ -2707,12 +2710,12 @@
   {
    "slug": "librera-reader",
    "name": "Librera Reader",
-   "repo": "LibreraReader/LibreraReader",
+   "repo": "foobnix/LibreraReader",
    "category": "文件",
    "tagline": "格式全能的开源阅读器",
    "intro": "Librera Reader 是安卓上的开源阅读器，格式支持全得夸张：PDF、EPUB、MOBI、DjVu、FB2、CBZ 漫画、TXT、DOCX 都能开，家里一堆电子书和文档不用再装好几个应用。书架管理、批注、书签、朗读、OPDS 书库目录都齐全，排版选项细到字体、边距、背景都能调。盒子上接大电视看 PDF 资料、扫描版书籍和漫画，它和 KOReader 是两种风格：KOReader 硬核极客，Librera 更像功能堆满的瑞士军刀，界面对普通人友好些。项目用 GPL-3.0 许可证，更新非常勤。注意下载渠道：F-Droid 和 GitHub 的版本无广告、功能完整，应用商店的免费版带广告，别下错。遥控器翻页没问题，精细设置配飞鼠更顺手。",
    "install": "从官方 Release 或 F-Droid 下载无广告版 APK 安装，授予存储权限后即可打开本地电子书与文档。",
-   "download_url": "https://github.com/LibreraReader/LibreraReader/releases",
+   "download_url": "https://github.com/foobnix/LibreraReader/releases",
    "tagline_en": "An open-source reader that opens almost every format",
    "intro_en": "Librera Reader is an open-source Android reader with an almost absurd format list: PDF, EPUB, MOBI, DjVu, FB2, CBZ comics, TXT and DOCX all open, so a household pile of ebooks and documents no longer needs five different apps. Library management, annotations, bookmarks, text-to-speech and OPDS catalogue support are included, and layout controls go down to fonts, margins and backgrounds. On a box feeding a big TV it handles PDF documents, scanned books and comics well. Compared with KOReader's hardcore, geek-leaning style, Librera is the feature-packed Swiss Army knife with a friendlier face for ordinary readers. It is GPL-3.0 licensed and updated very frequently. Mind the download channel: the F-Droid and GitHub builds are ad-free and full-featured, while the free app-store edition carries ads. Page turning works fine with a remote; fine-grained settings are easier with an air mouse.",
    "install_en": "Install the ad-free APK from the official releases or F-Droid and grant storage permission to open local ebooks and documents.",
@@ -2830,7 +2833,8 @@
    "install_en": "Download the APK from Aurora Store's F-Droid page; the GitHub repository has no installer, so do not grab the source archive.",
    "tagline_tw": "不用谷歌賬號裝 Play 應用",
    "intro_tw": "Aurora Store 是個開源的 Google Play 第三方客戶端，能搜尋、下載和更新 Play 商店裡的免費應用，關鍵是不用登入谷歌賬號，用匿名模式就能裝。盒子沒谷歌框架、或者不想在電視上登入個人賬號時，它是補齊應用來源的實用選擇，還能檢視應用的追蹤器資訊和歷史版本。它的介面按觸屏設計，遙控器操作需要配飛鼠，裝應用時也要手動確認安裝許可權。要說清邊界：它不是官方客戶端，付費應用買不了，部分依賴 Play 服務的應用裝上也未必能跑，匿名賬號偶爾會被限流。專案以 GPL-3.0 協議開源，GitHub 倉庫只放原始碼，安裝包請從 F-Droid 或專案 GitLab 釋出頁下載，別下第三方站的打包版。",
-   "install_tw": "從 F-Droid 的 Aurora Store 頁面下載 APK 安裝；GitHub 倉庫沒有安裝包，不要下原始碼壓縮包。"
+   "install_tw": "從 F-Droid 的 Aurora Store 頁面下載 APK 安裝；GitHub 倉庫沒有安裝包，不要下原始碼壓縮包。",
+   "forum_thread_url": "https://www.tvbox.org/thread-29130-1-1.html"
   },
   {
    "slug": "neo-store",

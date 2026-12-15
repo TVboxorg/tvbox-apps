@@ -34,6 +34,9 @@ UI = {
                see_dl="见官方下载", icon_alt="{name} 图标", banner_alt="{name} GitHub 仓库预览图",
                crumb_dir="应用目录", version="版本", updated="更新", license="开源许可证",
                about="这个应用怎么样", install="安装要点", dl_btn="官方下载（GitHub Release）",
+               dl_btn_repo="查看仓库下载", dl_btn_official="官方下载",
+               forum_btn="网盘下载（论坛）",
+               forum_note="网盘链接为论坛网友分享，版本可能滞后，请优先官方下载。",
                src_btn="查看源码仓库",
                note="下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。",
                foot1="本站只做开源应用的目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。",
@@ -50,6 +53,9 @@ UI = {
                see_dl="See official download", icon_alt="{name} icon", banner_alt="{name} GitHub repository preview",
                crumb_dir="App Directory", version="Version", updated="Updated", license="Open-source license",
                about="What it's like", install="Install notes", dl_btn="Official download (GitHub Release)",
+               dl_btn_repo="Download via repository", dl_btn_official="Official download",
+               forum_btn="Netdisk mirror (forum)",
+               forum_note="The netdisk link is shared by forum members and may lag behind; prefer the official download.",
                src_btn="Source repository",
                note="Downloads go straight to the developer's official release page; we host no binaries. Check the CPU architecture first (most TV boxes are arm64-v8a).",
                foot1="A directory of open-source apps with daily version sync. Downloads link to official releases only — we host no installers and list no pirated sources or cracked builds.",
@@ -66,6 +72,9 @@ UI = {
                see_dl="見官方下載", icon_alt="{name} 圖示", banner_alt="{name} GitHub 倉庫預覽圖",
                crumb_dir="應用目錄", version="版本", updated="更新", license="開源授權",
                about="這個應用怎麼樣", install="安裝要點", dl_btn="官方下載（GitHub Release）",
+               dl_btn_repo="查看倉庫下載", dl_btn_official="官方下載",
+               forum_btn="網盤下載（論壇）",
+               forum_note="網盤連結為論壇網友分享，版本可能滯後，請優先官方下載。",
                src_btn="查看原始碼倉庫",
                note="下載連結直達開發者官方發布頁，本站不託管安裝包。安裝前請核對架構（多數盒子為 arm64-v8a）。",
                foot1="本站只做開源應用的目錄與版本同步，下載直達開發者官方 Release，不託管任何安裝包，不收錄盜版介面與破解版。",
@@ -113,9 +122,14 @@ def sync(apps, cache):
             entry["version"] = rel.get("tag_name", entry.get("version", ""))
             entry["updated"] = (rel.get("published_at") or "")[:10] or entry.get("updated", "")
             entry["release_url"] = rel.get("html_url", "")
+            entry["no_release"] = False
         except urllib.error.HTTPError as e:
             if e.code == 404:
-                entry.setdefault("version", "")
+                # 仓库无 Release：标记降级，构建时下载按钮改指仓库主页，
+                # 避免跳到空的 /releases 页（GitHub App 显示「无结果」）。
+                entry["version"] = ""
+                entry["release_url"] = ""
+                entry["no_release"] = True
             else:
                 print(f"[sync] {repo} release failed: {e}", file=sys.stderr)
         except Exception as e:
@@ -227,6 +241,18 @@ def build(cfg, cache):
             icon = f"/assets/icons/{app['slug']}.png" if (ROOT/"assets"/"icons"/f"{app['slug']}.png").exists() else f"https://github.com/{owner}.png?size=128"
             banner = f"/assets/banners/{app['slug']}.png" if (ROOT/"assets"/"banners"/f"{app['slug']}.png").exists() else f"https://opengraph.githubassets.com/1/{app['repo']}"
             dl = c.get("release_url") or app["download_url"]
+            if c.get("no_release") and "/releases" in dl:
+                dl = f"https://github.com/{app['repo']}"
+            if "/releases" in dl:
+                dl_label = ui["dl_btn"]
+            elif "github.com" in dl or "codeberg.org" in dl:
+                dl_label = ui["dl_btn_repo"]
+            else:
+                dl_label = ui["dl_btn_official"]
+            forum_url = app.get("forum_thread_url", "")
+            forum_btn = (f'\n<a class="btn ghost" href="{esc(forum_url)}" rel="noopener">{esc(ui["forum_btn"])}</a>'
+                         if forum_url else "")
+            forum_note = f'<p class="note">{esc(ui["forum_note"])}</p>' if forum_url else ""
             tagline, intro, install = (field(app, lang, k) for k in ("tagline", "intro", "install"))
             path = f"/app/{app['slug']}.html"
             ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],
@@ -249,8 +275,9 @@ def build(cfg, cache):
 {AD_SLOT}
 <section><h2>{esc(ui['about'])}</h2><p>{esc(intro)}</p></section>
 <section><h2>{esc(ui['install'])}</h2><p>{esc(install)}</p></section>
-<div class="actions"><a class="btn" href="{esc(dl)}" rel="noopener">{esc(ui['dl_btn'])}</a>
+<div class="actions"><a class="btn" href="{esc(dl)}" rel="noopener">{esc(dl_label)}</a>{forum_btn}
 <a class="btn ghost" href="https://github.com/{esc(app['repo'])}" rel="noopener">{esc(ui['src_btn'])}</a></div>
+{forum_note}
 <p class="note">{esc(ui['note'])}</p>
 </main>""" + foot(site, lang)
             (outdir / "app" / f"{app['slug']}.html").write_text(page, encoding="utf-8")
