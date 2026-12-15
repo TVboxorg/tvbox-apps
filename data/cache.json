@@ -1,0 +1,162 @@
+{
+ "tvboxos": {
+  "stars": 3127,
+  "license": "AGPL-3.0",
+  "version": "",
+  "updated": "2026-12-04",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "fongmi-tv": {
+  "stars": 11110,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "2026-12-15",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "smarttube": {
+  "stars": 37239,
+  "license": "MIT",
+  "version": "32.97s",
+  "updated": "2026-12-14",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "jellyfin-androidtv": {
+  "stars": 4819,
+  "license": "GPL-2.0",
+  "version": "v0.20.2",
+  "updated": "2026-12-07",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "newpipe": {
+  "stars": 41431,
+  "license": "GPL-3.0",
+  "version": "v0.29.3",
+  "updated": "2026-11-10",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "kodi": {
+  "stars": 21627,
+  "license": "GPL-2.0",
+  "version": "21.3-Omega",
+  "updated": "2025-10-31",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "tvheadend": {
+  "stars": 3603,
+  "license": "GPL-3.0",
+  "version": "",
+  "updated": "2026-12-14",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "vlc-android": {
+  "stars": 4217,
+  "license": "GPL-2.0",
+  "version": "",
+  "updated": "2026-12-15",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "mpv-android": {
+  "stars": 3777,
+  "license": "MIT",
+  "version": "2026-09-17",
+  "updated": "2026-09-17",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "just-player": {
+  "stars": 2850,
+  "license": "Unlicense",
+  "version": "v0.220",
+  "updated": "2026-11-12",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "localsend": {
+  "stars": 104095,
+  "license": "Apache-2.0",
+  "version": "v1.19.1",
+  "updated": "2026-12-12",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "scrcpy": {
+  "stars": 158159,
+  "license": "Apache-2.0",
+  "version": "v5.1",
+  "updated": "2026-12-11",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "material-files": {
+  "stars": 9776,
+  "license": "GPL-3.0",
+  "version": "v1.7.5",
+  "updated": "2026-09-20",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "syncthing-fork": {
+  "stars": 3624,
+  "license": "MPL-2.0",
+  "version": "v2.2.0.2",
+  "updated": "2026-12-15",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "nextcloud": {
+  "stars": 5786,
+  "license": "GPL-2.0",
+  "version": "35.1.0",
+  "updated": "2026-11-18",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "immich": {
+  "stars": 121538,
+  "license": "AGPL-3.0",
+  "version": "v3.4.2",
+  "updated": "2026-11-18",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "termux": {
+  "stars": 67107,
+  "license": "GPL-3.0",
+  "version": "v0.118.3",
+  "updated": "2025-05-22",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "f-droid": {
+  "stars": 3392,
+  "license": "GPL-3.0",
+  "version": "1.18.0",
+  "updated": "2024-01-24",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "obtainium": {
+  "stars": 22644,
+  "license": "GPL-3.0",
+  "version": "v1.7.5",
+  "updated": "2026-11-23",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ },
+ "droid-ify": {
+  "stars": 7913,
+  "license": "GPL-3.0",
+  "version": "v0.7.8",
+  "updated": "2026-09-12",
+  "release_url": "",
+  "synced_at": "2026-12-16"
+ }
+}

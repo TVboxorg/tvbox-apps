@@ -1,0 +1,217 @@
+{
+ "apps": [
+  {
+   "category": "点播",
+   "download_url": "https://github.com/q215613905/TVBoxOS/releases",
+   "install": "下载 APK 后在盒子上允许未知来源安装；首次打开按提示完成基础设置，配置只添加自己有权使用的来源。",
+   "intro": "TVBoxOS 是 TVBox 开源播放壳的一个社区维护分支，定位很明确：它只提供播放器外壳和配置解析能力，本身不内置任何影视内容。装好之后界面是为遥控器设计的横屏布局，分类、搜索、历史记录都在一屏内完成，盒子用户不用在手机式竖屏应用里来回切换。对想弄清 TVBox 到底是什么的人，这个仓库也是最直接的入口，源码、提交记录和许可证都公开可查。需要提醒的是，配置来源请自行甄别合法性，本站不提供也不推荐任何盗版接口源；只用它播放自己有权的媒体内容，才是这个开源壳的正确用法。从维护角度看，它的代码结构相对清晰，想研究播放壳如何解析配置、如何调用播放内核的人，可以直接读源码学习。盒子性能参差不齐，这类轻量壳对低配设备的友好程度，恰恰是它长期有人维护的原因。",
+   "name": "TVBoxOS",
+   "repo": "q215613905/TVBoxOS",
+   "slug": "tvboxos",
+   "tagline": "TVBox 开源壳的社区维护分支"
+  },
+  {
+   "category": "点播",
+   "download_url": "https://github.com/FongMi/TV/releases",
+   "install": "从官方 Release 下载对应架构 APK（多数盒子选 arm64-v8a）；覆盖安装前先备份自己的配置。",
+   "intro": "FongMi TV 是目前更新最活跃的 TVBox 系分支之一，仓库提交频繁，播放内核、弹幕、倍速、画中画等细节一直在迭代。它同样只是播放壳，不自带内容，价值在于把盒子上的点播体验做完整：遥控器焦点移动顺滑，海报墙加载快，播放页的选集和清晰度切换不用退出全屏。适合已经在用 TVBox、想跟进新版修复和功能的人。下载请认准官方仓库的 Release，第三方打包站的所谓增强版常被塞广告甚至后门。和所有播放壳一样，内容来源的合法性由使用者自己负责。它的设置项也比较全，播放器内核、缓冲、字幕样式都能细调，老用户能调出自己顺手的组合。更新频繁意味着偶尔会有小回归，稳妥做法是等正式版发布几天再升级，并保留上一版安装包以便回退。",
+   "name": "FongMi TV",
+   "repo": "FongMi/TV",
+   "slug": "fongmi-tv",
+   "tagline": "更新活跃的 TVBox 系播放壳"
+  },
+  {
+   "category": "点播",
+   "download_url": "https://github.com/yuliskov/SmartTube/releases",
+   "install": "下载 stable 版 APK，盒子多数选 arm64-v8a，老盒子选 armeabi-v7a；装好后扫码或输码登录账号。",
+   "intro": "SmartTube 是专为 Android TV 和电视盒子打造的 YouTube 第三方客户端，整个界面按遥控器操作重新设计，不用在电视上模拟鼠标点网页版。它支持登录自己的 Google 账号同步订阅和历史，播放时可以跳过片头片尾等片段，画质和字幕选项也比官方 TV 版更细。项目完全开源，更新节奏很快，稳定版和测试版分开发布，普通用户装稳定版即可。家里盒子主要看 YouTube 的话，它基本是必装项。注意它与 Google 无隶属关系，账号登录走官方授权流程。细节上它还支持倍速、画质锁定和儿童模式，家里有老人小孩时可以把界面简化。账号同步后，手机上看到一半的视频能在电视上接着看，这是官方 TV 版一直做得不好的地方。",
+   "name": "SmartTube",
+   "repo": "yuliskov/SmartTube",
+   "slug": "smarttube",
+   "tagline": "为 Android TV 而生的 YouTube 客户端"
+  },
+  {
+   "category": "点播",
+   "download_url": "https://github.com/jellyfin/jellyfin-androidtv/releases",
+   "install": "先部署 Jellyfin 服务端，再装此客户端，输入服务器地址和账号登录；下载选 release 版 APK，不要选 debug。",
+   "intro": "Jellyfin 是开源的自建媒体服务器，自己在 NAS 或电脑上搭好服务端，电影、剧集、音乐就变成一个私人的流媒体库。这个仓库是它的 Android TV 官方客户端，装在盒子上登录自家服务器，就能用海报墙浏览和播放，支持字幕、转码和多用户。相比把文件拷来拷去，Jellyfin 的好处是进度同步和元数据刮削都自动完成。它适合已经有 NAS、想把本地收藏正规化管理的人；没有服务器的话需要先部署 Jellyfin 服务端，客户端单独装是没法用的。客户端本身免费且无广告，服务端也开源，整套方案没有任何订阅费。盒子性能一般时可以让服务端转码，千兆局域网下直通播放原盘文件也没问题，字幕和音轨切换都在播放页内完成。",
+   "name": "Jellyfin Android TV",
+   "repo": "jellyfin/jellyfin-androidtv",
+   "slug": "jellyfin-androidtv",
+   "tagline": "自建媒体库的电视端官方客户端"
+  },
+  {
+   "category": "点播",
+   "download_url": "https://github.com/TeamNewPipe/NewPipe/releases",
+   "install": "下载官方 APK 直接安装；盒子上建议配飞鼠或蓝牙鼠标操作，订阅数据可本地导出备份。",
+   "intro": "NewPipe 是老牌开源流媒体前端，不依赖 Google 服务就能看 YouTube 等平台内容，体积小、启动快、没有广告。它支持后台播放、画中画、订阅本地保存和下载，隐私上不追踪用户。界面是手机式设计，在盒子上用遥控器操作不如 SmartTube 顺手，但配合鼠标或飞鼠完全可用，不少人把它当盒子上的备用播放器。项目由社区长期维护，更新稳定。需要注意，部分平台的接口变动偶尔会导致解析失败，等官方版本修复即可，不要去下所谓的修复版。它还支持把订阅导出成文件备份，换设备不丢失。需要注意的是它没有账号系统，所有数据都存在本地，卸载前记得导出订阅和播放列表。",
+   "name": "NewPipe",
+   "repo": "TeamNewPipe/NewPipe",
+   "slug": "newpipe",
+   "tagline": "轻量无广告的流媒体前端"
+  },
+  {
+   "category": "直播",
+   "download_url": "https://kodi.tv/download/android/",
+   "install": "到 Kodi 官网下载 Android 版 APK（盒子选 ARM64）；首次启动先设置中文和媒体库路径。",
+   "intro": "Kodi 是开源媒体中心的老祖宗，从 XBMC 时代一路做到今天。装在盒子上，它能管理本地和局域网里的电影剧集，刮削海报和简介；配上 PVR 插件和合法的电视信号源，还能看直播并录制节目。它的皮肤和插件生态极其丰富，遥控器适配也成熟，是很多家庭影院方案的核心。缺点是设置项多，新手需要花点时间；插件请只装官方仓库和可信来源，盗版影视插件既违法也常带恶意代码。官方下载在 Kodi 官网，GitHub 仓库是源码和版本记录。Kodi 的资料库模式值得专门说一句：它会按电影、剧集自动归类并记录观看进度，家人打开就能接着看。皮肤可以换成大字体版本，老人用遥控器也看得清。",
+   "name": "Kodi",
+   "repo": "xbmc/xbmc",
+   "slug": "kodi",
+   "tagline": "全能媒体中心，PVR 直播与本地库一手包"
+  },
+  {
+   "category": "直播",
+   "download_url": "https://tvheadend.org/projects/tvheadend/wiki/Download",
+   "install": "在 Linux 服务器或 NAS 上按官方文档安装，配好调谐器后在 Kodi 里添加 Tvheadend PVR 客户端。",
+   "intro": "Tvheadend 是运行在 Linux 上的开源电视服务器，配合电视棒、卫星接收卡等合法硬件信号源，它能把电视频道转成局域网流，盒子上的 Kodi 等客户端就能收看和录制。它支持节目单、定时录制和多路分发，是自建家庭电视系统的核心组件。这个软件本身不提供任何频道内容，信号从哪来完全取决于你自己的硬件和订阅。它面向的是愿意折腾 Linux 服务的用户，普通盒子用户看看即可；有 DVB 设备和 NAS 的人，它值得认真研究。它还支持把录制好的节目自动转存和命名，配合 Jellyfin 或 Kodi 的资料库，就形成完整的家庭电视闭环。部署前先确认调谐器驱动在你的 Linux 发行版上可用，这是最容易卡住的一步。",
+   "name": "Tvheadend",
+   "repo": "tvheadend/tvheadend",
+   "slug": "tvheadend",
+   "tagline": "开源电视流媒体服务器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://www.videolan.org/vlc/download-android.html",
+   "install": "从 VideoLAN 官网下载 Android 版 APK；装好后可在设置里开启电视界面和局域网浏览。",
+   "intro": "VLC 是全球最知名的开源播放器，Android 版对电视盒子做了适配，遥控器可以正常操作。它的本事是兼容性：本地文件、局域网共享、网络流，各种冷门封装和编码基本都能打开，字幕加载和音轨切换也齐全。盒子上遇到某个文件其他播放器打不开，先扔给 VLC 试试，多半能播。它没有花哨的海报墙，就是一个老实可靠的播放工具。官方下载在 VideoLAN 官网和各应用商店，GitHub 仓库是源码镜像，认准官网别下山寨版。它还支持播放局域网共享和网络串流地址，临时看一个流媒体链接不用再装别的软件。倍速、AB 循环、字幕延迟微调这些小功能都在播放界面里，遥控器长按即可调出。",
+   "name": "VLC for Android",
+   "repo": "videolan/vlc-android",
+   "slug": "vlc-android",
+   "tagline": "什么格式都能播的万能播放器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/mpv-android/mpv-android/releases",
+   "install": "下载 app-default 对应架构的 release APK；高级设置可通过 mpv.conf 配置文件调整。",
+   "intro": "mpv-android 是桌面端传奇播放器 mpv 的 Android 移植，基于 libmpv，解码能力和画质处理在同类里数一数二，支持各种字幕格式和外挂音轨。它的界面极简，设置项偏极客，很多高级功能要靠配置文件开启，适合愿意调教播放器的人。盒子上播放高码率本地文件时，它的流畅度和兼容性表现很好。下载时注意区分版本：普通用户选 default 版，allstorage 是特殊权限版本，debug 版不要装。它对高帧率和高码率文件的处理尤其稳，硬解失败时软解的效率也比多数播放器高。字幕渲染质量是它的一大优势，复杂特效字幕基本能还原桌面端效果。",
+   "name": "mpv-android",
+   "repo": "mpv-android/mpv-android",
+   "slug": "mpv-android",
+   "tagline": "极客向的高性能播放器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/moneytoo/Player/releases",
+   "install": "下载 Just.Player 的 APK 安装即可；老系统选带 legacy 后缀的版本。",
+   "intro": "Just Player 是基于谷歌 ExoPlayer 的开源播放器，作者的目标很克制：只做播放这一件事，做到顺手。它支持常见的视频格式、字幕、倍速和画中画，界面干净没有广告，体积也小。盒子上用它播本地和局域网文件，启动快、遥控器操作逻辑简单，适合给家人用，不用教复杂设置。它的短板是格式兼容不如 VLC 全面，冷门编码可能播不了。两个播放器可以共存，Just Player 日常主力，VLC 兜底疑难文件。它还支持手势快进和长按倍速，配飞鼠操作时很顺手。项目代码量不大，更新节奏稳健，属于装上就不用再管的那类工具。",
+   "name": "Just Player",
+   "repo": "moneytoo/Player",
+   "slug": "just-player",
+   "tagline": "基于 ExoPlayer 的简洁播放器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/localsend/localsend/releases",
+   "install": "各设备都装 LocalSend 并连同一 Wi-Fi；盒子上下载 android 对应架构 APK。",
+   "intro": "LocalSend 是开源的跨平台文件传输工具，相当于安卓和电脑之间也能用的隔空投送。手机、电脑、盒子装上它，连同一个局域网，就能互相发送文件和文字，不用登录账号，不经过云端服务器。给盒子传 APK、传字幕、传照片，用它比插 U 盘方便得多。它支持 Windows、macOS、Linux、Android 和 iOS，家里设备越杂越能体现价值。传输走局域网加密通道，速度取决于路由器，传大文件也稳。它还支持发送剪贴板文字和链接，手机上复制的地址可以直接发到盒子。接收端可以设置自动接收或逐个确认，家里多人共用盒子时建议开确认，避免误传。",
+   "name": "LocalSend",
+   "repo": "localsend/localsend",
+   "slug": "localsend",
+   "tagline": "跨平台隔空投送，局域网传文件"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/Genymobile/scrcpy/releases",
+   "install": "在电脑上下载对应系统版本；盒子开启网络 ADB 后，用 scrcpy --tcpip=盒子IP 连接。",
+   "intro": "scrcpy 是开源的安卓投屏控制工具，在电脑上就能显示盒子或手机的画面，并用键盘鼠标直接操作，延迟很低。它不需要在盒子上装应用，靠 ADB 连接工作，适合调试盒子、给家人远程演示操作、或者在电脑上录制盒子画面。项目由 Genymobile 维护，更新活跃，Windows、macOS、Linux 都能用。对普通用户它的门槛在 ADB 连接这一步，盒子要开启开发者选项的网络调试；一旦连上，体验比各种投屏软件都干净，没有广告和水印。它还支持录制画面、限制分辨率和码率，老电脑跑起来也流畅。无线连接时建议盒子和电脑在同一局域网且信号良好，否则延迟会明显上升。",
+   "name": "scrcpy",
+   "repo": "Genymobile/scrcpy",
+   "slug": "scrcpy",
+   "tagline": "电脑上显示和控制安卓设备"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/zhanghai/MaterialFiles/releases",
+   "install": "下载 app-release-universal.apk 安装；首次打开授予存储权限后即可管理 U 盘和局域网共享。",
+   "intro": "Material Files 是开源文件管理器，界面遵循 Material Design，没有广告和臃肿功能。它支持本地存储、外部 U 盘、以及 SMB、SFTP 等网络位置，还能当压缩包查看器和文本编辑器用。盒子上管理下载的 APK、字幕和视频文件，它比系统自带的文件管理器顺手，遥控器焦点移动也正常。下载时选 universal 版通用包即可，fdroid 版是给 F-Droid 渠道的。作者是中国开发者，中文支持完整。它还支持按名称、大小、时间排序和隐藏文件显示，找刚下载的安装包很快。书签功能可以把常用目录钉住，遥控器少按很多下。",
+   "name": "Material Files",
+   "repo": "zhanghai/MaterialFiles",
+   "slug": "material-files",
+   "tagline": "干净好用的开源文件管理器"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/Catfriend1/syncthing-android/releases",
+   "install": "各设备装 Syncthing 后互加设备 ID，共享文件夹并选好同步方向；盒子选对应架构 APK。",
+   "intro": "Syncthing 是开源的去中心化文件同步工具，设备之间直接同步文件夹，不经过任何云服务器。Syncthing-Fork 是它在安卓上的活跃维护版本，装在盒子和电脑、手机上配好同步目录，照片、文档、字幕包就能自动保持一致。它的同步是增量的，只传变化的部分，局域网里速度很快。适合不想把文件放网盘、又需要多设备一致的人。设置时注意盒子的存储权限和后台运行限制，同步目录别选系统关键路径。它支持版本保留，误删文件能从同步端找回旧版本。盒子长期开机时它就是一个安静的同步节点，功耗可以忽略，适合放字幕包和配置文件这类小文件自动分发。",
+   "name": "Syncthing-Fork",
+   "repo": "Catfriend1/syncthing-android",
+   "slug": "syncthing-fork",
+   "tagline": "设备间自动同步文件夹"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/nextcloud/android/releases",
+   "install": "先部署 Nextcloud 服务端，客户端登录服务器地址；盒子下载 generic 版 APK。",
+   "intro": "Nextcloud 是开源的自建云盘方案，在自己的服务器或 NAS 上部署服务端，文件、照片、日历、联系人就都归自己管。这个仓库是它的安卓客户端，装在盒子上可以浏览和播放云盘里的媒体文件，也能把盒子的文件传回服务器。它适合已经部署 Nextcloud 的用户，把盒子变成家庭云的一个终端。没有服务端的话客户端无法单独使用。下载时 generic 版是通用包，gplay 版是给谷歌商店渠道的，盒子上选 generic。它还支持自动上传照片和文件离线收藏，盒子断网时也能看已缓存内容。服务端应用市场里还有大量插件，日历、笔记、相册都能扩展。",
+   "name": "Nextcloud",
+   "repo": "nextcloud/android",
+   "slug": "nextcloud",
+   "tagline": "自建云盘的安卓客户端"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/immich-app/immich/releases",
+   "install": "先用 Docker 部署 Immich 服务端，再装客户端登录；盒子下载对应架构 release APK。",
+   "intro": "Immich 是开源的自建照片管理方案，体验对标谷歌相册：自动备份、人脸识别、时间线浏览都在自己的服务器上完成。它的安卓客户端装在盒子上，登录自家 Immich 服务，就能在电视大屏上翻看家庭相册和视频，比投屏方便。项目这两年非常活跃，功能迭代快，但服务端部署有一定门槛，需要 Docker 环境。适合有 NAS、重视照片隐私的家庭。客户端单独装没有用，必须先有 Immich 服务端。它的人脸和场景搜索都在本地服务端完成，照片不出家门。电视上看相册时支持幻灯片播放，家庭聚会时打开就是很好的氛围屏。",
+   "name": "Immich",
+   "repo": "immich-app/immich",
+   "slug": "immich",
+   "tagline": "自建相册，电视上看家庭照片"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/termux/termux-app/releases",
+   "install": "下载 github 版 universal 或对应架构 APK；装好后先 pkg update 更新软件源。",
+   "intro": "Termux 是安卓上的终端模拟器和 Linux 环境，不需要 root 就能装 Python、Node、SSH 等大量命令行工具。装在盒子上，它可以用来跑脚本、做网络诊断、挂轻量服务，是极客玩家的瑞士军刀。它的包管理器和桌面 Linux 类似，软件源维护活跃。需要注意，Termux 的 GitHub 版和应用商店版签名不同，混装会冲突，选定一个来源长期用。普通用户用不上它，但想把盒子当小服务器折腾的人离不开。它还可以装 SSH 服务端，让电脑远程登录盒子维护；也能跑定时脚本做自动备份。注意安卓的后台限制，长期任务要给它加电池优化白名单。",
+   "name": "Termux",
+   "repo": "termux/termux-app",
+   "slug": "termux",
+   "tagline": "安卓上的 Linux 终端环境"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://f-droid.org/",
+   "install": "从 f-droid.org 下载客户端 APK 安装；首次打开等软件源同步完成再搜索应用。",
+   "intro": "F-Droid 是最知名的开源安卓应用商店，只收录自由开源软件，每个应用都标注许可证和反特性（比如是否含追踪器）。装在盒子上，它能自动检查和更新从它这里装的应用，省去逐个去 GitHub 下载的麻烦。它的软件源以手机应用为主，电视适配的应用需要自己甄别，但作为开源应用的发现和更新渠道，它依然是首选。官方下载在 f-droid.org，GitHub 仓库是客户端源码。它每个应用页都标注源码链接和构建方式，透明度是其他商店没有的。盒子上建议开启自动更新检查，配合 Obtainium 分工：F-Droid 管商店应用，Obtainium 管 GitHub 应用。",
+   "name": "F-Droid",
+   "repo": "f-droid/fdroidclient",
+   "slug": "f-droid",
+   "tagline": "开源应用商店本尊"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/ImranR98/Obtainium/releases",
+   "install": "下载对应架构 APK 安装，添加应用时粘贴其 GitHub 仓库地址即可追踪更新。",
+   "intro": "Obtainium 解决一个很实际的问题：很多开源应用只在 GitHub 发布，装完之后没人提醒更新。它让你把应用的 GitHub 仓库地址加进去，之后自动检查新版并一键下载安装，相当于给 GitHub 应用补上了应用商店的更新机制。盒子上装的 SmartTube、LocalSend 等都能用它统一追更新。它还支持 F-Droid、GitLab 等多个来源。界面是手机式设计，盒子上配飞鼠操作更顺。下载选对应架构的 release 包。它支持批量导入应用列表，换盒子时一份配置就能把追踪清单搬过去。更新检查频率可调，建议设为每天一次，既及时又不打扰。",
+   "name": "Obtainium",
+   "repo": "ImranR98/Obtainium",
+   "slug": "obtainium",
+   "tagline": "直接从 GitHub 追更新"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/Droid-ify/client/releases",
+   "install": "下载 app-release.apk 安装，首次同步软件源后即可搜索安装开源应用。",
+   "intro": "Droid-ify 是 F-Droid 的第三方客户端，界面比官方客户端更现代清爽，搜索和浏览体验更好，同样只从 F-Droid 软件源获取开源应用。它支持添加自定义软件源、自动更新检查和应用详情查看。盒子上如果觉得官方 F-Droid 客户端老气，可以换它，应用数据和来源是一致的。项目完全开源，更新稳定。注意它和官方客户端装的是同一个软件源的应用，更新管理二选一即可，别两个同时管同一批应用。它还支持深色模式和应用分享，界面在电视大屏上放大后依然清晰。软件源同步速度比官方客户端快一些，弱网环境下体验差别明显。",
+   "name": "Droid-ify",
+   "repo": "Droid-ify/client",
+   "slug": "droid-ify",
+   "tagline": "更清爽的 F-Droid 客户端"
+  }
+ ],
+ "categories": [
+  "点播",
+  "直播",
+  "工具",
+  "文件",
+  "系统"
+ ],
+ "site": {
+  "description": "为电视盒子与 Android TV 精选的开源应用目录：中文介绍、版本同步、下载直达开发者官方 Release。",
+  "domain": "https://app.tvbox.org",
+  "main_site": "https://www.tvbox.org",
+  "name": "TVBox 开源应用"
+ }
+}
