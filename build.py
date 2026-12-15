@@ -4,8 +4,9 @@
 用法:
   python3 build.py            # 用 data/cache.json 生成 dist/
   python3 build.py --sync     # 先从 GitHub API 同步版本/Star/许可证，再生成
-环境变量 GITHUB_TOKEN 可选；无 token 时匿名限流 60 次/小时，
-20 个应用每轮约 40 次请求，每日同步一次足够。同步失败保留旧缓存。
+环境变量 GITHUB_TOKEN 可选；无 token 时匿名限流 60 次/小时。
+应用扩到 100 个后每轮只同步最久未同步的 SYNC_LIMIT 个（默认 25，
+约 50 次请求），其余保留缓存，数日轮完一圈。同步失败保留旧缓存。
 """
 import argparse, html, json, os, shutil, sys, urllib.request, urllib.error
 from datetime import date
@@ -30,7 +31,12 @@ def gh(path):
         return json.load(r)
 
 def sync(apps, cache):
-    for app in apps:
+    limit = int(os.environ.get("SYNC_LIMIT", "25"))
+    queue = sorted(apps, key=lambda a: cache.get(a["slug"], {}).get("synced_at", ""))
+    if len(queue) > limit:
+        print(f"[sync] {len(apps)} apps, this run syncs {limit} oldest")
+        queue = queue[:limit]
+    for app in queue:
         slug, repo = app["slug"], app["repo"]
         entry = cache.get(slug, {})
         try:
@@ -115,6 +121,7 @@ def build(cfg, cache):
 <div class="tools"><input id="q" type="search" placeholder="搜索应用，如 SmartTube、文件、投屏" aria-label="搜索应用">
 <div class="filters">{cats}</div></div></section>
 <section class="grid">{''.join(cards)}</section>
+<p class="morewrap"><button id="more" type="button">加载更多应用</button></p>
 <p class="empty" hidden>没有匹配的应用，换个关键词试试。</p></main>""" + foot(site)
     (DIST / "index.html").write_text(index, encoding="utf-8")
 

@@ -4,3 +4,4 @@ __pycache__/
 .env
 sync.log
 .DS_Store
+expand/

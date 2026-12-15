@@ -199,6 +199,806 @@
    "repo": "Droid-ify/client",
    "slug": "droid-ify",
    "tagline": "更清爽的 F-Droid 客户端"
+  },
+  {
+   "name": "Findroid",
+   "slug": "findroid",
+   "repo": "jarnedemeulemeester/findroid",
+   "category": "点播",
+   "tagline": "原生界面的第三方 Jellyfin 客户端",
+   "download_url": "https://github.com/jarnedemeulemeester/findroid/releases",
+   "install": "先部署 Jellyfin 服务端，再下载 APK 安装，填服务器地址登录；注意它对服务端版本有最低要求。",
+   "intro": "Findroid 是第三方 Jellyfin 安卓客户端，界面用原生方式重做，海报墙、剧集列表和播放页都比套网页的官方移动版更利落。它需要先有一台 Jellyfin 服务端，登录自家服务器后就能浏览电影和剧集，观看进度会同步回服务端，手机上看一半，盒子上能接着看。项目还处在较早阶段，作者自己也提醒会有 bug，适合愿意尝鲜、想给盒子换个清爽界面的 Jellyfin 用户；追求稳妥的人继续用官方 Android TV 客户端更省心。它不提供任何内容，片库完全来自你自己的服务器。下载认准官方仓库的 Release，第三方打包站不要碰，免得装到被改过的版本。"
+  },
+  {
+   "name": "Nova Video Player",
+   "slug": "nova-video-player",
+   "repo": "nova-video-player/aos-AVP",
+   "category": "点播",
+   "tagline": "为电视和盒子设计的本地媒体库播放器",
+   "download_url": "https://github.com/nova-video-player/aos-AVP/releases",
+   "install": "从官方 Release 下载 APK（盒子多选 arm64 版），首次打开添加本地或局域网媒体目录。",
+   "intro": "Nova Video Player 是 Archos 播放器社区版的开源延续，明确为手机、平板和 Android TV 设计，遥控器操作是它的一等公民。它不只是播文件，还会扫描本地和局域网共享里的电影剧集，自动刮削海报和简介，排成海报墙，观看进度也记得住。家里有一堆存放在 NAS 或移动硬盘里的收藏、又不想搭媒体服务器的人，装它就能把盒子变成像样的点播终端。字幕和音轨切换、倍速这些常用功能都在播放页里。它不带任何内容源，播什么完全取决于你自己的文件。刮削走的是公开元数据服务，文件名起得规范一点，匹配准确率会高很多。"
+  },
+  {
+   "name": "Next Player",
+   "slug": "next-player",
+   "repo": "anilbeesetti/nextplayer",
+   "category": "工具",
+   "tagline": "基于 Media3 的现代安卓播放器",
+   "download_url": "https://github.com/anilbeesetti/nextplayer/releases",
+   "install": "从官方 Release 下载对应架构 APK，盒子多选 arm64-v8a 或 universal 通用包。",
+   "intro": "Next Player 是用 Kotlin 写的安卓原生播放器，底层基于谷歌的 Media3，界面是干净的 Material 风格，没有广告，权限也克制。它支持本地和网络播放、字幕与音轨切换、画中画和后台播放，日常播盒子里的文件完全够用。项目仍在开发中，作者明说会有 bug，更新倒是很勤。适合想要一个现代、轻快播放器的人，尤其是不喜欢老式界面、又用不上 VLC 那么多冷门格式支持的场景。冷门编码和复杂特效字幕不是它的强项，遇到播不了的文件，换 mpv 系播放器兜底。下载只认官方仓库，签名指纹在项目页有公示，可自行核对。"
+  },
+  {
+   "name": "mpvKt",
+   "slug": "mpvkt",
+   "repo": "abdallahmehiz/mpvKt",
+   "category": "工具",
+   "tagline": "给 mpv 内核换上现代界面的播放器",
+   "download_url": "https://github.com/abdallahmehiz/mpvKt/releases",
+   "install": "从官方 Release 下载对应架构 APK；正式版更新慢，想用新功能可看项目提供的每日构建。",
+   "intro": "mpvKt 把桌面端传奇播放器 mpv 的内核搬进了一个用 Jetpack Compose 写的现代界面里，解码能力和字幕渲染继承了 mpv 的强项，操作却比原版 mpv-android 友好得多。盒子上播高码率本地文件、外挂复杂特效字幕，它的表现都数一数二。需要知道的是，它的正式版 Release 更新比较慢，代码仓库倒是一直在提交，想要新修复的人可以关注项目提供的每日构建，但稳定性要自己掂量。适合对画质和字幕有要求、愿意花点时间调设置的人；只想点开就播的家人用户，选更简单的播放器更省事。界面语言和手势操作也比原版更贴近日常使用习惯。"
+  },
+  {
+   "name": "LibreTube",
+   "slug": "libretube",
+   "repo": "libre-tube/LibreTube",
+   "category": "点播",
+   "tagline": "不依赖谷歌服务的 YouTube 前端",
+   "download_url": "https://github.com/libre-tube/LibreTube/releases",
+   "install": "下载官方 Release 的 APK 安装，盒子上建议配飞鼠；装稳定版，别装 nightly 每日构建。",
+   "intro": "LibreTube 是安卓上的 YouTube 第三方前端，不需要谷歌服务和账号就能看视频，订阅、播放列表都存在本地，还支持后台播放、画中画和下载。它内置了跳过赞助片段等社区功能，隐私上尽量不让谷歌追踪你。界面是手机式设计，在盒子上用遥控器操作不算顺手，配飞鼠或蓝牙鼠标体验会好很多，定位更像是盒子上的备用观看渠道，或者手机和平板的主力。它与 Google 没有隶属关系，接口变动时偶尔会解析失败，等官方更新修复即可，千万别去下所谓的修复版。订阅数据记得定期导出备份，换设备时能直接导入。盒子上建议把它和 SmartTube 搭配，一个主力一个备用。"
+  },
+  {
+   "name": "PipePipe",
+   "slug": "pipepipe",
+   "repo": "InfinityLoop1308/PipePipe",
+   "category": "点播",
+   "tagline": "支持 YouTube、B站、NicoNico 的流媒体客户端",
+   "download_url": "https://github.com/InfinityLoop1308/PipePipe/releases",
+   "install": "从官方 Release 下载 APK 安装；盒子上配飞鼠操作更顺，订阅可本地导出备份。",
+   "intro": "PipePipe 是 NewPipe 的一个活跃分支，在原版基础上把支持的平台扩到了 YouTube、Bilibili、NicoNico 等多个站点，还加了内容过滤和插件扩展。无广告、无需账号、订阅本地保存这些 NewPipe 的老本行都保留了，更新节奏比原版更密。盒子用户用它的理由很实际：一个应用里就能看几个平台的内容，不用在不同客户端之间跳。界面同样是手机式布局，遥控器操作需要适应，飞鼠是更好的搭档。平台接口变化时解析可能短暂失效，跟随官方版本更新就好。插件请只装可信来源，陌生插件等于把账号和数据交给陌生人。"
+  },
+  {
+   "name": "Moonlight Android",
+   "slug": "moonlight-android",
+   "repo": "moonlight-stream/moonlight-android",
+   "category": "工具",
+   "tagline": "把电脑游戏串流到盒子上玩",
+   "download_url": "https://github.com/moonlight-stream/moonlight-android/releases",
+   "install": "盒子装 Moonlight，游戏电脑装 Sunshine，同一局域网内配对后即可串流，建议有线网络。",
+   "intro": "Moonlight 是开源的游戏串流客户端，能把家里电脑上运行的游戏画面低延迟地投到盒子的大屏上，手柄操作也一并传回去。英伟达的 GameStream 服务停掉之后，它的搭档换成了开源的 Sunshine，整套方案不依赖任何厂商云服务。盒子性能不用强，负责解码画面即可，真正的算力在电脑那端。适合想在客厅电视上玩电脑游戏、又不想把主机搬来搬去的人。体验好坏主要看局域网质量，盒子和电脑都接网线最稳，无线的话尽量用 5GHz 频段并靠近路由器。串流的是你自己电脑的画面，游戏该买还是要买。手柄直接连盒子蓝牙即可，不用再插接收器折腾。"
+  },
+  {
+   "name": "Sunshine",
+   "slug": "sunshine",
+   "repo": "SunshineStream/Sunshine",
+   "category": "工具",
+   "tagline": "Moonlight 的开源串流服务端",
+   "download_url": "https://github.com/SunshineStream/Sunshine/releases",
+   "install": "装在游戏电脑上（Windows/Linux/macOS 都有包），装好后在网页管理界面里与 Moonlight 配对。",
+   "intro": "Sunshine 是装在游戏电脑上的开源串流服务端，和盒子上的 Moonlight 是一对：它负责抓取电脑画面、用显卡硬件编码，再通过局域网发给盒子。英伟达停掉 GameStream 之后，它成了这条路线的事实标准，而且不挑显卡品牌，AMD、Intel、NVIDIA 都能跑。配置在浏览器打开的管理页面里完成，配对时输入盒子上显示的 PIN 码即可。它适合已经有游戏电脑、想把画面送到客厅电视的人，延迟控制得好时，手感接近直连。注意它运行在电脑端，盒子只装 Moonlight；两台设备同网段、优先有线，是体验的地基。"
+  },
+  {
+   "name": "FreeTube",
+   "slug": "freetube",
+   "repo": "FreeTubeApp/FreeTube",
+   "category": "点播",
+   "tagline": "桌面端注重隐私的 YouTube 播放器",
+   "download_url": "https://github.com/FreeTubeApp/FreeTube/releases",
+   "install": "这是桌面应用，装在 Windows/macOS/Linux 电脑上；盒子用户可配合串流或投屏在大屏观看。",
+   "intro": "FreeTube 是桌面端的开源 YouTube 播放器，主打隐私：不用登录谷歌账号，订阅和历史都存在本地，播放时不带广告和追踪。它支持订阅分组、播放列表、画中画等完整功能，更新非常活跃，目前仍标注为 Beta 版。它没有安卓版，盒子上装不了，收录它是因为不少盒子用户的观看链路里有一台电脑——在电脑上用 FreeTube 整理订阅，再通过串流或投屏送到电视，是很常见的组合。只想在盒子上直接看的人，应该选 SmartTube 或 LibreTube 这类安卓客户端。下载认准官方仓库，Beta 阶段偶有小毛病，订阅数据记得导出备份。"
+  },
+  {
+   "name": "Invidious",
+   "slug": "invidious",
+   "repo": "iv-org/invidious",
+   "category": "点播",
+   "tagline": "可自建的 YouTube 替代前端",
+   "download_url": "https://github.com/iv-org/invidious/releases",
+   "install": "在服务器或 NAS 上按官方文档用 Docker 部署，盒子浏览器打开自建实例地址即可观看。",
+   "intro": "Invidious 是 YouTube 的开源替代前端，运行在自己的服务器上，盒子、手机、电脑用浏览器打开就能看视频，不需要谷歌账号，订阅和偏好存在自家实例里。它提供轻量网页界面和 API，LibreTube 等客户端也能接它的数据。对盒子用户来说，自建实例的价值在于可控：界面干净、没有广告、数据不出家门。代价是部署和维护需要一点服务器经验，YouTube 接口变动时实例可能短暂不可用，要跟随版本更新。公共实例的可用性参差不齐，能自建就别依赖陌生人运营的实例，更不要在公共实例上存重要订阅。实例地址收藏到盒子浏览器首页，打开就能接着看。"
+  },
+  {
+   "name": "PeerTube",
+   "slug": "peertube",
+   "repo": "Chocobozzz/PeerTube",
+   "category": "点播",
+   "tagline": "去中心化的自建视频平台",
+   "download_url": "https://github.com/Chocobozzz/PeerTube/releases",
+   "install": "在服务器上按官方文档部署（Docker 或手动安装），盒子浏览器打开实例即可观看和订阅。",
+   "intro": "PeerTube 是开源的去中心化视频平台，任何人都能搭自己的实例，实例之间通过联邦协议互通，频道和视频可以跨站订阅，播放时还会用 P2P 分担带宽。它由法国非营利组织 Framasoft 长期维护，更新稳定。它和 YouTube 的关系更像邮箱和 Gmail：没有一家公司能决定整个网络的规则。对盒子用户，它的意义在于多了一个正版内容的观看渠道——许多机构、创作者在 PeerTube 上有官方频道，浏览器打开就能在大屏看。想自己运营实例的人需要服务器和域名，普通观众选一个信誉好的公共实例即可，内容合法性由实例运营方把关。"
+  },
+  {
+   "name": "Owncast",
+   "slug": "owncast",
+   "repo": "owncast/owncast",
+   "category": "直播",
+   "tagline": "自建单人直播间，带聊天室",
+   "download_url": "https://github.com/owncast/owncast/releases",
+   "install": "在服务器上用 Docker 或二进制部署，推流软件填 RTMP 地址即可开播，观众浏览器打开观看。",
+   "intro": "Owncast 是开源的自建直播服务器，一个人就能运营自己的直播间：推流、播放页、聊天室都打包好了，不依赖任何直播平台的账号和审核规则。用 OBS 等推流软件把画面发到自己的服务器，观众打开网页就能看，盒子浏览器同样能打开观看页。它适合想做小范围直播的人，比如家庭活动、社区分享、自己的频道练手，观众规模不大时一台普通云服务器就够。带宽是主要成本，观众一多就要考虑转码和分发。它只提供直播工具，播什么内容、是否合规，完全由运营者自己负责，公开开播前先想清楚这一点。聊天室支持审核和禁言，小圈子直播够用了，录播文件也能留在自己服务器上随时回放。"
+  },
+  {
+   "name": "Streamlink",
+   "slug": "streamlink",
+   "repo": "streamlink/streamlink",
+   "category": "直播",
+   "tagline": "把网络直播流送进本地播放器",
+   "download_url": "https://github.com/streamlink/streamlink/releases",
+   "install": "在电脑或 NAS 上用 pip 或官方安装包安装，命令行指定直播地址和播放器即可播放或录制。",
+   "intro": "Streamlink 是命令行工具，能把各大平台的直播流解析出来，送进 VLC、mpv 这类本地播放器播放，也可以直接录制成文件。它的插件系统覆盖了大量直播服务，更新跟得很紧，平台改接口时通常很快修复。对盒子用户的用处是间接但实在的：在 NAS 或电脑上用它把直播转成局域网可播的流、或者定时录制自己有权观看的节目，再在盒子上回放，避开网页播放器的广告和卡顿。它没有图形界面，需要一点命令行基础。录制和观看都请遵守平台条款和版权规定，工具本身不提供任何内容。配合定时任务，它还能守着直播间自动开录，录好的文件放进媒体库，盒子端直接就能播。"
+  },
+  {
+   "name": "yt-dlp",
+   "slug": "yt-dlp",
+   "repo": "yt-dlp/yt-dlp",
+   "category": "工具",
+   "tagline": "功能强大的命令行音视频下载器",
+   "download_url": "https://github.com/yt-dlp/yt-dlp/releases",
+   "install": "下载对应平台的官方二进制或用 pip 安装；盒子用户多在电脑/NAS 上下载后局域网播放。",
+   "intro": "yt-dlp 是 youtube-dl 的活跃后继者，命令行下载工具，支持上千个站点的音视频保存，画质选择、字幕下载、播放列表批量处理、格式合并这些功能一应俱全，更新频率在同类里无人能及。它没有图形界面，盒子用户通常在电脑或 NAS 上用它把自己有权保存的内容下载下来，再通过局域网在盒子上播放，离线观看不受网络波动影响。参数很多，常用组合写成配置文件后一劳永逸。下载内容请遵守版权和平台条款，只保存自己有权保存的视频。认准官方仓库的 Release，网上流传的所谓增强版不要碰。下载速度和断点续传都比浏览器插件靠谱得多。"
+  },
+  {
+   "name": "Jellyfin Server",
+   "slug": "jellyfin-server",
+   "repo": "jellyfin/jellyfin",
+   "category": "点播",
+   "tagline": "开源自建媒体服务器本体",
+   "download_url": "https://github.com/jellyfin/jellyfin/releases",
+   "install": "在 NAS 或电脑上用 Docker 或官方安装包部署，浏览器完成初始化后添加媒体库目录。",
+   "intro": "Jellyfin 服务端是整套自建媒体库方案的心脏：把电影、剧集、音乐放进它管理的目录，它负责刮削海报简介、记录观看进度、按需转码，再把内容分发给盒子、手机、电脑上的客户端。完全开源免费，没有订阅费和功能阉割，多用户、家长控制、字幕管理都齐全。盒子上的 Jellyfin 客户端、Findroid、Finamp 连的都是它。适合有 NAS 或闲置电脑、想把本地收藏正规化的人。部署门槛不高，Docker 一条命令起步；真正花时间的是整理文件命名，命名规范了刮削才准。片库内容请使用自己有权拥有的媒体。"
+  },
+  {
+   "name": "Navidrome",
+   "slug": "navidrome",
+   "repo": "navidrome/navidrome",
+   "category": "点播",
+   "tagline": "把本地音乐变成私人流媒体服务",
+   "download_url": "https://github.com/navidrome/navidrome/releases",
+   "install": "在 NAS 或服务器上用 Docker 或官方二进制部署，指向音乐文件夹后用浏览器或兼容客户端收听。",
+   "intro": "Navidrome 是开源的自建音乐服务器，把你收藏的音乐文件变成一个私人流媒体服务：网页播放器、歌单、收藏、播放统计都有，还兼容 Subsonic 协议，一大批第三方客户端能直接连。资源占用很小，树莓派级别的设备都能跑，扫描和转码也利落。盒子用户可以在电视上打开它的网页界面听歌，或者用兼容客户端把客厅音响利用起来。适合有大量本地音乐收藏、不想被流媒体平台的曲库和算法牵着走的人。音乐文件请使用自己合法拥有的副本。部署时记得给数据目录做备份，歌单和收藏记录都在里面。转码功能能把无损文件实时压成适合网络播放的码率。"
+  },
+  {
+   "name": "Audiobookshelf App",
+   "slug": "audiobookshelf-app",
+   "repo": "advplyr/audiobookshelf-app",
+   "category": "点播",
+   "tagline": "自建有声书与播客服务的官方客户端",
+   "download_url": "https://github.com/advplyr/audiobookshelf-app/releases",
+   "install": "先部署 Audiobookshelf 服务端，再装此客户端登录；目前仍是 Beta 版，下载选官方 Release 的 APK。",
+   "intro": "Audiobookshelf 是自建有声书和播客服务器，这个仓库是它的官方安卓客户端。服务端部署在 NAS 或服务器上管理你的有声书和播客订阅，客户端负责播放、下载离线听、同步进度，倍速、睡眠定时这些听书刚需都有。装在盒子上，睡前在电视上放一章有声书，或者白天当播客播放器，都很顺手。客户端目前仍是 Beta 状态，功能在持续补齐，偶有小问题要有心理准备。没有服务端的话它单独装了没法用，顺序别搞反。有声书和播客请使用自己有权收听的内容，进度同步依赖服务端正常运行。播客订阅通过 RSS 添加，更新会自动同步到服务端。"
+  },
+  {
+   "name": "Finamp",
+   "slug": "finamp",
+   "repo": "finamp-app/finamp",
+   "category": "点播",
+   "tagline": "为 Jellyfin 打造的音乐播放器",
+   "download_url": "https://github.com/finamp-app/finamp/releases",
+   "install": "先有 Jellyfin 服务端并建好音乐库，再下载 APK 安装登录；盒子上配飞鼠操作更顺。",
+   "intro": "Finamp 是专为 Jellyfin 音乐库做的开源播放器，目标是让自建音乐库用起来像主流流媒体应用一样顺手：专辑墙、歌单、离线下载、后台播放都齐全，界面也清爽。它只连 Jellyfin，不接任何商业音乐服务，听的全是你自己服务器上的收藏。盒子用户如果已经用 Jellyfin 管电影，顺手把音乐也放进去，客厅电视就能当音乐播放器用，配上音响效果不错。它需要先有 Jellyfin 服务端和整理好的音乐库，单独安装没有内容可播。下载认准官方仓库的 Release，离线下载的歌曲会占存储空间，盒子容量小的话注意清理。"
+  },
+  {
+   "name": "AntennaPod",
+   "slug": "antennapod",
+   "repo": "AntennaPod/AntennaPod",
+   "category": "点播",
+   "tagline": "老牌开源播客管理器",
+   "download_url": "https://github.com/AntennaPod/AntennaPod/releases",
+   "install": "从官方 Release 下载 APK 或通过 F-Droid 安装，盒子上配飞鼠浏览订阅更方便。",
+   "intro": "AntennaPod 是安卓上资历最老的开源播客应用之一，订阅管理、自动下载、播放队列、倍速、睡眠定时这些功能打磨了很多年，没有广告也不追踪用户。播客靠 RSS 订阅，不依赖任何平台账号，节目源完全由你自己选。装在盒子上，它可以把客厅电视变成播客播放器，做家务、吃饭时放着听很合适；界面是手机式布局，配飞鼠操作更顺。订阅数据支持导出备份，换设备不丢。它只是一个播客客户端，内容来自你订阅的节目源。自动下载记得设置只在 Wi-Fi 下进行，免得占满盒子存储。播放速度调节和跳过静音片段，对听访谈类节目尤其实用。"
+  },
+  {
+   "name": "Jellyfin Android",
+   "slug": "jellyfin-android",
+   "repo": "jellyfin/jellyfin-android",
+   "category": "点播",
+   "tagline": "Jellyfin 官方安卓移动客户端",
+   "download_url": "https://github.com/jellyfin/jellyfin-android/releases",
+   "install": "先部署 Jellyfin 服务端，再装此客户端登录；盒子上优先用 Android TV 版，这个更适合手机平板。",
+   "intro": "这是 Jellyfin 官方的安卓移动客户端，和电视端的 Android TV 版是两个应用：这个面向手机和平板，界面与官方网页端整合，支持离线下载。它收录进来的理由是给盒子用户配齐生态——在手机上用它浏览片库、下载剧集、远程控制播放，再回到盒子大屏接着看，进度都是同步的。下载时注意版本区别：带 Chromecast 支持的版本和完全自由的 libre 版本分开发布，盒子环境没有谷歌服务的，选 libre 版更省事。它需要自建 Jellyfin 服务端才能用，不提供任何内容。追求电视遥控器体验的，盒子上请装 Android TV 版而不是这个。"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/KDE/kdeconnect-android/releases",
+   "install": "盒子和手机/电脑都装 KDE Connect，连同一局域网后互相配对并按需开启插件权限。",
+   "intro": "KDE Connect 最初是 KDE 桌面与安卓手机的互联工具，装到电视盒子上同样好用。配对之后，手机可以当盒子的触控板和键盘，输入搜索关键词不用再用遥控器逐字选；剪贴板能在设备间同步，手机上复制的链接直接粘到盒子。文件发送、远程控制媒体播放、查看通知这些插件按需开启，不用的关掉即可。它适合家里有 Linux 电脑或多台安卓设备的人，盒子、手机、电脑形成一个互通的小圈子。注意两台设备要在同一局域网，盒子后台限制太严时连接会断，需要把应用加入电池优化白名单。配对时核对验证码再确认，避免连到邻居的设备。",
+   "name": "KDE Connect",
+   "repo": "KDE/kdeconnect-android",
+   "slug": "kde-connect",
+   "tagline": "手机与盒子互联的开源桥梁"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/schlagmichdoch/PairDrop/releases",
+   "install": "无需安装，盒子和手机浏览器打开 PairDrop 官方站点，连同一局域网即可互传。",
+   "intro": "PairDrop 是 Snapdrop 的活跃续作，思路很简单：打开网页，同一局域网里的设备互相可见，点一下就能传文件和文字，不用装应用、不用注册账号。给盒子传 APK、字幕或照片时，手机浏览器打开页面选中盒子，文件就过去了，临时传一次的场景比装专门的传输应用更省事。传输走 WebRTC 点对点加密，文件不经过服务器。它适合不想多装软件、设备五花八门的家庭。盒子端需要浏览器能正常打开页面并保持前台，传大文件时别切走。公共网络下慎用，避免误传给陌生设备。家里来客人要分享照片时，这个零安装的办法往往是最快的选择。",
+   "name": "PairDrop",
+   "repo": "schlagmichdoch/PairDrop",
+   "slug": "pairdrop",
+   "tagline": "浏览器里就能用的隔空投送"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/RobinLinus/snapdrop/releases",
+   "install": "盒子与手机浏览器打开 Snapdrop 官方站点，连同一 Wi-Fi 后点选设备发送。",
+   "intro": "Snapdrop 是局域网网页传文件的代表作，后来许多同类工具都受它启发。用法没有门槛：设备连同一个 Wi-Fi，浏览器打开页面，彼此就会出现在屏幕上，点对方头像选文件即可发送，文字也能直接发。它不依赖账号和云端，文件通过 WebRTC 在设备间直传。对盒子用户，它的价值在于零安装，临时把手机里的安装包、图片发到电视上看，一分钟搞定。项目更新节奏比 PairDrop 慢一些，新设备兼容遇到问题可以换 PairDrop 试试。盒子浏览器性能弱时传大文件要耐心，期间保持页面在前台。它也是理解同类工具原理的好样本，代码量不大且完全公开。",
+   "name": "Snapdrop",
+   "repo": "RobinLinus/snapdrop",
+   "slug": "snapdrop",
+   "tagline": "局域网文件传输的网页老将"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/xbmc/Kore/releases",
+   "install": "在手机上安装 Kore，与盒子连同一局域网，开启 Kodi 的远程控制后配对。",
+   "intro": "Kore 是 Kodi 官方出品的安卓遥控应用，装在手机上就能控制盒子里的 Kodi。除了基本的方向键和播放控制，它还能浏览 Kodi 的电影、剧集和音乐库，点海报直接在电视上播放，搜索也用手机键盘输入，比遥控器快得多。正在播放的内容、进度、字幕和音轨切换都能在手机上完成。它适合把 Kodi 当主力媒体中心的人，尤其家里遥控器经常找不到的时候。使用前要在 Kodi 设置里开启允许远程控制，手机和盒子连同一局域网。多个盒子可以分别添加，切换时认清名称。手机没电时遥控器照样能用，两者并不冲突，可以按习惯混着来。",
+   "name": "Kore",
+   "repo": "xbmc/Kore",
+   "slug": "kore",
+   "tagline": "Kodi 官方手机遥控器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/rom1v/sndcpy/releases",
+   "install": "在电脑上下载 sndcpy，盒子开启 USB 或网络调试后按官方说明连接运行。",
+   "intro": "sndcpy 出自 scrcpy 作者之手，解决一个具体问题：把安卓设备的声音转发到电脑上播放。盒子接的音箱或电视扬声器不给力时，可以让声音从电脑的耳机或音箱出来；录制盒子画面时，也能把声音一并采集。它通过 ADB 连接工作，不需要在盒子上装常驻应用，原理干净。适合做盒子演示录屏、或想用电脑耳机听电视声音的人。门槛在 ADB 调试连接，盒子要开启开发者选项。不同安卓版本对音频捕获的限制不同，个别应用的声音可能转发不了，这是系统层面的限制。延迟控制得不错，看视频时音画基本同步，不会有明显错位感。用完断开即可。",
+   "name": "sndcpy",
+   "repo": "rom1v/sndcpy",
+   "slug": "sndcpy",
+   "tagline": "把盒子声音转发到电脑"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/connectbot/connectbot/releases",
+   "install": "下载 APK 安装后添加服务器地址与账号；盒子上建议配蓝牙键盘使用。",
+   "intro": "ConnectBot 是安卓平台老牌的开源 SSH 客户端，装在盒子上可以远程登录家里的 NAS、路由器或云服务器，敲命令维护设备，不用再开电脑。它支持密钥登录、端口转发和多个会话，终端配色与字体大小可调。盒子长期开机，偶尔需要查一下服务器状态、重启某个服务，用它很顺手。前提是配一把蓝牙键盘，遥控器输入命令会非常痛苦。它适合有自建服务器、习惯命令行的用户。私钥文件要妥善保管，盒子是全家共用设备时，给 ConnectBot 设置好锁屏密码再存密钥。会话可以保存成书签，常用的几台机器点一下就能连上，省去反复输入。",
+   "name": "ConnectBot",
+   "repo": "connectbot/connectbot",
+   "slug": "connectbot",
+   "tagline": "安卓上的开源 SSH 客户端"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/Waboodoo/HTTP-Shortcuts/releases",
+   "install": "下载 APK 安装后新建快捷方式，填入目标 URL 与请求方式即可使用。",
+   "intro": "HTTP Shortcuts 能把任意 HTTP 请求做成桌面快捷方式，点一下就发出。盒子场景里它很实用：触发 NAS 上的自动化接口、调用智能家居的本地 API、让下载服务器开始任务，都可以做成图标放在主屏，家人也能一键操作。它支持自定义请求头、参数、变量和脚本，简单的定时触发也能实现。项目完全开源，更新活跃。适合家里有自建服务、想把复杂操作简化成一个按钮的人。注意请求里若带令牌等敏感信息，别把快捷方式导出分享；触发删除类接口前先想清楚，按钮太顺手也容易误触。快捷方式还能加确认弹窗，重要操作多一步确认更安心。",
+   "name": "HTTP Shortcuts",
+   "repo": "Waboodoo/HTTP-Shortcuts",
+   "slug": "http-shortcuts",
+   "tagline": "一键触发 HTTP 请求的快捷方式"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/renyuneyun/Easer/releases",
+   "install": "下载 APK 安装后按条件与动作创建规则；需要给它相应的系统权限。",
+   "intro": "Easer 是开源的安卓自动化应用，思路和 Tasker 类似：设定条件，满足时自动执行动作。装在盒子上可以玩出不少花样，比如开机自动打开某个应用、连上家里 Wi-Fi 后同步文件、深夜自动降低音量。它的规则由事件、条件和动作组合，界面相对克制，没有广告。适合喜欢把盒子调教成自动运行状态的人，比如给老人用的盒子开机直达直播界面。自动化权限给得越多越要谨慎，只开需要的。规则先小范围测试，确认不会误触发再长期启用，免得盒子半夜自己亮屏。规则可以导出备份，换盒子时导入即可，不用从头再配一遍。慢慢调就好。",
+   "name": "Easer",
+   "repo": "renyuneyun/Easer",
+   "slug": "easer",
+   "tagline": "开源的安卓自动化工具"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/junkfood02/Seal/releases",
+   "install": "下载 APK 安装，粘贴视频链接后选择清晰度与格式下载到本地。",
+   "intro": "Seal 是安卓上口碑很好的开源下载器，内核是著名的 yt-dlp，支持把许多视频站点的公开内容下载到本地，选清晰度、只要音频、嵌入字幕这些选项都齐全。装在盒子上或手机上，把想留存的讲座、公开课、自己上传的视频存下来离线看，不受网络波动影响。界面是 Material You 风格，操作直观，下载模板可以保存常用参数。请只下载自己有权保存的内容，遵守各站点条款。站点接口变动时解析可能暂时失败，等作者更新即可，别去装来路不明的修复版。它还支持从分享菜单直接接收链接，在其他应用里看到视频顺手就能存。用起来很顺手。",
+   "name": "Seal",
+   "repo": "junkfood02/Seal",
+   "slug": "seal",
+   "tagline": "基于 yt-dlp 的视频下载器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/deniscerri/ytdlnis/releases",
+   "install": "下载 APK 安装，分享或粘贴链接后按需选择格式、字幕与保存目录。",
+   "intro": "YTDLnis 同样基于 yt-dlp，但功能堆得更满：批量下载、播放列表、字幕与封面嵌入、下载历史、定时任务都有，设置项细到可以给不同站点配不同模板。盒子上装它，配合大容量移动硬盘，可以把有权保存的公开视频系统地归档成离线库，之后用 Kodi 或 Jellyfin 整理播放。它适合下载需求频繁、喜欢精细控制格式的人；只想偶尔存一个视频，Seal 更简单。下载内容请限于自己有权保存的范围。初次使用建议先看一遍设置里的目录与命名规则，避免文件散落各处难找。下载完成有通知提醒，大文件挂着下也不用一直盯着屏幕等。",
+   "name": "YTDLnis",
+   "repo": "deniscerri/ytdlnis",
+   "slug": "ytdlnis",
+   "tagline": "功能全面的 yt-dlp 安卓前端"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/gopeedlab/gopeed/releases",
+   "install": "下载对应平台安装包；盒子选安卓版，装好后粘贴链接或导入种子。",
+   "intro": "Gopeed 是国产开源下载器，界面现代，支持 HTTP、磁力链接、种子等多种协议，还能通过扩展处理更多站点。它有 Windows、macOS、Linux 和安卓版本，装在盒子上可以接管大文件下载，断点续传和限速都支持。下载好的影片直接用盒子播放器打开，不用在电脑和电视之间倒腾。它适合需要一个全能下载工具、又不想用臃肿商业软件的人。种子与磁力只用于下载自己有权获取的内容。盒子存储空间有限，大文件建议下载到外接硬盘，并留意散热与长期写入的稳定性。任务列表清晰，速度和剩余时间一目了然，家人也能看懂进度。",
+   "name": "Gopeed",
+   "repo": "gopeedlab/gopeed",
+   "slug": "gopeed",
+   "tagline": "支持多协议的现代下载器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/amir1376/ab-download-manager/releases",
+   "install": "下载对应平台版本；安卓版装好后可设为浏览器下载的接管工具。",
+   "intro": "AB Download Manager 是一款开源下载管理器，主打多线程加速和断点续传，界面干净没有广告。它支持浏览器集成，点下载链接就能自动接管，队列、限速、分类保存这些下载管理的基本功都齐全。装在盒子上下载大体积安装包或公开资料时，多线程能把家里宽带跑满，比浏览器自带下载稳得多。它适合经常下大文件、受够了商业下载软件弹窗的人。注意多线程对部分服务器不友好，遇到下载异常可以降低线程数。下载来源请认准官方，文件下完先核对大小再安装使用。下载分类能按文件类型自动归档，安装包和视频不会混在一起。这点很实用。",
+   "name": "AB Download Manager",
+   "repo": "amir1376/ab-download-manager",
+   "slug": "ab-download-manager",
+   "tagline": "轻量快速的开源下载管理器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/proninyaroslav/libretorrent/releases",
+   "install": "下载 APK 安装，添加种子或磁力链接并选择保存目录后开始下载。",
+   "intro": "LibreTorrent 是安卓平台少有的正经开源 BitTorrent 客户端，界面清爽，支持磁力链接、种子文件、限速、仅 Wi-Fi 下载和下载完成通知。盒子长期开机又接了移动硬盘的话，它可以安静地把公开资源的种子下完，比如 Linux 发行版镜像、开源软件的离线包，之后直接在电视上使用。它没有广告和追踪，权限要求克制。请只下载自己有权获取的内容，尊重版权。盒子做种子下载要注意存储写入寿命和发热，任务别开太多；运营商网络环境不同，连接数太高可能影响家里其他设备上网。它还支持按文件选择下载，合集里只想要其中几集时不用整包下完。",
+   "name": "LibreTorrent",
+   "repo": "proninyaroslav/libretorrent",
+   "slug": "libretorrent",
+   "tagline": "安卓上的开源种子客户端"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/aria2/aria2/releases",
+   "install": "在电脑或 NAS 上按官方文档安装；盒子上可通过 Termux 部署后配合前端使用。",
+   "intro": "aria2 是大名鼎鼎的开源下载引擎，Motrix、AriaNg 等许多下载工具的内核都是它。它支持 HTTP、FTP、磁力链接和种子，多连接加速与断点续传是看家本领，还能以 RPC 服务方式运行，让其他设备远程添加任务。把 aria2 跑在 NAS 或常开的盒子上，手机上丢个链接过去，它就默默下好存进媒体库，这是很多家庭下载方案的底座。它适合愿意看文档、想搭一套稳定下载服务的用户。配置文件写好后基本不用管。下载内容请限于有权获取的范围，RPC 端口不要暴露到公网。会话保存功能能让未完成的任务在重启后自动恢复，不用重新添加。",
+   "name": "aria2",
+   "repo": "aria2/aria2",
+   "slug": "aria2",
+   "tagline": "命令行下载引擎的本尊"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/agalwood/Motrix/releases",
+   "install": "在电脑上下载对应系统版本安装；与盒子共享下载目录即可在电视上播放。",
+   "intro": "Motrix 是基于 aria2 的桌面下载工具，界面做得漂亮，操作却不复杂：粘贴链接、磁力或种子就能下，支持百度网盘等场景的接管（按其官方说明）。它跑在电脑或 NAS 上，把下载目录设成盒子能访问的共享文件夹，下好的影片在电视上直接打开，形成下载与播放的流水线。它适合想要 aria2 的能力、又不想碰命令行的人。项目开源且更新活跃。注意它本身是桌面应用，盒子上装不了，别下所谓的安卓版。下载内容请限于自己有权获取的范围，长期做种时留意带宽占用。下载完成后可以设置自动关机或通知，挂机下载时很省心。",
+   "name": "Motrix",
+   "repo": "agalwood/Motrix",
+   "slug": "motrix",
+   "tagline": "颜值与实力兼备的下载工具"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/mayswind/AriaNg/releases",
+   "install": "下载发布包部署到任意静态服务器，打开页面后填入 aria2 的 RPC 地址。",
+   "intro": "AriaNg 是给 aria2 配的网页前端，界面清爽，任务列表、速度曲线、文件选择、限速设置一应俱全。aria2 跑在 NAS 或盒子上时，在手机或电脑浏览器打开 AriaNg 就能远程管理下载，不用装任何客户端。盒子浏览器也能打开它，躺在沙发上用遥控器看一眼下载进度。部署只需要一个静态页面服务器，很多 NAS 系统自带。它适合已经用 aria2 做下载底座的人。RPC 密钥务必设置并保密，页面不要直接暴露到公网；需要外网访问时请走 VPN 或反向代理加认证。它支持多台 aria2 切换管理，家里有两套下载服务也能一页看全。",
+   "name": "AriaNg",
+   "repo": "mayswind/AriaNg",
+   "slug": "ariang",
+   "tagline": "aria2 的网页管理界面"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/qbittorrent/qBittorrent/releases",
+   "install": "在电脑或 NAS 上按官网方式安装；开启 Web UI 后可在盒子浏览器里管理。",
+   "intro": "qBittorrent 是桌面端最受欢迎的开源 BitTorrent 客户端，没有广告，功能完整：限速、分类、RSS 自动下载、远程 Web 界面都有。把它装在 NAS 或常开电脑上，开启 Web UI 后，盒子浏览器就能查看和管理任务；下载目录与媒体库打通，新内容自动出现在 Jellyfin 或 Kodi 里。它适合把种子下载正规化、长期维护公开资源库的人，比如同步 Linux 镜像。下载请限于有权获取的内容。Web UI 密码要改强，端口不要直接映射到公网，远程管理走 VPN 更稳妥。顺序下载选项对急着看的视频友好，下多少就能先播多少。",
+   "name": "qBittorrent",
+   "repo": "qbittorrent/qBittorrent",
+   "slug": "qbittorrent",
+   "tagline": "无广告的开源种子客户端"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/transmission/transmission/releases",
+   "install": "在 NAS 或 Linux 设备上按官方方式安装，开启远程访问后用网页界面管理。",
+   "intro": "Transmission 是以轻量著称的开源 BitTorrent 客户端，很多 NAS 系统把它作为官方下载组件。它资源占用小，长期挂在后台不吵不闹，网页界面简洁，添加种子、限速、查看进度都够用。盒子用户常见的组合是：Transmission 在 NAS 上下载，文件落进共享目录，电视端用 Kodi 或 Jellyfin 播放。它适合追求稳定省心、不需要花哨功能的人。下载内容请限于有权获取的范围。远程访问记得设密码，下载目录的权限提前规划好，免得媒体库扫不到新文件。它还支持下载完成后运行脚本，自动整理文件到媒体库目录很方便。",
+   "name": "Transmission",
+   "repo": "transmission/transmission",
+   "slug": "transmission",
+   "tagline": "轻量克制的种子下载服务"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/rclone/rclone/releases",
+   "install": "在电脑或 NAS 上按官网安装并配置远程存储；盒子上可通过 Termux 使用。",
+   "intro": "rclone 是开源的云存储管理工具，支持把文件在本地与几十种云盘、对象存储之间同步、挂载和备份，号称云存储界的 rsync。家庭场景里，它可以把 NAS 上的照片和文档定时备份到云端，也可以把云盘挂载成本地目录，让盒子直接播放云端媒体。它功能极强，配置项也多，适合愿意读文档的用户。初次同步务必先用测试目录验证方向，同步命令写反了可能删掉云端文件。密钥和配置文件妥善保管，不要把带凭据的配置分享给别人。它还支持加密远程，把文件加密后再传上云盘，隐私多一层保障。带宽限制和分片上传这些细节也都能精细控制。",
+   "name": "rclone",
+   "repo": "rclone/rclone",
+   "slug": "rclone",
+   "tagline": "云存储同步的命令行瑞士军刀"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/newhinton/Round-Sync/releases",
+   "install": "下载 APK 安装，添加云存储账号后即可浏览、同步或挂载文件。",
+   "intro": "Round Sync 把 rclone 的能力装进了安卓图形界面，不用敲命令就能管理各种云盘和远程存储。它支持浏览、上传下载、双向同步，还能把远程目录通过文档提供器暴露给其他应用，盒子上的播放器就能直接打开云端文件。它是 rclone 官方生态之外的社区项目，基于开源代码持续维护。适合已经在用 rclone 或多家云盘、想在盒子上统一管理的人。账号授权请走各云盘的官方流程。同步任务先小范围试，确认方向无误再扩大，误删同步到云端恢复起来很麻烦。任务可以设定时执行，夜里自动把盒子的文件备份到云端很省事。",
+   "name": "Round Sync",
+   "repo": "newhinton/Round-Sync",
+   "slug": "round-sync",
+   "tagline": "安卓上的 rclone 图形客户端"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/TeamAmaze/AmazeFileManager/releases",
+   "install": "从官方 Release 下载 APK 安装，首次打开授予存储权限即可浏览本地与 U 盘文件。",
+   "intro": "Amaze 是安卓上资历很深的开源文件管理器，界面干净，没有广告，复制、移动、压缩、解压这些日常操作都齐全。它支持 FTP、SFTP、SMB 等网络位置，盒子上可以直接连家里 NAS 或电脑共享，找字幕、装 APK、整理下载目录都方便。双栏模式在电视大屏上尤其好用，左右对照着搬文件不容易出错。项目采用 GPL-3.0 许可证，源码和发布包都在官方仓库，更新一直没断过。遥控器操作基本可用，批量选择这类精细动作配飞鼠会更顺手。盒子自带的文件管理器往往只能看不能管，装上它之后，U 盘、移动硬盘和局域网共享能在一个界面里统一处理，省得在几个应用之间来回跳。",
+   "name": "Amaze File Manager",
+   "repo": "TeamAmaze/AmazeFileManager",
+   "slug": "amaze-file-manager",
+   "tagline": "老牌开源文件管理器，支持网络存储"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/FossifyOrg/File-Manager/releases",
+   "install": "从官方 Release 下载 APK 安装；也可以通过 F-Droid 安装并自动更新。",
+   "intro": "Fossify 是从 Simple Mobile Tools 延续下来的开源应用家族，文件管理器是其中最常用的一员。它的卖点是克制：没有广告、没有追踪、不需要账号，打开就是目录列表，排序、搜索、隐藏文件显示、压缩包浏览该有的都有。盒子上管理下载的安装包和视频文件，它启动快、占用小，老盒子跑起来也不吃力。项目用 GPL-3.0 许可证，发布节奏稳定，F-Droid 和 GitHub 都有官方包。功能上它不追求花哨，网络存储支持不如 Amaze 全面，定位就是把本地文件管利索。给家人用的盒子装它很合适，界面直白，误触概率低，清理下载目录、查找刚传过来的文件都一目了然。",
+   "name": "Fossify File Manager",
+   "repo": "FossifyOrg/File-Manager",
+   "slug": "fossify-file-manager",
+   "tagline": "无广告无追踪的极简文件管理"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/deckerst/aves/releases",
+   "install": "从官方 Release 下载 APK 安装，授予媒体权限后即可浏览盒子里的照片和视频。",
+   "intro": "Aves 是开源相册里口碑很好的一个，照片、视频、动图都能看，时间线和相册视图切换流畅，放大查看细节时也不卡。它支持查看图片的拍摄信息和位置数据，按格式、大小筛选媒体文件，整理盒子里的截图和家庭照片很方便。项目用 BSD-3-Clause 许可证，更新非常频繁，问题修复快。盒子上插 U 盘看照片时，用它比系统图库顺手，遥控器翻页和缩放都正常。它还能把图片设为壁纸、批量分享和删除，日常相册该做的事基本齐全。需要注意它主要管理本地媒体，没有云备份功能，照片的长期保存还是要靠 NAS 或网盘，Aves 负责的是在电视大屏上好看好找。",
+   "name": "Aves",
+   "repo": "deckerst/aves",
+   "slug": "aves",
+   "tagline": "支持动图与视频的开源相册"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/ente/ente/releases",
+   "install": "从官方 Release 下载 photos 开头的 APK 安装，注册或登录账号后开启自动备份。",
+   "intro": "Ente Photos 是主打隐私的云相册，照片上传前就在设备上加密，服务商也看不到内容，这一点和主流网盘相册完全不同。它的客户端和服务端都开源，服务端采用 AGPL 许可证，不放心官方云的话可以自己部署。装在盒子上登录账号，就能在电视上翻看手机备份过来的家庭照片和视频，时间线、相册、搜索都有。免费额度有限，照片多的家庭可能需要付费扩容，或者走自建路线。下载时注意仓库里有多个产品的发布包，选 photos 开头的那个。盒子端更适合当观看终端，备份主力还是手机；家里老人想在电视上看孙辈照片，打开它比投屏稳定得多，也不用每次都连手机。",
+   "name": "Ente Photos",
+   "repo": "ente/ente",
+   "slug": "ente-photos",
+   "tagline": "端到端加密的开源云相册"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/haiwen/seadroid/releases",
+   "install": "先有 Seafile 服务端或账号，再装客户端登录服务器地址；从官方 Release 下载 APK。",
+   "intro": "Seafile 是国内团队做的开源私有云盘，同步速度和大文件处理是它的长项，很多公司和家庭用它替代网盘。这个仓库是它的安卓客户端，装在盒子上登录自家 Seafile 服务器，就能浏览资料库、在线播放视频、下载文件到本地。客户端采用 AGPL 许可证，更新活跃。没有 Seafile 服务端的话它单独用不了，需要先在 NAS 或服务器上部署，或者用官方云服务。盒子场景下它适合当家庭资料库的入口，孩子课件、家庭文档、备份的照片视频都在一个地方，电视大屏上找起来方便。离线收藏功能可以把常用文件缓存在盒子里，断网时也能打开，这点对网络不稳定的环境很实用。",
+   "name": "Seafile Android",
+   "repo": "haiwen/seadroid",
+   "slug": "seafile-android",
+   "tagline": "Seafile 私有云盘的安卓客户端"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/owncloud/android/releases",
+   "install": "先部署 ownCloud 服务端，客户端填服务器地址登录；从官方 Release 下载 APK。",
+   "intro": "ownCloud 是自建云盘的先行者之一，在自己的服务器上部署好，文件就完全归自己管。这个仓库是它的官方安卓客户端，支持浏览、上传、下载、离线收藏和自动上传照片。装在盒子上，它能把家庭云里的视频和文档带到电视大屏上，不用再拷 U 盘。客户端开源，许可证为 GPL-2.0 并附带例外条款，发布稳定。提醒一句，ownCloud 和 Nextcloud 是同源分家的两个项目，服务端装的是哪个，客户端就选哪个，别混。盒子性能一般时，在线播放大文件建议让服务端或播放器处理转码；文档和照片这类小文件直接打开没有压力。家里已经有 ownCloud 的话，这个客户端就是盒子上的标准入口。",
+   "name": "ownCloud Android",
+   "repo": "owncloud/android",
+   "slug": "owncloud-android",
+   "tagline": "ownCloud 自建云盘官方客户端"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/bitfireAT/davx5-ose/releases",
+   "install": "从官方 Release 下载 ose 版 APK，添加账号时填入支持 CalDAV/CardDAV 的服务器地址。",
+   "intro": "DAVx5 解决的是日历和联系人同步问题：它支持 CalDAV 和 CardDAV 协议，能把 Nextcloud、ownCloud 等自建服务上的日历、联系人、任务同步到安卓系统里，之后系统自带的日历和通讯录就能直接用。盒子上它的存在感不强，但装了之后，家庭日程可以显示在电视上，配合日历类应用当家庭信息屏很合适。项目采用 GPL-3.0 许可证，这个仓库是开源版，功能完整，没有广告。配置时需要服务器地址和账号，填一次就长期自动同步。家里用自建云又不想被大厂账号绑定的，它是绕不开的一环；同步是双向的，手机上改了日程，盒子这边很快就能看到，适合全家共用一份日历。",
+   "name": "DAVx5",
+   "repo": "bitfireAT/davx5-ose",
+   "slug": "davx5",
+   "tagline": "同步日历联系人与任务的开源工具"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/filebrowser/filebrowser/releases",
+   "install": "在 NAS 或电脑上下载对应系统的发布包运行，浏览器打开其地址即可管理文件，盒子端用浏览器访问。",
+   "intro": "File Browser 是一个跑在服务器上的网页文件管理器，单个可执行文件就能启动，浏览器打开就能上传、下载、预览、分享文件，界面清爽，多用户权限也齐全。它不是装在盒子上的应用，而是装在 NAS 或闲置电脑上，盒子通过浏览器访问，电视大屏上管理家庭文件很直观。项目采用 Apache-2.0 许可证，更新稳定，部署文档齐全。给家人开只读账号、给自己开管理账号，权限分工清楚；分享链接可以设密码和有效期，临时发文件给朋友不用再传网盘。注意它默认监听的端口别直接暴露到公网，家里局域网用最稳妥，真要外网访问请配合反向代理和强密码，这类工具的安全全靠部署者自己把关。",
+   "name": "File Browser",
+   "repo": "filebrowser/filebrowser",
+   "slug": "filebrowser",
+   "tagline": "单文件部署的网页文件管理器"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/9001/copyparty/releases",
+   "install": "在电脑或 NAS 上按官方说明运行 copyparty，盒子浏览器打开它给出的局域网地址即可传文件。",
+   "intro": "copyparty 是个很有个性的开源文件服务器，一个 Python 文件就能把电脑、NAS 甚至旧手机变成可通过浏览器访问的文件站，上传、下载、在线播放、断点续传都支持，还能生成二维码方便手机扫码传文件。盒子场景里，它适合临时中转：电脑上开起来，盒子浏览器打开地址，APK 和字幕直接下载安装，省掉 U 盘插拔。项目采用 MIT 许可证，作者更新极勤，功能堆得很满，配置项也多，新手先用默认参数跑起来再慢慢调。它还支持 WebDAV 和 FTP 等协议，老设备也能连。体积小、依赖少是它的底气，闲置的旧电脑装上它就是一台家庭文件服务器，功耗比正经 NAS 还低。",
+   "name": "copyparty",
+   "repo": "9001/copyparty",
+   "slug": "copyparty",
+   "tagline": "把任意设备变成文件服务器"
+  },
+  {
+   "category": "文件",
+   "download_url": "https://github.com/FossifyOrg/Gallery/releases",
+   "install": "从官方 Release 下载 APK 安装，授予媒体权限后即可浏览本地照片和视频。",
+   "intro": "Fossify Gallery 是 Fossify 家族的相册应用，延续了这个系列的一贯风格：无广告、无追踪、不联网，打开就是本地照片和视频。它支持按文件夹浏览、幻灯片播放、图片裁剪旋转、回收站和隐藏文件夹，日常看图该有的功能都有。盒子上插移动硬盘看家庭照片，它比系统图库加载快，遥控器翻页也顺。项目采用 GPL-3.0 许可证，发布稳定，F-Droid 上也能装。它不做云同步和人脸识别，定位就是老老实实管本地媒体；想要智能搜索和备份的可以看 Aves 或 Ente，想要简单可靠的选它。给父母用的盒子装这个最省心，界面没有花活，照片在哪、怎么翻，一教就会。",
+   "name": "Fossify Gallery",
+   "repo": "FossifyOrg/Gallery",
+   "slug": "fossify-gallery",
+   "tagline": "简单干净的本地相册"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/RikkaApps/Shizuku/releases",
+   "install": "从官方 Release 下载 APK，盒子上通过无线调试或电脑 ADB 启动服务后即可授权其他应用使用。",
+   "intro": "Shizuku 是安卓玩机圈的基础设施：它通过 ADB 或无线调试启动一个服务，让普通应用能调用原本需要 root 才能用的系统接口，比如管理应用权限、冻结软件、读取更完整的系统信息。很多系统工具都依赖它工作，装一次，多个应用受益。项目采用 Apache-2.0 许可证，作者是知名的安卓开发者。盒子上用它之前要先开启开发者选项的无线调试，配对一次即可，重启后需要重新启动服务，这是它的使用成本。需要说明的是，它的正式版发布间隔较长，近一年多没有新版，但功能本身稳定，盒子系统版本变化不大时照常可用。只从官方仓库下载，第三方打包的所谓增强版不要碰，系统级工具的来源必须干净。",
+   "name": "Shizuku",
+   "repo": "RikkaApps/Shizuku",
+   "slug": "shizuku",
+   "tagline": "免 root 调用系统级接口"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/MuntashirAkon/AppManager/releases",
+   "install": "从官方 Release 下载 APK 安装；配合 Shizuku 或 root 可解锁冻结、批量操作等高级功能。",
+   "intro": "App Manager 是开源的应用管理工具，能看清每个已装应用的权限、组件、签名、安装来源和数据占用，盒子上预装了一堆来路不明的软件时，用它逐个核查最合适。它支持冻结、卸载、提取安装包、查看清单文件，配合 Shizuku 或 root 还能批量操作。项目采用 GPL-3.0 许可证，功能深度在同类里数一数二，更新也在持续。界面信息量大，遥控器操作略吃力，配飞鼠体验好很多。盒子厂商预装的推广应用、自己装完忘了干嘛的软件，都可以用它理一遍；冻结而不是卸载是更稳妥的做法，出问题随时解冻。它还能导出应用列表，换盒子时照着清单重装，不怕漏掉常用软件。",
+   "name": "App Manager",
+   "repo": "MuntashirAkon/AppManager",
+   "slug": "app-manager",
+   "tagline": "看清每个应用的权限与组件"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/aistra0528/Hail/releases",
+   "install": "从官方 Release 下载 APK，配合 Shizuku、root 或设备管理员模式即可冻结和解冻应用。",
+   "intro": "Hail 中文名叫冰箱，作用是把不常用的应用冻结起来：冻结后应用图标消失、后台不再运行，需要时一键解冻恢复。盒子上预装的推广软件、一年用两次的工具类应用，都适合塞进冰箱，桌面清爽了，后台也安静了。它支持通过 Shizuku、root、设备管理员等多种方式工作，盒子没 root 时配 Shizuku 就能用。项目采用 GPL-3.0 许可证，体积小，更新稳定。冻结系统关键组件要谨慎，拿不准的应用先查清楚再冻，冻错了可能导致某些功能异常，解冻即可恢复。它还支持自动冻结和快捷方式，常用但费电的应用可以设成用完自动冻回去，盒子长期待机时这类小优化积少成多。",
+   "name": "Hail 冰箱",
+   "repo": "aistra0528/Hail",
+   "slug": "hail",
+   "tagline": "冻结不常用应用，盒子更清爽"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/d4rken-org/sdmaid-se/releases",
+   "install": "从官方 Release 下载 APK 安装，首次运行按向导授予存储与使用情况访问权限。",
+   "intro": "SD Maid 是安卓清理工具里的老字号，SE 是它的新一代版本，专治卸载残留、空文件夹、重复文件和应用缓存这类占地方又难找的垃圾。盒子存储空间普遍不大，装删几次应用就捉襟见肘，它扫描后会列出可清理项，确认后再删，不会自作主张。项目采用 GPL-3.0 许可证，作者维护多年，规则库持续更新。下载时注意选正式版，带 rc 后缀的是候选测试版，普通用户避开。它和那些靠恐吓弹窗卖会员的清理软件完全不同，没有广告，清理逻辑透明，每一项都说明为什么能删。盒子空间告急时先跑一遍它，往往能找回几个 G，比盲目卸载应用管用。",
+   "name": "SD Maid SE",
+   "repo": "d4rken-org/sdmaid-se",
+   "slug": "sd-maid-se",
+   "tagline": "清理残留文件的系统维护工具"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/AdAway/AdAway/releases",
+   "install": "从官方 Release 下载 APK；无 root 时用 VPN 模式，有 root 时可用 hosts 模式。",
+   "intro": "AdAway 是开源的广告拦截工具，原理是维护一份 hosts 规则，把广告和追踪域名指向空地址，应用再想加载广告就无路可走。它支持两种模式：有 root 时直接改系统 hosts，效果最彻底；没 root 时走本地 VPN 通道过滤，盒子上多数用这种。项目采用 GPL-3.0 许可证，规则源可以自己增删。需要提醒，拦截不是万能的，有些应用的广告和内容走同一域名，拦了可能连正常功能一起受影响，遇到异常先把对应域名加白名单。它的正式版发布间隔较长，但代码仓库近一年仍有提交维护。盒子上装它主要对付第三方应用的开屏和横幅广告，系统层面的推广则要靠冻结等其他手段配合。",
+   "name": "AdAway",
+   "repo": "AdAway/AdAway",
+   "slug": "adaway",
+   "tagline": "用 hosts 拦截广告的开源工具"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/M66B/NetGuard/releases",
+   "install": "从官方 Release 下载 APK，开启后按提示授权 VPN 权限，再逐个设置应用的联网开关。",
+   "intro": "NetGuard 是免 root 的防火墙，利用安卓的 VPN 接口在本地过滤流量，可以逐个应用控制能不能联网、走 Wi-Fi 还是移动数据。盒子上有些预装应用总在后台偷偷联网，用它直接掐断，比卸载更稳妥。项目采用 GPL-3.0 许可证，作者长期维护，更新频繁。它还能记录每个应用的连接日志，谁在跟哪个服务器通信一目了然，排查可疑应用很方便。注意安卓同一时间只能开一个 VPN，NetGuard 开着时就不能同时用其他 VPN 类应用，广告拦截和它也只能二选一。高级过滤功能需要付费解锁，基础的联网开关免费够用。盒子长期开机、又装了不少来路不明应用的话，它是很好的守门员。",
+   "name": "NetGuard",
+   "repo": "M66B/NetGuard",
+   "slug": "netguard",
+   "tagline": "免 root 的应用联网防火墙"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/celzero/rethink-app/releases",
+   "install": "从官方 Release 下载 APK，开启后授权 VPN 权限，在设置里选 DNS 与拦截规则。",
+   "intro": "RethinkDNS 把防火墙和 DNS 过滤做进了一个应用：既能像 NetGuard 那样逐个应用控制联网，又能通过加密 DNS 和拦截列表挡住广告与追踪域名，日志界面把每次连接都记录得清清楚楚。盒子上装它一个，就能同时管住预装应用乱联网和第三方应用弹广告两件事。项目采用 Apache-2.0 许可证，更新活跃。它支持 WireGuard 隧道转发，可以把流量再送进自己的 VPN 服务器，进阶玩法不少。功能多也意味着设置项多，新手建议先用默认规则跑几天，看日志再慢慢收紧。它对网络的占用很小，老盒子也能流畅运行；家里在意隐私、想知道盒子到底在跟谁通信的人，会喜欢它的透明度。",
+   "name": "RethinkDNS",
+   "repo": "celzero/rethink-app",
+   "slug": "rethinkdns",
+   "tagline": "防火墙加 DNS 过滤二合一"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://download.wireguard.com/android-client/",
+   "install": "从 WireGuard 官方下载页获取 APK，导入自己服务器的配置文件或扫码添加隧道。",
+   "intro": "WireGuard 是新一代 VPN 协议，代码量小、速度快、配置简单，已经成了自建 VPN 的主流选择。这个仓库是它的官方安卓客户端，导入配置文件或扫码就能连上自己的服务器，盒子上的流量随即走加密隧道。它采用 Apache-2.0 许可证，由协议作者团队维护。官方不通过 GitHub 发安装包，下载要去 WireGuard 官网的安卓客户端目录，认准官方域名。盒子场景里它适合远程访问家里 NAS、或者让全屋设备统一走自建出口；前提是你得有一台自己控制的服务器和配置。连接状态和流量统计在应用里都能看，隧道可以设为开机自动连接，盒子重启后不用手动干预，这点对客厅设备很重要。",
+   "name": "WireGuard Android",
+   "repo": "WireGuard/wireguard-android",
+   "slug": "wireguard-android",
+   "tagline": "WireGuard 官方安卓客户端"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/tailscale/tailscale-android/releases",
+   "install": "从官方 Release 下载 APK，登录同一账号后即可与电脑、NAS 组成虚拟局域网。",
+   "intro": "Tailscale 是基于 WireGuard 的组网工具，几台设备登录同一账号就自动组成一个虚拟局域网，彼此像在同一个路由器下，不用公网 IP、不用端口映射。装在盒子上之后，出门在外也能访问家里的 NAS 和电脑，或者反过来远程维护父母家的盒子。客户端采用 BSD-3-Clause 许可证，官方发布更新非常勤。免费版对个人家庭足够用，设备数量和用户数都宽松。它还支持把某台设备设为出口节点，盒子流量可以经家里宽带出去。配置上基本是登录即用，复杂网络环境下会自动打洞或走中继，速度会有差别。家里设备多、又不想折腾路由器的人，它是目前最省心的组网方案。",
+   "name": "Tailscale Android",
+   "repo": "tailscale/tailscale-android",
+   "slug": "tailscale-android",
+   "tagline": "组网神器的官方安卓客户端"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/guardianproject/orbot-android/releases",
+   "install": "从官方 Release 下载 APK，开启后选择要走 Tor 的应用，或让全部流量经 Tor 转发。",
+   "intro": "Orbot 是 Tor 在安卓上的官方代理应用，由 Guardian Project 维护，能把指定应用的流量送进 Tor 网络，实现匿名访问。盒子上它的使用场景比较小众，主要是研究隐私技术或在特殊网络环境下访问 Tor 服务。项目开源，许可证文件在仓库中完整列明，更新跟着 Tor 核心版本走，节奏稳定。需要说清楚，Tor 的速度明显慢于普通连接，看视频基本不现实，它解决的是匿名和可达性，不是加速。下载时仓库里带 RC 后缀的是候选版，普通用户选正式版。安卓同一时间只能开一个 VPN，Orbot 与防火墙类应用不能同时工作。把它当作隐私工具箱里的一件专业工具，了解原理再决定要不要装。",
+   "name": "Orbot",
+   "repo": "guardianproject/orbot-android",
+   "slug": "orbot",
+   "tagline": "让应用流量走 Tor 网络"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/truefedex/tv-bro/releases",
+   "install": "从官方 Release 下载 APK，多数盒子选 geckoIncluded-arm64-v8a 版；老盒子或想用系统 WebView 的选 generic 版。",
+   "intro": "TV Bro 是少数真正为电视遥控器设计的开源浏览器，打开就是横屏大字界面，方向键移动焦点、确认键打开链接，不用像手机浏览器那样在盒子上模拟手指滑动。它有书签、历史记录和多标签页，临时查个网页、打开路由器后台、看在线文档都够用。发布包分带 Gecko 内核和用系统 WebView 两种，盒子自带 WebView 太旧时，带内核的版本兼容性明显更好。盒子浏览器别指望它替代电脑，复杂网页排版仍会吃力，但作为遥控器能顺畅操作的那个浏览器，它是目前最省心的选择。下载认准官方仓库的 Release，各种电视应用市场里的同名打包版来源不明，没必要冒这个险。",
+   "name": "TV Bro",
+   "repo": "truefedex/tv-bro",
+   "slug": "tv-bro",
+   "tagline": "为遥控器而生的电视浏览器"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://www.mozilla.org/firefox/android/",
+   "install": "从 Mozilla 官网的 Android 下载页获取安装包；GitHub 仓库已归档，开发已迁入 Mozilla Central，不要下仓库里的旧版。",
+   "intro": "Firefox for Android 是 Mozilla 官方的安卓浏览器，基于自家 Gecko 引擎，和盒子上清一色的 Chromium 内核浏览器不是一条路线。它的长处是扩展支持和隐私设置：增强跟踪保护默认开启，还能装 uBlock Origin 这类桌面端同款扩展，账号同步也能把电脑上的书签和标签页带到盒子上。界面是手机式设计，遥控器操作需要配飞鼠或蓝牙鼠标，这点不如 TV Bro。需要说明的是，它在 GitHub 的旧仓库已经归档，开发迁到了 Mozilla Central，应用本身一直在正常更新，下载请走 Mozilla 官网，不要去装 GitHub 仓库里停留在旧版本的包。家里电脑主力用 Firefox 的人，盒子上装它同步最顺。",
+   "name": "Firefox for Android",
+   "repo": "mozilla-mobile/firefox-android",
+   "slug": "firefox-android",
+   "tagline": "Gecko 引擎，能装扩展的火狐"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/uazo/cromite/releases",
+   "install": "从官方 Release 下载 arm64_ChromePublic.apk；同目录的 SystemWebView 包是替换系统 WebView 用的，普通用户不要装。",
+   "intro": "Cromite 是 Bromite 的继任分支，基于 Chromium，卖点写在明面上：内置广告拦截和一堆隐私增强，默认就关掉不少谷歌的追踪和遥测。和原版 Chrome 相比，它不需要谷歌账号也能正常用，界面和操作习惯则完全一致，盒子上配飞鼠操作没有学习成本。它的更新紧跟 Chromium 上游，安全补丁跟得比较勤，这是选它而不是某个停更的去广告浏览器的重要理由。下载时注意区分包名，ChromePublic 才是浏览器本体，SystemWebView 是给进阶用户替换系统组件的，装错了会给自己找麻烦。盒子性能一般的话，关掉几个不用的隐私选项能换一点流畅度。",
+   "name": "Cromite",
+   "repo": "uazo/cromite",
+   "slug": "cromite",
+   "tagline": "自带广告拦截的 Chromium 分支"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/brave/brave-browser/releases",
+   "install": "在官方 Release 的众多附件里选 BraveMonoarm64.apk（老盒子选 BraveMonoarm.apk）；也可以到 brave.com 官网下载。",
+   "intro": "Brave 是基于 Chromium 的隐私向浏览器，招牌功能 Shields 会拦截广告和追踪器，网页打开速度通常比原版 Chrome 快一截，盒子这种性能有限的设备感受尤其明显。它的书签、历史和同步功能齐全，电脑和手机都用 Brave 的话，盒子上登录同一同步链就能共享。界面是手机版布局，遥控器单独操作比较费劲，建议配飞鼠。官方 Release 附件很多，桌面版的安装包和安卓 APK 混在一起，认准 BraveMonoarm64 这个包名再下。Brave 还有个加密货币奖励功能，盒子上用不上，在设置里关掉即可，不影响浏览器本身的拦截和浏览体验。",
+   "name": "Brave",
+   "repo": "brave/brave-browser",
+   "slug": "brave",
+   "tagline": "Shields 拦截广告追踪的浏览器"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/duckduckgo/Android/releases",
+   "install": "从官方 Release 下载 play-release 的 APK 安装；首次打开按引导设置默认搜索和隐私选项即可。",
+   "intro": "DuckDuckGo 安卓应用把搜索引擎和浏览器做在了一起，主打不追踪用户：搜索记录不建档，网页里的第三方追踪器会被拦截，地址栏旁边的火焰按钮一按就能清掉当前标签页和数据。盒子上临时查资料、给家人用，不想让浏览记录越攒越多，它是个干净的选择。它的功能取向是克制，没有扩展系统，标签页管理也简单，重度浏览还是 Firefox 或 Cromite 更合适。项目完全开源，官方 Release 直接提供 APK，不用经过应用商店。需要提醒的是，它的搜索结果质量和中文内容覆盖与百度、谷歌各有取向，拿它当隐私向的备用浏览器定位最准确。",
+   "name": "DuckDuckGo",
+   "repo": "duckduckgo/Android",
+   "slug": "duckduckgo",
+   "tagline": "不追踪的搜索加浏览器"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/theothernt/AerialViews/releases",
+   "install": "下载官方 Release 的 APK 安装后，在系统设置里把它设为屏保；首次运行需要联网获取视频列表。",
+   "intro": "AerialViews 是给 Android TV 和电视盒子用的屏保应用，效果对标 Apple TV 的航拍屏保：电视闲置时播放高清航拍视频，城市、海岸、山川缓缓移动，客厅里放着很有氛围。它支持 Google TV、Nvidia Shield 和 Fire TV 等设备，可以按地点、时段筛选视频，也能设置缓存避免反复拉流。盒子接大电视、又经常开着当背景的人会喜欢它。注意视频需要联网获取，带宽和流量有限的环境要留意缓存设置；老盒子解码吃力时可以把画质调低。项目以 GPL 协议开源，更新一直很勤，下载认准官方仓库，不要下电视应用市场里来路不明的同类屏保，那类应用常带广告。",
+   "name": "Aerial Views",
+   "repo": "theothernt/AerialViews",
+   "slug": "aerial-views",
+   "tagline": "Apple TV 式航拍屏保"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/Neamar/KISS/releases",
+   "install": "下载官方 Release 的 APK，装好后设为默认桌面；盒子上建议配键盘或飞鼠，靠打字搜索启动应用。",
+   "intro": "KISS Launcher 的思路和常见桌面完全不同：没有满屏图标网格，主界面就是一个搜索框，输入应用名首字母就能启动，常用应用还会按使用频率自动排在前面。它的体积不到 1MB，启动极快，老盒子装上也不拖慢系统。代价是操作方式偏键盘，纯遥控器逐个字母输入并不顺手，它更适合配了蓝牙键盘、或者把盒子当小电脑用的人。喜欢极简、讨厌桌面广告和推荐位的人，会对这种打开即搜索的逻辑上瘾。项目以 GPL 协议开源并维护多年，功能取舍一直很克制。第一次用先花几分钟把常用应用的标签设好，之后找应用基本两三下按键搞定。",
+   "name": "KISS Launcher",
+   "repo": "Neamar/KISS",
+   "slug": "kiss-launcher",
+   "tagline": "不到 1MB 的搜索式桌面"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/LawnchairLauncher/lawnchair/releases",
+   "install": "从官方 Release 下载 APK，优先选最新的 beta 版；装好后设为默认桌面，遥控器操作不顺的盒子建议配飞鼠。",
+   "intro": "Lawnchair 是安卓上最有名的开源桌面之一，界面接近 Pixel 原生风格，图标包、网格大小、手势、抽屉分类都能细调，没有广告也不推内容。盒子原厂桌面塞满推荐位和运营入口时，换成它能让主屏回归干净，只放自己常用的应用。它的界面按触屏设计，遥控器焦点移动不如电视专用桌面顺滑，配飞鼠体验会好很多，这一点要有预期。项目维护活跃，但正式版节奏偏慢，官方 Release 里长期挂着 beta 和 nightly，普通用户选最新 beta 即可，别去下第三方站打包的所谓稳定版。设置项很多，建议先导出一份备份再慢慢调，调坏了能一键恢复。",
+   "name": "Lawnchair",
+   "repo": "LawnchairLauncher/lawnchair",
+   "slug": "lawnchair",
+   "tagline": "Pixel 风格的可定制开源桌面"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/florisboard/florisboard/releases",
+   "install": "下载官方 Release 里带 stable 后缀的 APK；装好后在系统设置里启用并切换为默认输入法。",
+   "intro": "FlorisBoard 是主打隐私的开源键盘，不联网、不收集输入内容，主题、布局、按键高度都能深度定制，还支持剪贴板管理和滑行输入。盒子上给浏览器和搜索框打字，系统自带输入法往往又丑又带推荐，换成它清爽很多。它的短板要说清楚：中文拼音支持不如国产输入法成熟，重度中文输入还是同文输入法更合适，FlorisBoard 更适合英文输入为主、或者看重隐私和外观的人。项目目前仍标注 beta，但日常使用已经稳定，官方 Release 分 stable 和 preview 两种包，普通用户下 stable。键盘这类天天接触的东西，开源且无网络权限，本身就是一种安心。",
+   "name": "FlorisBoard",
+   "repo": "florisboard/florisboard",
+   "slug": "florisboard",
+   "tagline": "不联网的隐私向开源键盘"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/HeliBorg/HeliBoard/releases",
+   "install": "下载官方 Release 里带 release 后缀的 APK，不要选 debug 和 nouserlib 版；装好后在系统设置里启用。",
+   "intro": "HeliBoard 是 OpenBoard 的活跃分支，定位是高度可定制又尊重隐私的开源键盘：没有网络权限，词典、布局、工具栏、主题都能按习惯调整，还支持滑行输入和剪贴板历史。盒子上配飞鼠或键盘打字时，它比多数系统输入法顺手，界面也干净。中文输入同样不是它的强项，需要成熟拼音和词库的话请看同文输入法；它更适合英文和多语言输入场景。仓库已从作者个人账号迁到 HeliBorg 组织，下载认准新地址的官方 Release，附件里选 release 版，debug 是调试包，nouserlib 是特殊构建，都不适合日常安装。更新节奏稳定，是目前开源键盘里维护状态最好的一批。",
+   "name": "HeliBoard",
+   "repo": "HeliBorg/HeliBoard",
+   "slug": "heliboard",
+   "tagline": "可定制又不联网的开源键盘"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/osfans/trime/releases",
+   "install": "下载官方 Release 对应架构的 APK（多数盒子选 arm64-v8a），启用后在应用内按引导部署 Rime 配置。",
+   "intro": "同文输入法是 Rime 输入法引擎在安卓上的实现，拼音、五笔、双拼等方案都能跑，词库和按键行为靠配置文件定义，可定制程度在安卓输入法里数一数二。它完全离线工作，不收集输入内容，盒子上搜片名、输账号时用它，不用担心输入法在后台搞小动作。代价是上手门槛：第一次要部署配置，换方案、改词库都要改 YAML 文件，对只想装上就用的人不算友好。但对愿意折腾、或者在电脑上已经用 Rime 的人，盒子和电脑共用一套输入习惯的体验无可替代。下载按盒子架构选包，多数设备选 arm64-v8a 即可；部署前先备份自己的配置目录，升级时就不怕设置丢失，换盒子时也能整套搬过去。",
+   "name": "同文输入法 Trime",
+   "repo": "osfans/trime",
+   "slug": "trime",
+   "tagline": "Rime 引擎的安卓输入法"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/topjohnwu/Magisk/releases",
+   "install": "下载官方 Release 的 Magisk APK（不要选 app-debug）；刷入前务必解锁引导程序并备份原厂 boot 镜像。",
+   "intro": "Magisk 是安卓上最主流的 Root 方案，核心思路是 systemless：不直接改系统分区，而是修补 boot 镜像，在启动时挂载自己的模块，卸载后能相对干净地还原。它提供 Root 授权管理、模块系统和隐藏 Root 痕迹的工具，盒子想删预装、改系统设置、装需要 Root 的工具，基本绕不开它。风险也要讲透：解锁引导程序通常会清除数据，刷错镜像可能开不了机，操作前必须备份原厂固件并确认机型方法。普通看电视的用户完全用不上 Root，不要为了好奇去刷。项目以 GPL 协议开源并持续更新，下载只认官方仓库，所谓一键 Root 工具站打包的版本千万别碰。",
+   "name": "Magisk",
+   "repo": "topjohnwu/Magisk",
+   "slug": "magisk",
+   "tagline": "最主流的 systemless Root 方案"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/tiann/KernelSU/releases",
+   "install": "下载官方 Release 的管理器 APK；实际刷入需要与设备内核匹配的镜像，动手前先确认 GKI 兼容情况并备份。",
+   "intro": "KernelSU 是把 Root 能力做进内核的方案，和 Magisk 修补 boot 镜像的路线不同，它在内核层管理授权，隐藏性和性能表现有自己的优势，同样支持模块系统。它对设备条件要求更明确：主要面向支持 GKI 通用内核的较新设备，老盒子、厂商魔改内核的设备往往刷不了，动手前先查清自己的内核版本和兼容情况。刷机风险和所有 Root 方案一样，解锁清数据、镜像不对可能变砖，备份原厂固件是底线。已经在用 Magisk 且稳定的人没有迁移的必要；新设备选方案时，KernelSU 值得和 Magisk 一起比较。项目以 GPL 协议开源，管理器和内核镜像都只从官方仓库下载。",
+   "name": "KernelSU",
+   "repo": "tiann/KernelSU",
+   "slug": "kernelsu",
+   "tagline": "内核级 Root 方案"
+  },
+  {
+   "category": "系统",
+   "download_url": "https://github.com/bmax121/APatch/releases",
+   "install": "下载官方 Release 的管理器 APK；刷入前确认内核版本兼容并备份原厂 boot 镜像，解锁会清除数据。",
+   "intro": "APatch 是较新的 Root 方案，基于 KernelPatch 技术修补内核镜像，思路介于 Magisk 和 KernelSU 之间：不需要设备支持 GKI，也能获得内核级的 Root 管理和模块能力。它对一些 KernelSU 装不上的设备提供了另一种选择，这两年在玩机圈里用的人越来越多。盒子用户要先想清楚是否真的需要 Root，删预装、改设置这类需求如果能用 ADB 解决，就别走到刷机这一步。真要刷，解锁清数据、备份原厂镜像、核对内核版本这三件事一件不能省，刷错开不了机只能线刷救砖。项目以 GPL 协议开源并保持更新，管理器只从官方仓库下载，任何宣称免解锁一键 Root 的打包版都不要信。",
+   "name": "APatch",
+   "repo": "bmax121/APatch",
+   "slug": "apatch",
+   "tagline": "修补内核的 Root 新方案"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://www.retroarch.com/?page=platforms",
+   "install": "到 RetroArch 官网平台页下载安卓版；GitHub 仓库的 Release 只有源码包，不要在那里找 APK。",
+   "intro": "RetroArch 不是单个模拟器，而是 libretro 核心的前端：街机、红白机、GBA、PS1 等平台的模拟核心都以插件形式装进来，统一用一套界面、存档和手柄设置管理。它的滤镜和着色器系统很强，老游戏在电视大屏上能调出扫描线、CRT 等怀旧效果；即时存档、倒带、金手指这些功能也齐全。学习成本是它的短板，菜单层级深，第一次配置核心和目录要花点时间。必须强调，RetroArch 本身不含任何游戏，ROM 请使用自己合法拥有的游戏副本，本站不提供也不推荐盗版游戏下载。安卓版从官网平台页下载，GitHub 仓库的发布包只有源码，别下错。",
+   "name": "RetroArch",
+   "repo": "libretro/RetroArch",
+   "slug": "retroarch",
+   "tagline": "一个前端跑遍各平台模拟核心"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://dolphin-emu.org/download/",
+   "install": "到 Dolphin 官网下载页获取安卓版；盒子性能要求较高，装前先确认处理器和内存够用。",
+   "intro": "Dolphin 是 GameCube 和 Wii 的开源模拟器，开发了近二十年，兼容性和画质增强都做到了同类顶尖：分辨率提升、抗锯齿、宽屏补丁都能把老游戏在电视上呈现得比原机清晰。安卓版装在性能较强的盒子或电视上，配个蓝牙手柄就能玩。它对硬件要求不低，低端盒子跑多数游戏会卡顿，装之前先掂量自己设备的性能。同样要强调，Dolphin 只是模拟器本身，不含任何游戏，游戏请使用自己合法拥有的光盘转储副本，本站不提供盗版游戏。下载走官网下载页，那里有正式版和开发版，普通用户选正式版，开发版更新快但偶尔有回归问题。",
+   "name": "Dolphin",
+   "repo": "dolphin-emu/dolphin",
+   "slug": "dolphin",
+   "tagline": "GameCube 与 Wii 模拟器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://www.ppsspp.org/download/",
+   "install": "到 PPSSPP 官网下载页获取安卓版 APK；GitHub 仓库的 Release 不带安卓安装包。",
+   "intro": "PPSSPP 是 PSP 模拟器的代表作，由前 Dolphin 开发者主导，速度和兼容性在同类里一直领先。装在盒子上，它能把 PSP 游戏以高于原机的分辨率渲染到电视大屏，即时存档、倍速、按键映射都齐全，配蓝牙手柄体验接近一台家用主机。它对硬件的要求相对友好，中端盒子就能流畅运行多数游戏。PPSSPP 本身只是模拟器，不含任何游戏内容，游戏镜像请使用自己合法拥有的 PSP 游戏副本，本站不提供也不推荐盗版下载。下载认准官网下载页，GitHub 仓库的发布附件里没有安卓 APK，各种应用市场里的同名应用也多是蹭名的广告壳，装之前看清开发者。",
+   "name": "PPSSPP",
+   "repo": "hrydgard/ppsspp",
+   "slug": "ppsspp",
+   "tagline": "速度领先的 PSP 模拟器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/Swordfish90/Lemuroid/releases",
+   "install": "下载官方 Release 的 APK，首次打开按引导授权游戏目录；手柄配对后在设置里确认按键映射。",
+   "intro": "Lemuroid 是主打省心的多合一模拟器，内部基于 libretro 核心，覆盖红白机、GBA、PS1、N64 等多个平台，但把 RetroArch 那套复杂菜单藏了起来：指定游戏目录，它自动扫描归类，点开就玩，存档和手柄设置都是傻瓜化的。盒子上给家人玩怀旧游戏，或者自己不想折腾核心配置，选它比 RetroArch 上手快得多。代价是高级选项少，滤镜和细节调教不如 RetroArch。Lemuroid 本身不含游戏，ROM 请使用自己合法拥有的游戏副本，本站不提供盗版游戏下载。它以 GPL 协议开源，官方 Release 直接提供 APK，更新节奏稳定，是安卓上最适合电视场景的模拟器之一。",
+   "name": "Lemuroid",
+   "repo": "Swordfish90/Lemuroid",
+   "slug": "lemuroid",
+   "tagline": "傻瓜化的多合一模拟器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/koreader/koreader/releases",
+   "install": "下载官方 Release 的 koreader-android-arm64 包（老盒子选 arm 版）；装好后在文件浏览器里打开电子书即可。",
+   "intro": "KOReader 是开源电子书阅读器，起家于 Kindle、Kobo 等墨水屏设备，安卓版同样完整：PDF、EPUB、DjVu、FB2 等格式都支持，PDF 重排、双栏裁切、词典查询、阅读进度统计这些硬核功能一应俱全。盒子接大电视看 PDF 文档、扫描版书籍时，它的排版控制比多数阅读应用细得多，遥控器翻页也顺手。界面偏极客，菜单层级多，第一次用需要适应；纯看网络小说的话它并不对口，它强在本地文件。项目以 AGPL 协议开源，更新非常勤，官方 Release 按架构分包，多数盒子下 arm64 版。它还支持通过 OPDS 连接自建书库，家里有 NAS 的人可以把书库搬到电视上。",
+   "name": "KOReader",
+   "repo": "koreader/koreader",
+   "slug": "koreader",
+   "tagline": "硬核的开源电子书阅读器"
+  },
+  {
+   "category": "工具",
+   "download_url": "https://github.com/mihonapp/mihon/releases",
+   "install": "下载官方 Release 对应架构的 APK（多数盒子选 arm64-v8a）；内容来源扩展请自行甄别合法性。",
+   "intro": "Mihon 是 Tachiyomi 的继任者，开源漫画阅读器，书架管理、阅读器体验和更新提醒都做得很成熟：双页、长条、右到左翻页等漫画阅读模式齐全，还能同步阅读进度到外部服务。装在盒子上，大屏看漫画的沉浸感是手机给不了的，遥控器翻页也够用，配飞鼠选章节更方便。它本身不内置漫画内容，内容靠扩展接入来源，扩展和来源的合法性请使用者自行甄别，本站只推荐阅读自己有权访问的内容，也可以直接导入本地漫画文件看。项目以 Apache 协议开源，官方 Release 提供多个架构包和 foss 版，普通用户下 arm64 版即可，更新前记得备份书架数据。",
+   "name": "Mihon",
+   "repo": "mihonapp/mihon",
+   "slug": "mihon",
+   "tagline": "开源漫画阅读器，Tachiyomi 继任者"
   }
  ],
  "categories": [
