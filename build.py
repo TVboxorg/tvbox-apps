@@ -87,7 +87,7 @@ def head(title, desc, url, site, extra=""):
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
 <link rel="stylesheet" href="/assets/style.css">{extra}</head><body>
 <header class="top"><a class="logo" href="/">TVBox <span>开源应用</span></a>
-<nav><a href="/">应用目录</a><a href="{esc(site['main_site'])}/forum.php">社区论坛</a><a href="{esc(site['main_site'])}/forum-15-1.html">知识教程</a><a href="https://github.com/" rel="noopener">GitHub</a></nav></header>"""
+<nav><a href="/">应用目录</a><a href="{esc(site['main_site'])}/forum.php">社区论坛</a><a href="{esc(site['main_site'])}/forum-15-1.html">知识教程</a><a href="https://github.com/TVboxorg/tvbox-apps" rel="noopener">GitHub 开源</a></nav></header>"""
 
 def foot(site):
     return f"""<footer><p>本站只做开源应用的中文目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。</p>
