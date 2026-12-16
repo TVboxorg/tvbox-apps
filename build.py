@@ -198,7 +198,7 @@ def head(title, desc, url, site, lang, path, extra=""):
 <meta property="og:type" content="website"><meta property="og:url" content="{esc(url)}">
 <meta property="og:site_name" content="{esc(ui['site_name'])}">
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
-<link rel="stylesheet" href="/assets/style.css">{extra}</head><body>
+<link rel="stylesheet" href="/assets/style.css?v=20261216c">{extra}</head><body>
 <header class="top"><a class="logo" href="{p}/">TVBox <span>{esc(ui['logo_span'])}</span></a>
 <nav><a href="{p}/">{esc(ui['nav_dir'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a><a href="{esc(site['main_site'])}/forum-15-1.html">{esc(ui['nav_tut'])}</a><a href="https://github.com/TVboxorg/tvbox-apps" rel="noopener">{esc(ui['nav_gh'])}</a><span class="langsw">{switch}</span></nav></header>"""
 
