@@ -37,7 +37,8 @@ UI = {
                dl_btn_repo="查看仓库下载", dl_btn_official="官方下载",
                forum_btn="网盘下载（论坛）",
                forum_note="网盘链接为论坛网友分享，版本可能滞后，请优先官方下载。",
-               baidu_btn="百度网盘下载",
+               baidu_btn="百度网盘下载", quark_btn="夸克网盘下载", quark_btn_split="夸克网盘下载（分卷）",
+               quark_split_note="夸克为分卷压缩包：把文件夹内所有分卷下载到同一目录后解压 .zip；也可直接用百度网盘的完整文件。",
                baidu_note="百度网盘为本站镜像的官方安装包（{ver}，同步于 {date}），与官方 Release 一致；新版发布后镜像可能短暂滞后。",
                src_btn="查看源码仓库",
                note="下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。",
@@ -58,7 +59,8 @@ UI = {
                dl_btn_repo="Download via repository", dl_btn_official="Official download",
                forum_btn="Netdisk mirror (forum)",
                forum_note="The netdisk link is shared by forum members and may lag behind; prefer the official download.",
-               baidu_btn="Baidu Netdisk download",
+               baidu_btn="Baidu Netdisk download", quark_btn="Quark Netdisk download", quark_btn_split="Quark download (split archive)",
+               quark_split_note="The Quark mirror is a split archive: download every part in the folder to one directory, then unzip the .zip; or use the complete file on Baidu Netdisk.",
                baidu_note="Baidu Netdisk mirror of the official package ({ver}, synced {date}); it may lag briefly after a new release.",
                src_btn="Source repository",
                note="Downloads go straight to the developer's official release page; we host no binaries. Check the CPU architecture first (most TV boxes are arm64-v8a).",
@@ -79,7 +81,8 @@ UI = {
                dl_btn_repo="查看倉庫下載", dl_btn_official="官方下載",
                forum_btn="網盤下載（論壇）",
                forum_note="網盤連結為論壇網友分享，版本可能滯後，請優先官方下載。",
-               baidu_btn="百度網盤下載",
+               baidu_btn="百度網盤下載", quark_btn="夸克網盤下載", quark_btn_split="夸克網盤下載（分卷）",
+               quark_split_note="夸克為分卷壓縮包：把資料夾內所有分卷下載到同一目錄後解壓 .zip；也可直接用百度網盤的完整檔案。",
                baidu_note="百度網盤為本站鏡像的官方安裝包（{ver}，同步於 {date}），與官方 Release 一致；新版發布後鏡像可能短暫滯後。",
                src_btn="查看原始碼倉庫",
                note="下載連結直達開發者官方發布頁，本站不託管安裝包。安裝前請核對架構（多數盒子為 arm64-v8a）。",
@@ -259,10 +262,22 @@ def build(cfg, cache):
             if baidu_url and app.get("baidu_pwd"):
                 baidu_url += ("&" if "?" in baidu_url else "?") + "pwd=" + app["baidu_pwd"]
             forum_url = app.get("forum_thread_url", "")
+            quark_url = app.get("quark_share_url", "")
+            if quark_url and app.get("quark_pwd"):
+                quark_url += ("&" if "?" in quark_url else "?") + "pwd=" + app["quark_pwd"]
+            quark_btn = ""
+            if quark_url:
+                qlabel = ui["quark_btn_split"] if app.get("quark_split") else ui["quark_btn"]
+                quark_btn = f'\n<a class="btn ghost" href="{esc(quark_url)}" rel="noopener">{esc(qlabel)}</a>'
             if baidu_url:
-                forum_btn = f'\n<a class="btn ghost" href="{esc(baidu_url)}" rel="noopener">{esc(ui["baidu_btn"])}</a>'
+                forum_btn = f'\n<a class="btn ghost" href="{esc(baidu_url)}" rel="noopener">{esc(ui["baidu_btn"])}</a>' + quark_btn
                 forum_note = '<p class="note">' + esc(ui["baidu_note"].format(
                     ver=app.get("baidu_version", ""), date=app.get("baidu_synced", ""))) + "</p>"
+                if app.get("quark_split"):
+                    forum_note += '<p class="note">' + esc(ui["quark_split_note"]) + "</p>"
+            elif quark_url:
+                forum_btn = quark_btn
+                forum_note = ('<p class="note">' + esc(ui["quark_split_note"]) + "</p>") if app.get("quark_split") else ""
             else:
                 forum_btn = (f'\n<a class="btn ghost" href="{esc(forum_url)}" rel="noopener">{esc(ui["forum_btn"])}</a>'
                              if forum_url else "")
