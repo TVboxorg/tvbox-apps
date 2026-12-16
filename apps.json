@@ -2,7 +2,7 @@
  "apps": [
   {
    "category": "点播",
-   "download_url": "https://github.com/q215613905/TVBoxOS",
+   "download_url": "https://github.com/q215613905/TVBoxOSCRelease/releases",
    "install": "下载 APK 后在盒子上允许未知来源安装；首次打开按提示完成基础设置，配置只添加自己有权使用的来源。",
    "intro": "TVBoxOS 是 TVBox 开源播放壳的一个社区维护分支，定位很明确：它只提供播放器外壳和配置解析能力，本身不内置任何影视内容。装好之后界面是为遥控器设计的横屏布局，分类、搜索、历史记录都在一屏内完成，盒子用户不用在手机式竖屏应用里来回切换。对想弄清 TVBox 到底是什么的人，这个仓库也是最直接的入口，源码、提交记录和许可证都公开可查。需要提醒的是，配置来源请自行甄别合法性，本站不提供也不推荐任何盗版接口源；只用它播放自己有权的媒体内容，才是这个开源壳的正确用法。从维护角度看，它的代码结构相对清晰，想研究播放壳如何解析配置、如何调用播放内核的人，可以直接读源码学习。盒子性能参差不齐，这类轻量壳对低配设备的友好程度，恰恰是它长期有人维护的原因。",
    "name": "TVBoxOS",
@@ -14,11 +14,15 @@
    "install_en": "Download the APK and allow installs from unknown sources on the box; on first launch, complete the basic setup and add only sources you are entitled to use.",
    "tagline_tw": "TVBox 開源殼的社群維護分支",
    "intro_tw": "TVBoxOS 是 TVBox 開源播放殼的一個社群維護分支，定位很明確：它只提供播放器外殼和配置解析能力，本身不內建任何影視內容。裝好之後介面是為遙控器設計的橫屏佈局，分類、搜尋、歷史記錄都在一屏內完成，盒子使用者不用在手機式豎屏應用裡來回切換。對想弄清 TVBox 到底是什麼的人，這個倉庫也是最直接的入口，原始碼、提交記錄和許可證都公開可查。需要提醒的是，配置來源請自行甄別合法性，本站不提供也不推薦任何盜版介面源；只用它播放自己有權的媒體內容，才是這個開源殼的正確用法。從維護角度看，它的程式碼結構相對清晰，想研究播放殼如何解析配置、如何呼叫播放核心的人，可以直接讀原始碼學習。盒子效能參差不齊，這類輕量殼對低配裝置的友好程度，恰恰是它長期有人維護的原因。",
-   "install_tw": "下載 APK 後在盒子上允許未知來源安裝；首次開啟按提示完成基礎設定，配置只新增自己有權使用的來源。"
+   "install_tw": "下載 APK 後在盒子上允許未知來源安裝；首次開啟按提示完成基礎設定，配置只新增自己有權使用的來源。",
+   "baidu_share_url": "https://pan.baidu.com/s/1xJMu5blrDg6nKhPoZmG1pw",
+   "baidu_pwd": "jgqa",
+   "baidu_version": "20261204-1530",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "点播",
-   "download_url": "https://github.com/FongMi/TV",
+   "download_url": "https://github.com/FongMi/Release/releases",
    "install": "官方仓库未发布 Release 安装包，APK 需按仓库说明自行构建或从可信渠道获取（多数盒子选 arm64-v8a）；覆盖安装前先备份自己的配置。",
    "intro": "FongMi TV 是目前更新最活跃的 TVBox 系分支之一，仓库提交频繁，播放内核、弹幕、倍速、画中画等细节一直在迭代。它同样只是播放壳，不自带内容，价值在于把盒子上的点播体验做完整：遥控器焦点移动顺滑，海报墙加载快，播放页的选集和清晰度切换不用退出全屏。适合已经在用 TVBox、想跟进新版修复和功能的人。下载请认准官方仓库的 Release，第三方打包站的所谓增强版常被塞广告甚至后门。和所有播放壳一样，内容来源的合法性由使用者自己负责。它的设置项也比较全，播放器内核、缓冲、字幕样式都能细调，老用户能调出自己顺手的组合。更新频繁意味着偶尔会有小回归，稳妥做法是等正式版发布几天再升级，并保留上一版安装包以便回退。",
    "name": "FongMi TV",
@@ -30,7 +34,11 @@
    "install_en": "The official repo publishes no release APKs; build from source per the repo instructions or use a trusted channel (arm64-v8a for most boxes), and back up your configuration before upgrading.",
    "tagline_tw": "更新活躍的 TVBox 系播放殼",
    "intro_tw": "FongMi TV 是目前更新最活躍的 TVBox 系分支之一，倉庫提交頻繁，播放核心、彈幕、倍速、畫中畫等細節一直在迭代。它同樣只是播放殼，不自帶內容，價值在於把盒子上的點播體驗做完整：遙控器焦點移動順滑，海報牆載入快，播放頁的選集和清晰度切換不用退出全屏。適合已經在用 TVBox、想跟進新版修復和功能的人。下載請認準官方倉庫的 Release，第三方打包站的所謂增強版常被塞廣告甚至後門。和所有播放殼一樣，內容來源的合法性由使用者自己負責。它的設定項也比較全，播放器核心、緩衝、字幕樣式都能細調，老使用者能調出自己順手的組合。更新頻繁意味著偶爾會有小回歸，穩妥做法是等正式版釋出幾天再升級，並保留上一版安裝包以便回退。",
-   "install_tw": "官方倉庫未發布 Release 安裝包，APK 需按倉庫說明自行建置或從可信渠道取得（多數盒子選 arm64-v8a）；覆蓋安裝前先備份自己的設定。"
+   "install_tw": "官方倉庫未發布 Release 安裝包，APK 需按倉庫說明自行建置或從可信渠道取得（多數盒子選 arm64-v8a）；覆蓋安裝前先備份自己的設定。",
+   "baidu_share_url": "https://pan.baidu.com/s/1WnkVWtL84ej0vFs7ZToK6w",
+   "baidu_pwd": "sa59",
+   "baidu_version": "5.9.3",
+   "baidu_synced": "2026-12-16"
   },
   {
    "category": "点播",
@@ -716,7 +724,7 @@
    "repo": "advplyr/audiobookshelf-app",
    "category": "音乐电台",
    "tagline": "自建有声书与播客服务的官方客户端",
-   "download_url": "https://github.com/advplyr/audiobookshelf-app",
+   "download_url": "https://github.com/advplyr/audiobookshelf-app/releases",
    "install": "先部署 Audiobookshelf 服务端，再装此客户端登录；目前仍是 Beta 版，安装包见官方仓库说明。",
    "intro": "Audiobookshelf 是自建有声书和播客服务器，这个仓库是它的官方安卓客户端。服务端部署在 NAS 或服务器上管理你的有声书和播客订阅，客户端负责播放、下载离线听、同步进度，倍速、睡眠定时这些听书刚需都有。装在盒子上，睡前在电视上放一章有声书，或者白天当播客播放器，都很顺手。客户端目前仍是 Beta 状态，功能在持续补齐，偶有小问题要有心理准备。没有服务端的话它单独装了没法用，顺序别搞反。有声书和播客请使用自己有权收听的内容，进度同步依赖服务端正常运行。播客订阅通过 RSS 添加，更新会自动同步到服务端。",
    "tagline_en": "Official client for your audiobook and podcast server",
@@ -724,7 +732,11 @@
    "install_en": "Deploy the Audiobookshelf server first, then install this client and sign in; it is still beta, so follow the official repo for install packages.",
    "tagline_tw": "自建有聲書與播客服務的官方客戶端",
    "intro_tw": "Audiobookshelf 是自建有聲書和播客伺服器，這個倉庫是它的官方安卓客戶端。服務端部署在 NAS 或伺服器上管理你的有聲書和播客訂閱，客戶端負責播放、下載離線聽、同步進度，倍速、睡眠定時這些聽書剛需都有。裝在盒子上，睡前在電視上放一章有聲書，或者白天當播客播放器，都很順手。客戶端目前仍是 Beta 狀態，功能在持續補齊，偶有小問題要有心理準備。沒有服務端的話它單獨裝了沒法用，順序別搞反。有聲書和播客請使用自己有權收聽的內容，進度同步依賴服務端正常執行。播客訂閱透過 RSS 新增，更新會自動同步到服務端。",
-   "install_tw": "先部署 Audiobookshelf 伺服器端，再裝此用戶端登入；目前仍是 Beta 版，安裝包見官方倉庫說明。"
+   "install_tw": "先部署 Audiobookshelf 伺服器端，再裝此用戶端登入；目前仍是 Beta 版，安裝包見官方倉庫說明。",
+   "baidu_share_url": "https://pan.baidu.com/s/1U3VFzLgo21vTOWK16MX5aw",
+   "baidu_pwd": "c8vw",
+   "baidu_version": "v0.14.2-beta",
+   "baidu_synced": "2026-12-16"
   },
   {
    "name": "Finamp",
@@ -2131,13 +2143,17 @@
    "tagline": "开源 N64 模拟器安卓版的老牌项目",
    "intro": "Mupen64Plus AE 是开源 N64 模拟器 Mupen64Plus 的安卓版，商店里的 FZ 版也源自这个项目。它提供多个视频插件可选，个别游戏画面不对时换个插件往往就好了，这种可调性是它多年来的招牌。N64 游戏对盒子性能要求中等，多数盒子能跑，配手柄在电视上玩马里奥 64 这类经典，操作和画面都对味。支持即时存档和手柄映射，设置项偏多，新手先用默认配置。游戏请用自己合法拥有的卡带副本，本站不提供任何游戏资源。开源构建与商店版是两个独立应用，可以并存；下载认准官方仓库的构建，别装来路不明的所谓破解版，那类包最爱塞广告。",
    "install": "从官方仓库的构建或 Release 下载 APK；游戏自备合法副本，连接手柄，画面异常时在设置里更换视频插件。",
-   "download_url": "https://github.com/mupen64plus-ae/mupen64plus-ae/releases",
+   "download_url": "https://f-droid.org/packages/org.mupen64plusae.v3.alpha/",
    "tagline_en": "The long-running open-source N64 emulator for Android",
    "intro_en": "Mupen64Plus AE is the Android edition of the open-source Mupen64Plus N64 emulator, and the FZ edition in app stores descends from this project. It offers several video plugins, and when a game's graphics look wrong, switching plugins often fixes it; that adjustability has been its calling card for years. N64 games ask a moderate amount of a box, most hardware copes, and classics like Mario 64 with a controller on the TV feel right in both controls and picture. Save states and controller mapping are included, settings run deep, and newcomers should start from defaults. Use copies of cartridges you legally own; no game resources are provided here. The open-source build and the store edition are separate apps that can coexist. Download builds from the official repository and avoid so-called cracked packages, which love stuffing in ads.",
    "install_en": "Download the APK build from the official repository; supply your own legally owned games, connect a controller, and switch video plugins in settings if graphics look wrong.",
    "tagline_tw": "開源 N64 模擬器安卓版的老牌專案",
    "intro_tw": "Mupen64Plus AE 是開源 N64 模擬器 Mupen64Plus 的安卓版，商店裡的 FZ 版也源自這個專案。它提供多個影片外掛可選，個別遊戲畫面不對時換個外掛往往就好了，這種可調性是它多年來的招牌。N64 遊戲對盒子效能要求中等，多數盒子能跑，配手柄在電視上玩馬里奧 64 這類經典，操作和畫面都對味。支援即時存檔和手柄對映，設定項偏多，新手先用預設配置。遊戲請用自己合法擁有的卡帶副本，本站不提供任何遊戲資源。開源構建與商店版是兩個獨立應用，可以並存；下載認準官方倉庫的構建，別裝來路不明的所謂破解版，那類包最愛塞廣告。",
-   "install_tw": "從官方倉庫的構建或 Release 下載 APK；遊戲自備合法副本，連線手柄，畫面異常時在設定裡更換影片外掛。"
+   "install_tw": "從官方倉庫的構建或 Release 下載 APK；遊戲自備合法副本，連線手柄，畫面異常時在設定裡更換影片外掛。",
+   "baidu_share_url": "https://pan.baidu.com/s/1WjpZCU5R6fZxkNM8vFslww",
+   "baidu_pwd": "kk3v",
+   "baidu_version": "3.0.246 (beta)",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "supertuxkart",
@@ -2653,7 +2669,11 @@
    "install_en": "Deploy with Docker or your Linux distribution's package on a server or NAS, add folders, then browse from the box over UPnP.",
    "tagline_tw": "輕量快速的 UPnP 媒體伺服器",
    "intro_tw": "Gerbera 是 MediaTomb 的現代延續，一個用 C++ 寫的 UPnP 媒體伺服器，資源佔用小、掃描快，樹莓派級別的裝置都能跑。它把音樂、影片、照片透過家庭網路分發給支援 UPnP 的電視、盒子和播放器，目錄結構可以按自己的習慣組織，網頁介面能管理媒體庫和客戶端。它不像 Jellyfin 那樣有海報牆和使用者系統，定位就是把檔案可靠地送到渲染器面前，適合老裝置多、只想簡單共享的人。轉碼能力有限，格式相容主要看盒子端播放器。部署在 Linux 或 NAS 上，Docker 映象現成。它只分發你自己的檔案，內容請使用有權擁有的媒體。維護活躍，版本更新穩定。",
-   "install_tw": "在 Linux 伺服器或 NAS 上用 Docker 或發行版軟體包部署，新增目錄後盒子以 UPnP 瀏覽。"
+   "install_tw": "在 Linux 伺服器或 NAS 上用 Docker 或發行版軟體包部署，新增目錄後盒子以 UPnP 瀏覽。",
+   "baidu_share_url": "https://pan.baidu.com/s/1oVACSA59DXkZ0sW7ftmyQA",
+   "baidu_pwd": "zbix",
+   "baidu_version": "3.3.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "castbay",
@@ -2729,7 +2749,11 @@
    "install_en": "Deploy with Docker on a NAS or server, add audiobook folders and podcast subscriptions, then sign in from the clients.",
    "tagline_tw": "自建有聲書與播客伺服器本體",
    "intro_tw": "Audiobookshelf 服務端是自建有聲書和播客方案的心臟：部署在 NAS 或伺服器上，它管理你的有聲書庫和播客訂閱，記錄每個人的收聽進度，再把內容分發給手機、盒子上的客戶端和網頁播放器。倍速、睡眠定時、章節跳轉、離線下載這些聽書剛需都齊全，多使用者也支援。目錄裡已有它的安卓客戶端，服務端就是客戶端登入的那臺機器，兩者配齊才算完整。適合有大量有聲書收藏、或者播客訂閱不想被平臺綁架的人。Docker 部署門檻不高，整理檔案命名和後設資料更花時間。有聲書請使用自己有權收聽的副本，播客透過 RSS 訂閱自動更新。資料目錄記得備份，進度都在裡面。",
-   "install_tw": "在 NAS 或伺服器上用 Docker 部署，新增有聲書目錄和播客訂閱，客戶端登入收聽。"
+   "install_tw": "在 NAS 或伺服器上用 Docker 部署，新增有聲書目錄和播客訂閱，客戶端登入收聽。",
+   "baidu_share_url": "https://pan.baidu.com/s/1gK9Ykc1csOMgC9LUsmZ4NQ",
+   "baidu_pwd": "p6wm",
+   "baidu_version": "2.39.0",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "seerr",
@@ -2777,7 +2801,11 @@
    "install_en": "Install on a Linux device, Raspberry Pi or NAS following the official docs, then choose it as the audio output on Apple devices.",
    "tagline_tw": "把裝置變成 AirPlay 音訊接收端",
    "intro_tw": "Shairport Sync 讓一臺 Linux 裝置、樹莓派或 NAS 變成 AirPlay 音訊接收端，iPhone、iPad、Mac 的音訊輸出列表裡會出現它，選上就能把音樂送到接好的音箱或功放上。它只做音訊，不處理影片投屏，定位非常專一，也因此做得穩，同步和延遲控制是它多年的招牌。家裡有一套不錯的音箱、卻沒有 AirPlay 功能的，用一臺閒置小主機跑它，立刻補齊蘋果生態的最後一塊。安裝需要一點 Linux 基礎，按官方文件一步步來即可，Docker 映象也有。它接收的是你自己裝置發出的音訊，內容權益按原應用規則。維護者堅持了很多年，版本更新一直沒斷。",
-   "install_tw": "在 Linux 裝置、樹莓派或 NAS 上按官方文件安裝，蘋果裝置即可選它作為音訊輸出。"
+   "install_tw": "在 Linux 裝置、樹莓派或 NAS 上按官方文件安裝，蘋果裝置即可選它作為音訊輸出。",
+   "baidu_share_url": "https://pan.baidu.com/s/19k6e7_FQJ6IsduadJnO3HQ",
+   "baidu_pwd": "1uei",
+   "baidu_version": "5.6.3",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "iina",
@@ -3083,13 +3111,17 @@
    "tagline": "自建测速站，不用去测速网站",
    "intro": "LibreSpeed 是开源的自建测速工具，把它部署在 NAS 或家里常开的电脑上，盒子浏览器打开页面就能测盒子到这台机器的局域网速度，不用去满是广告的测速网站，数据也不出家门。它就是一个网页加后端脚本，PHP、Go、Node 几种后端任选，Docker 部署几分钟搞定，测下载、上传、延迟和抖动都有。它测的是内网链路，正好回答盒子卡顿到底是 Wi-Fi 的问题还是宽带的问题。项目用 LGPL-3.0 许可证，维护稳定。注意测速结果受部署机器性能影响，老 NAS 的 CPU 可能先成为瓶颈；想测宽带出口速度则需要把服务端放在公网，那就另当别论了，家里排查问题测内网就够。",
    "install": "在 NAS 或电脑上按官方文档用 Docker 或网页服务器部署，盒子浏览器打开它的地址即可测速。",
-   "download_url": "https://github.com/librespeed/speedtest",
+   "download_url": "https://github.com/librespeed/speedtest/releases",
    "tagline_en": "Host your own speed test instead of using ad-filled sites",
    "intro_en": "LibreSpeed is an open-source speed test you host yourself. Deploy it on a NAS or an always-on computer at home, open the page in the box's browser, and you measure the LAN speed between the box and that machine without visiting ad-filled speed test sites or sending data anywhere. It is just a web page plus a small backend, with PHP, Go and Node options, and Docker deployment takes a few minutes. Download, upload, ping and jitter are all covered. Because it measures your internal link, it answers exactly the question behind most buffering: is the Wi-Fi at fault, or the broadband? The project is LGPL-3.0 licensed and steadily maintained. Results are limited by the host machine, so an old NAS CPU can become the bottleneck first. Measuring your internet uplink would require a public server, but for diagnosing problems at home, the internal test is the one that matters.",
    "install_en": "Deploy it on a NAS or computer with Docker or a web server following the official docs, then open its address in the box's browser to run a test.",
    "tagline_tw": "自建測速站，不用去測速網站",
    "intro_tw": "LibreSpeed 是開源的自建測速工具，把它部署在 NAS 或家裡常開的電腦上，盒子瀏覽器開啟頁面就能測盒子到這臺機器的區域網速度，不用去滿是廣告的測速網站，資料也不出家門。它就是一個網頁加後端指令碼，PHP、Go、Node 幾種後端任選，Docker 部署幾分鐘搞定，測下載、上傳、延遲和抖動都有。它測的是內網鏈路，正好回答盒子卡頓到底是 Wi-Fi 的問題還是寬頻的問題。專案用 LGPL-3.0 許可證，維護穩定。注意測速結果受部署機器效能影響，老 NAS 的 CPU 可能先成為瓶頸；想測寬頻出口速度則需要把服務端放在公網，那就另當別論了，家裡排查問題測內網就夠。",
-   "install_tw": "在 NAS 或電腦上按官方文件用 Docker 或網頁伺服器部署，盒子瀏覽器開啟它的地址即可測速。"
+   "install_tw": "在 NAS 或電腦上按官方文件用 Docker 或網頁伺服器部署，盒子瀏覽器開啟它的地址即可測速。",
+   "baidu_share_url": "https://pan.baidu.com/s/1vPSs3slJX7WMOwPpBgmefA",
+   "baidu_pwd": "nq23",
+   "baidu_version": "v6.3.3",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "croc",
@@ -3285,7 +3317,11 @@
    "install_en": "Deploy the community edition on a NAS or server with Docker following the official docs, then sign in from the Seafile client on the box.",
    "tagline_tw": "私有云盤服務端，同步是長項",
    "intro_tw": "Seafile 是國內團隊做的開源私有云盤，這個倉庫是它的服務端，部署在 NAS 或伺服器上，盒子、手機、電腦裝客戶端登入，就有了一個完全自家的網盤。它的長項是同步速度和大檔案處理，資料庫的概念適合按專案或家庭成員分開管理，版本歷史、回收站、分享連結都齊全。盒子上裝 Seafile 客戶端登入後，家庭資料庫裡的影片和文件直接在電視上開啟。社群版免費開源，各元件許可證不一，服務端核心為 AGPL、網頁介面為 Apache-2.0，另有付費專業版，部署前看清版本區別。官方推薦 Docker 部署，記憶體建議 2GB 起。家裡只有一兩個人用、檔案量不大時它可能偏重；檔案多、裝置多、又不想把資料放公有云的家庭，它是正經選擇。記得給服務端資料本身也做備份。",
-   "install_tw": "在 NAS 或伺服器上按官方文件用 Docker 部署社群版，盒子裝 Seafile 客戶端登入伺服器地址使用。"
+   "install_tw": "在 NAS 或伺服器上按官方文件用 Docker 部署社群版，盒子裝 Seafile 客戶端登入伺服器地址使用。",
+   "baidu_share_url": "https://pan.baidu.com/s/1_uwMLsaO37UR1JQgLEIopQ",
+   "baidu_pwd": "hgdo",
+   "baidu_version": "12.0.14",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "nextcloud-server",
@@ -3816,13 +3852,17 @@
    "tagline": "2 到 10 岁孩子的教育游戏合集",
    "intro": "GCompris 是 KDE 社区维护的儿童教育软件，面向 2 到 10 岁孩子，内置一百多个活动：认数字、学字母、简单算术、拼图、逻辑和科学小游戏都有，界面统一，不用给孩子装一堆零散应用。它完全免费，没有广告、没有内购、不用注册，家长不用担心孩子点到付费入口。盒子接电视大屏玩，画面清楚，配个飞鼠或手柄就能操作，兄弟姐妹轮流玩也方便。要注意安装包体积不小，老盒子先确认存储空间；新版要求安卓 9 以上，太老的设备只能装旧版本。项目是 GNU 工程的一部分，以 AGPL-3.0 协议开源，维护了二十多年，下载请走官网或 F-Droid，不要下应用市场里带广告的同名打包版。",
    "install": "从官网或 F-Droid 下载对应架构的 APK（新版需安卓 9 以上）；安装前确认盒子存储空间充足。",
-   "download_url": "https://gcompris.net/",
+   "download_url": "https://f-droid.org/packages/net.gcompris.full/",
    "tagline_en": "An educational game suite for ages 2 to 10",
    "intro_en": "GCompris is educational software maintained by the KDE community for children aged 2 to 10, with more than a hundred built-in activities: numbers, letters, basic arithmetic, puzzles, logic and little science games, all in one consistent interface instead of a pile of separate apps. It is completely free, with no ads, no in-app purchases and no registration, so parents never worry about a child tapping a payment prompt. On a TV box the big screen is clear and an air mouse or gamepad works well, including taking turns between siblings. The package is fairly large, so check storage on old boxes, and current versions need Android 9 or later, with older builds for older devices. Part of the GNU Project, open source under AGPL-3.0 and maintained for over twenty years; download from the official site or F-Droid, not ad-laden repacks.",
    "install_en": "Download the APK for your architecture from the official site or F-Droid (current versions need Android 9+); check available storage first.",
    "tagline_tw": "2 到 10 歲孩子的教育遊戲合集",
    "intro_tw": "GCompris 是 KDE 社群維護的兒童教育軟體，面向 2 到 10 歲孩子，內建一百多個活動：認數字、學字母、簡單算術、拼圖、邏輯和科學小遊戲都有，介面統一，不用給孩子裝一堆零散應用。它完全免費，沒有廣告、沒有內購、不用註冊，家長不用擔心孩子點到付費入口。盒子接電視大屏玩，畫面清楚，配個飛鼠或手柄就能操作，兄弟姐妹輪流玩也方便。要注意安裝包體積不小，老盒子先確認儲存空間；新版要求安卓 9 以上，太老的裝置只能裝舊版本。專案是 GNU 工程的一部分，以 AGPL-3.0 協議開源，維護了二十多年，下載請走官網或 F-Droid，不要下應用市場裡帶廣告的同名打包版。",
-   "install_tw": "從官網或 F-Droid 下載對應架構的 APK（新版需安卓 9 以上）；安裝前確認盒子儲存空間充足。"
+   "install_tw": "從官網或 F-Droid 下載對應架構的 APK（新版需安卓 9 以上）；安裝前確認盒子儲存空間充足。",
+   "baidu_share_url": "https://pan.baidu.com/s/1hXiC03oJEU3UzKZeQ7sTyQ",
+   "baidu_pwd": "zrho",
+   "baidu_version": "26.2",
+   "baidu_synced": "2026-12-16"
   },
   {
    "slug": "kiwix",
