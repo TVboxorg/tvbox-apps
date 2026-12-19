@@ -37,3 +37,14 @@ footer{border-top:1px solid #dcebee;padding:26px 28px;color:#6a8891;font-size:14
 
 /* unify 2026-12-19: unified nav wraps on mobile, all items visible */
 @media(max-width:640px){.top nav{flex-wrap:wrap;overflow:visible;row-gap:2px}}
+
+/* sweep4 2026-12-20: nav selected capsule (same as portal) */
+.top nav a{padding:5px 10px;border-radius:999px}
+.top nav a.on{color:#fff;background:rgba(95,212,196,.20);box-shadow:inset 0 -2px 0 #5fd4c4}
+@media(max-width:640px){.top nav a{padding:4px 7px}.top nav{gap:2px}}
+
+/* sweep4b 2026-12-20: language switcher top-right */
+.langsw{margin-left:18px;white-space:nowrap}
+.langsw a{padding:2px 4px;border-radius:999px}
+.langsw a.on{color:#fff;background:rgba(95,212,196,.20)}
+@media(max-width:640px){.top{flex-wrap:wrap}.langsw{margin-left:auto;order:2}.top nav{order:3;flex:1 1 100%}}

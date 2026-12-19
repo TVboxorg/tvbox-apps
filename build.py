@@ -185,8 +185,9 @@ def head(title, desc, url, site, lang, path, extra=""):
     ui, cfg = UI[lang], LANGS[lang]
     p = cfg["prefix"]
     switch = " · ".join(
-        f'<a href="{LANGS[l]["prefix"]}{path}">{label}</a>'
-        for l, label in [("zh", "简体"), ("tw", "繁體"), ("en", "EN")] if l != lang)
+        '<a data-lang="%s" href="%s%s"%s>%s</a>' % (l, LANGS[l]["prefix"], path,
+            ' class="on" aria-current="true"' if l == lang else "", label)
+        for l, label in [("zh", "中文"), ("en", "EN"), ("tw", "繁體")])
     return f"""<!DOCTYPE html>
 <html lang="{cfg['html_lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -198,16 +199,23 @@ def head(title, desc, url, site, lang, path, extra=""):
 <meta property="og:type" content="website"><meta property="og:url" content="{esc(url)}">
 <meta property="og:site_name" content="{esc(ui['site_name'])}">
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
-<link rel="stylesheet" href="/assets/style.css?v=20261219u">{extra}</head><body>
+<link rel="apple-touch-icon" href="{esc(site['main_site'])}/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=20261220a">{extra}</head><body>
 <header class="top"><a class="logo" href="{p}/">TVBox <span>{esc(ui['logo_span'])}</span></a>
-<nav><a href="{esc(site['main_site'])}/">{esc(ui['nav_home'])}</a><a href="{p}/">{esc(ui['nav_dir'])}</a><a href="https://yuan.tvbox.org{p}/">{esc(ui['nav_live'])}</a><a href="{esc(site['main_site'])}/portal.php">{esc(ui['nav_vod'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a><span class="langsw">{switch}</span></nav></header>"""
+<nav><a href="{esc(site['main_site'])}/">{esc(ui['nav_home'])}</a><a class="on" aria-current="page" href="{p}/">{esc(ui['nav_dir'])}</a><a href="https://yuan.tvbox.org{p}/">{esc(ui['nav_live'])}</a><a href="{esc(site['main_site'])}/portal.php">{esc(ui['nav_vod'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a></nav><span class="langsw">{switch}</span></header>"""
 
 def foot(site, lang):
     ui = UI[lang]
     return f"""<footer><p>{esc(ui['cross'])} <a href="https://yuan.tvbox.org/">{esc(ui['nav_live'])}</a> · <a href="{esc(site['main_site'])}/portal.php">{esc(ui['nav_vod'])}</a></p>
 <p>{esc(ui['foot1'])}</p>
 <p><a href="{esc(site['main_site'])}">{esc(ui['foot2'])}</a> · {esc(ui['foot3'])}</p></footer>
-<script src="/assets/app.js"></script></body></html>"""
+<script src="/assets/app.js"></script><script>/* tvb lang inherit 2026-12-20: choice in .tvbox.org cookie, nav links follow; no auto-redirect */
+(function(){{document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[data-lang]');if(a)document.cookie='tvb_lang='+a.getAttribute('data-lang')+'; domain=.tvbox.org; path=/; max-age=31536000; SameSite=Lax';}});
+var m=document.cookie.match(/(?:^|; )tvb_lang=(zh|en|tw)/);if(!m)return;var p=m[1]==='zh'?'':'/'+m[1];
+document.querySelectorAll('header.top nav a').forEach(function(a){{try{{var u=new URL(a.href);
+if(u.hostname==='app.tvbox.org'||u.hostname==='yuan.tvbox.org'){{var path=u.pathname.replace(/^\/(en|tw)(\/|$)/,'/');u.pathname=p+(path==='/'?'/':path);a.href=u.href;}}
+else if(u.hostname==='www.tvbox.org'&&/^\/(en|tw)?\/?$/.test(u.pathname)){{a.href='https://www.tvbox.org'+p+'/';}}}}catch(e){{}}}});}})();
+</script></body></html>"""
 
 # 广告位预留容器（暂不放广告代码，用户裁决后启用）：首页网格下方、详情页 banner 下方
 AD_SLOT = '<div class="ad-slot" data-ad-slot="reserved" hidden></div>'
