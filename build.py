@@ -26,7 +26,7 @@ CAT_EN = {"点播": "Video", "直播": "Live TV", "电视游戏": "TV Games", "�
 CAT_TW = {"点播": "點播", "直播": "直播", "电视游戏": "電視遊戲", "音乐电台": "音樂電台",
           "学习与健康": "學習與健康", "工具": "工具", "文件": "檔案", "系统": "系統"}
 UI = {
-    "zh": dict(logo_span="开源应用", nav_dir="应用目录", nav_forum="社区论坛", nav_tut="知识教程",
+    "zh": dict(logo_span="开源应用", nav_home="首页", nav_dir="应用", nav_live="直播源", nav_vod="点播接口", nav_forum="社区", nav_tut="知识教程",
                nav_gh="GitHub 开源", h1="电视盒子开源应用目录",
                hero="为 TVBox 与 Android TV 精选 {n} 个正版开源应用：中文介绍、版本每日同步、下载直达开发者官方 Release。只收录应用本身，不碰盗版接口与破解版。",
                search_ph="搜索应用，如 SmartTube、文件、投屏", all="全部", more="加载更多应用",
@@ -43,12 +43,12 @@ UI = {
                src_btn="查看源码仓库",
                note="下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。",
                foot1="本站只做开源应用的目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。",
-               foot2="TVBox.org 电视盒子开源官网", foot3="应用数据来自 GitHub API，每日同步 · 目录代码开源（MIT）",
+               foot2="TVBox.org 电视盒子开源官网", cross="装好播放器后：直播频道去直播源订阅，点播配置去点播接口复制。", foot3="应用数据来自 GitHub API，每日同步 · 目录代码开源（MIT）",
                site_name="TVBox 开源应用",
                title_home="TVBox 开源应用 - 电视盒子与 Android TV 开源应用目录",
                desc_home="为电视盒子与 Android TV 精选的开源应用目录：中文介绍、版本同步、下载直达开发者官方 Release。",
                not_found="页面不存在", back="回应用目录"),
-    "en": dict(logo_span="Open-Source Apps", nav_dir="App Directory", nav_forum="Forum", nav_tut="Tutorials",
+    "en": dict(logo_span="Open-Source Apps", nav_home="Home", nav_dir="Apps", nav_live="Live TV", nav_vod="VOD Config", nav_forum="Community", nav_tut="Tutorials",
                nav_gh="GitHub", h1="Open-Source Apps for TV Boxes & Android TV",
                hero="{n} hand-picked open-source apps for TVBox and Android TV: English write-ups, versions synced daily, downloads straight from each developer's official GitHub release. Apps only — no pirated sources, no cracked builds.",
                search_ph="Search apps, e.g. SmartTube, files, casting", all="All", more="Load more apps",
@@ -65,12 +65,12 @@ UI = {
                src_btn="Source repository",
                note="Downloads go straight to the developer's official release page; we host no binaries. Check the CPU architecture first (most TV boxes are arm64-v8a).",
                foot1="A directory of open-source apps with daily version sync. Downloads link to official releases only — we host no installers and list no pirated sources or cracked builds.",
-               foot2="TVBox.org — the TV box open-source home", foot3="App data from the GitHub API, synced daily · Directory code is open source (MIT)",
+               foot2="TVBox.org — the TV box open-source home", cross="After installing a player: get live channels from Live TV, and the VOD config from VOD Config.", foot3="App data from the GitHub API, synced daily · Directory code is open source (MIT)",
                site_name="TVBox Open-Source Apps",
                title_home="TVBox Open-Source Apps — App Directory for TV Boxes & Android TV",
                desc_home="Hand-picked open-source apps for TV boxes and Android TV: English write-ups, daily version sync, downloads straight from official GitHub releases.",
                not_found="Page not found", back="Back to the directory"),
-    "tw": dict(logo_span="開源應用", nav_dir="應用目錄", nav_forum="社區論壇", nav_tut="知識教程",
+    "tw": dict(logo_span="開源應用", nav_home="首頁", nav_dir="應用", nav_live="直播源", nav_vod="點播接口", nav_forum="社群", nav_tut="知識教程",
                nav_gh="GitHub 開源", h1="電視盒子開源應用目錄",
                hero="為 TVBox 與 Android TV 精選 {n} 個正版開源應用：繁體介紹、版本每日同步、下載直達開發者官方 Release。只收錄應用本身，不碰盜版介面與破解版。",
                search_ph="搜尋應用，如 SmartTube、檔案、投屏", all="全部", more="載入更多應用",
@@ -87,7 +87,7 @@ UI = {
                src_btn="查看原始碼倉庫",
                note="下載連結直達開發者官方發布頁，本站不託管安裝包。安裝前請核對架構（多數盒子為 arm64-v8a）。",
                foot1="本站只做開源應用的目錄與版本同步，下載直達開發者官方 Release，不託管任何安裝包，不收錄盜版介面與破解版。",
-               foot2="TVBox.org 電視盒子開源官網", foot3="應用資料來自 GitHub API，每日同步 · 目錄程式碼開源（MIT）",
+               foot2="TVBox.org 電視盒子開源官網", cross="裝好播放器後：直播頻道去直播源訂閱，點播配置去點播接口複製。", foot3="應用資料來自 GitHub API，每日同步 · 目錄程式碼開源（MIT）",
                site_name="TVBox 開源應用",
                title_home="TVBox 開源應用 - 電視盒子與 Android TV 開源應用目錄",
                desc_home="為電視盒子與 Android TV 精選的開源應用目錄：繁體介紹、版本同步、下載直達開發者官方 Release。",
@@ -198,13 +198,14 @@ def head(title, desc, url, site, lang, path, extra=""):
 <meta property="og:type" content="website"><meta property="og:url" content="{esc(url)}">
 <meta property="og:site_name" content="{esc(ui['site_name'])}">
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
-<link rel="stylesheet" href="/assets/style.css?v=20261216c">{extra}</head><body>
+<link rel="stylesheet" href="/assets/style.css?v=20261219u">{extra}</head><body>
 <header class="top"><a class="logo" href="{p}/">TVBox <span>{esc(ui['logo_span'])}</span></a>
-<nav><a href="{p}/">{esc(ui['nav_dir'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a><a href="{esc(site['main_site'])}/forum-15-1.html">{esc(ui['nav_tut'])}</a><a href="https://github.com/TVboxorg/tvbox-apps" rel="noopener">{esc(ui['nav_gh'])}</a><span class="langsw">{switch}</span></nav></header>"""
+<nav><a href="{esc(site['main_site'])}/">{esc(ui['nav_home'])}</a><a href="{p}/">{esc(ui['nav_dir'])}</a><a href="https://yuan.tvbox.org{p}/">{esc(ui['nav_live'])}</a><a href="{esc(site['main_site'])}/portal.php">{esc(ui['nav_vod'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a><span class="langsw">{switch}</span></nav></header>"""
 
 def foot(site, lang):
     ui = UI[lang]
-    return f"""<footer><p>{esc(ui['foot1'])}</p>
+    return f"""<footer><p>{esc(ui['cross'])} <a href="https://yuan.tvbox.org/">{esc(ui['nav_live'])}</a> · <a href="{esc(site['main_site'])}/portal.php">{esc(ui['nav_vod'])}</a></p>
+<p>{esc(ui['foot1'])}</p>
 <p><a href="{esc(site['main_site'])}">{esc(ui['foot2'])}</a> · {esc(ui['foot3'])}</p></footer>
 <script src="/assets/app.js"></script></body></html>"""
 

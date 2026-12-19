@@ -34,3 +34,6 @@ footer{border-top:1px solid #dcebee;padding:26px 28px;color:#6a8891;font-size:14
 .logo{white-space:nowrap}@media(max-width:640px){.top{gap:8px}.top nav{gap:10px}.top nav a{font-size:13px}.logo{font-size:17px}}
 .langsw{color:#8fc3cc;font-size:13px}.langsw a{color:#d7eef2}
 .ad-slot[hidden]{display:none}
+
+/* unify 2026-12-19: unified nav wraps on mobile, all items visible */
+@media(max-width:640px){.top nav{flex-wrap:wrap;overflow:visible;row-gap:2px}}
