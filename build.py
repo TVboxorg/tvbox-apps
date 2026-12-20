@@ -9,7 +9,7 @@
 匿名额度下可能中途限流，失败保留旧缓存、已同步的不回滚），4 天轮完一圈。
 繁体字段（*_tw）由 OpenCC s2twp 预转换存入 apps.json，构建本身零依赖。
 """
-import argparse, html, json, os, shutil, sys, urllib.request, urllib.error
+import argparse, hashlib, html, json, os, shutil, sys, urllib.request, urllib.error
 from datetime import date
 from pathlib import Path
 
@@ -40,7 +40,7 @@ UI = {
                baidu_btn="百度网盘下载", quark_btn="夸克网盘下载", quark_btn_split="夸克网盘下载（分卷）",
                quark_split_note="夸克为分卷压缩包：把文件夹内所有分卷下载到同一目录后解压 .zip；也可直接用百度网盘的完整文件。",
                baidu_note="百度网盘为本站镜像的官方安装包（{ver}，同步于 {date}），与官方 Release 一致；新版发布后镜像可能短暂滞后。",
-               src_btn="查看源码仓库",
+               src_btn="查看源码仓库", short_label="手机扫码或打开短地址到本页",
                note="下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。",
                foot1="本站只做开源应用的目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。",
                foot2="TVBox.org 电视盒子开源官网", cross="装好播放器后：直播频道去直播源订阅，点播配置去点播接口复制。", foot3="应用数据来自 GitHub API，每日同步 · 目录代码开源（MIT）",
@@ -62,7 +62,7 @@ UI = {
                baidu_btn="Baidu Netdisk download", quark_btn="Quark Netdisk download", quark_btn_split="Quark download (split archive)",
                quark_split_note="The Quark mirror is a split archive: download every part in the folder to one directory, then unzip the .zip; or use the complete file on Baidu Netdisk.",
                baidu_note="Baidu Netdisk mirror of the official package ({ver}, synced {date}); it may lag briefly after a new release.",
-               src_btn="Source repository",
+               src_btn="Source repository", short_label="Scan or open the short URL to this page",
                note="Downloads go straight to the developer's official release page; we host no binaries. Check the CPU architecture first (most TV boxes are arm64-v8a).",
                foot1="A directory of open-source apps with daily version sync. Downloads link to official releases only — we host no installers and list no pirated sources or cracked builds.",
                foot2="TVBox.org — the TV box open-source home", cross="After installing a player: get live channels from Live TV, and the VOD config from VOD Config.", foot3="App data from the GitHub API, synced daily · Directory code is open source (MIT)",
@@ -84,7 +84,7 @@ UI = {
                baidu_btn="百度網盤下載", quark_btn="夸克網盤下載", quark_btn_split="夸克網盤下載（分卷）",
                quark_split_note="夸克為分卷壓縮包：把資料夾內所有分卷下載到同一目錄後解壓 .zip；也可直接用百度網盤的完整檔案。",
                baidu_note="百度網盤為本站鏡像的官方安裝包（{ver}，同步於 {date}），與官方 Release 一致；新版發布後鏡像可能短暫滯後。",
-               src_btn="查看原始碼倉庫",
+               src_btn="查看原始碼倉庫", short_label="手機掃碼或打開短地址到本頁",
                note="下載連結直達開發者官方發布頁，本站不託管安裝包。安裝前請核對架構（多數盒子為 arm64-v8a）。",
                foot1="本站只做開源應用的目錄與版本同步，下載直達開發者官方 Release，不託管任何安裝包，不收錄盜版介面與破解版。",
                foot2="TVBox.org 電視盒子開源官網", cross="裝好播放器後：直播頻道去直播源訂閱，點播配置去點播接口複製。", foot3="應用資料來自 GitHub API，每日同步 · 目錄程式碼開源（MIT）",
@@ -93,6 +93,10 @@ UI = {
                desc_home="為電視盒子與 Android TV 精選的開源應用目錄：繁體介紹、版本同步、下載直達開發者官方 Release。",
                not_found="頁面不存在", back="回應用目錄"),
 }
+
+def short_code(slug):
+    # gap3 2026-12-21: stable numeric short code, whitelist in www go.php
+    return str(30000 + int(hashlib.md5(slug.encode()).hexdigest()[:8], 16) % 60000)
 
 def load_json(p, default):
     try:
@@ -316,6 +320,7 @@ def build(cfg, cache):
 <div class="actions"><a class="btn" href="{esc(dl)}" rel="noopener">{esc(dl_label)}</a>{forum_btn}
 <a class="btn ghost" href="https://github.com/{esc(app['repo'])}" rel="noopener">{esc(ui['src_btn'])}</a></div>
 {forum_note}
+<div class="shortrow"><img class="qr" src="https://www.tvbox.org/assets/qr/{short_code(app['slug'])}.svg" alt="QR {short_code(app['slug'])}" width="84" height="84" loading="lazy"><span>{esc(ui['short_label'])}<br><strong>tvbox.org/go/{short_code(app['slug'])}</strong></span></div>
 <p class="note">{esc(ui['note'])}</p>
 </main>""" + foot(site, lang)
             (outdir / "app" / f"{app['slug']}.html").write_text(page, encoding="utf-8")
