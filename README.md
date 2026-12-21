@@ -1,46 +1,46 @@
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
+# TVBox 开源应用目录（app.tvbox.org）
 
-# TVBox Open-Source App Directory for Android TV (app.tvbox.org)
+为电视盒子与 Android TV 精选的开源应用目录：三语（简体中文 / English / 繁體中文）介绍、版本与 Star 每日同步 GitHub、下载直达开发者官方 Release。只收录应用本身，不收录盗版点播接口源、破解版与影视资源站。
 
-A hand-picked directory of open-source apps for TV boxes and Android TV. Every app is described in English, Simplified Chinese and Traditional Chinese. Versions, star counts and licenses sync from GitHub daily, and downloads go straight to each developer's official release. We list the apps themselves only — no pirated streaming sources, no cracked builds, no movie/TV resource sites, and we host no binaries.
+An open-source app directory for TV boxes and Android TV, in Simplified Chinese, English and Traditional Chinese (app.tvbox.org/en/, app.tvbox.org/tw/). App metadata (version, stars, license) syncs daily from the GitHub API; downloads link straight to each developer's official release. We host no binaries.
 
-Live site: https://app.tvbox.org/en/ · Traditional Chinese: https://app.tvbox.org/tw/ · Simplified Chinese: https://app.tvbox.org · Source: https://github.com/TVboxorg/tvbox-apps · Main site: https://www.tvbox.org
+线上站点：https://app.tvbox.org · 源码仓库：https://github.com/TVboxorg/tvbox-apps · 主站：https://www.tvbox.org（电视盒子开源官网）
 
-## What's inside
+## 目录规模
 
-198 apps in eight categories: Video on Demand (32), Live TV (11), TV Games (21), Music & Radio (14), Learning & Health (6), Tools (45), Files (26) and System (43). That covers media players and libraries, IPTV players and self-hosted live streaming, game emulators and game streaming (emulators and games only — bring your own legally obtained copies), music, podcasts and radio, screen mirroring and remote controls, downloads and file transfer, file managers and photo galleries, browsers, launchers, input methods, root and system utilities.
+现收录 199 个应用，分八类：点播 33、直播 11、电视游戏 21、音乐电台 14、学习与健康 6、工具 45、文件 26、系统 43。涵盖播放器与媒体库、IPTV 播放器与自建直播、游戏模拟器与串流（只收模拟器/游戏本身，游戏需自备合法副本）、音乐播客电台、投屏遥控、下载与传输、文件与相册、浏览器、启动器、输入法、Root 与系统工具等。
 
-## Highlights
+## 特点
 
-- Hand-picked: each app's repository, license and releases are checked by a person, and the descriptions in all three languages are written for this directory (Traditional Chinese is pre-generated with OpenCC using Taiwan terminology)
-- Fresh data: `build.py --sync` pulls versions, stars and licenses from the GitHub API every day (the 198 apps rotate by longest-unsynced first, 50 per run; failures keep the cached data)
-- Pure static output: no database, no backend. Deploy to any static host or nginx. SEO is built in (trilingual hreflang, sitemap, Open Graph, SoftwareApplication JSON-LD)
-- Zero dependencies: builds with the Python 3 standard library alone
+- 精选制：每个应用人工核实仓库、许可证与 Release，三语介绍原创撰写（繁体由 OpenCC 台湾用语转换预生成）
+- 数据保鲜：`build.py --sync` 每日从 GitHub API 同步版本、Star、许可证（199 个应用按最久未同步轮转，每轮 50 个，失败保留缓存），失败保留旧缓存
+- 纯静态生成：无数据库、无后端，任意静态托管或 nginx 均可部署，SEO 友好（三语 hreflang、sitemap、OG、SoftwareApplication JSON-LD）
+- 零依赖：Python 3 标准库即可构建
 
-## Quick start
+## 快速开始
 
 ```bash
-python3 build.py           # generate dist/ from data/cache.json
-python3 build.py --sync    # sync GitHub data first, then generate (optional GITHUB_TOKEN raises rate limits)
+python3 build.py           # 用 data/cache.json 生成 dist/
+python3 build.py --sync    # 先同步 GitHub 数据再生成（可选 GITHUB_TOKEN 提高限流）
 ```
 
-Deploy `dist/` to any static server. Example daily auto-update (crontab):
+把 `dist/` 部署到任意静态服务器即可。每日自动更新示例（crontab）：
 
 ```cron
 20 4 * * * cd /path/to/tvbox-app && python3 build.py --sync >> sync.log 2>&1
 ```
 
-## Listing criteria
+## 收录标准
 
-1. Public repository with an open-source license (MIT, GPL, Apache, etc.)
-2. An official release build or official download page — downloads must not go through third-party repackaging sites
-3. Works on TV boxes / Android TV, or is closely tied to the TV box ecosystem (files, mirroring, sync, system tools)
-4. Not listed: pirated movie/TV streaming sources, cracked or unlocked builds, movie/TV resource sites, repacks with ad hijacking
+1. 仓库公开、许可证为开源许可证（MIT / GPL / Apache 等）
+2. 有官方 Release 安装包或官方下载页，下载不经第三方打包站
+3. 适用于电视盒子 / Android TV，或与盒子生态强相关（文件、投屏、同步、系统工具）
+4. 不收录：盗版影视接口源、破解/解锁版、影视资源站、含广告劫持的二次打包
 
-## Contributing
+## 贡献
 
-To suggest a new app, open an issue with the "App submission" template (app name, repository, category, license, download method, and how it relates to TV boxes). Or edit `apps.json` and send a pull request — see existing entries for the field format. Descriptions should be original, around 250–330 Chinese characters; please don't machine-translate the project's README.
+推荐新应用：用仓库的「应用收录申请」Issue 模板提交（应用名/仓库/分类/许可证/下载方式/与盒子生态关系）；或直接改 `apps.json` 提 PR（字段说明见文件内现有条目，中文介绍 250–330 字原创，勿抄 README 机翻）。
 
-## License
+## 许可证
 
-The directory code is MIT licensed. Each app belongs to its authors; see the license noted on its detail page.
+目录代码 MIT License。各应用版权归其作者，许可证见详情页标注。

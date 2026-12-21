@@ -1496,5 +1496,15 @@
   "updated": "",
   "release_url": "",
   "synced_at": ""
+ },
+ "cupo-x": {
+  "stars": 370,
+  "license": "MIT",
+  "pushed_at": "2026-12-17",
+  "version": "v1.0.29",
+  "updated": "2026-12-17",
+  "release_url": "https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
+  "no_release": false,
+  "synced_at": "2026-12-22"
  }
 }
