@@ -4328,6 +4328,26 @@
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/3581a74d64e3",
    "quark_pwd": "kwGF"
+  },
+  {
+   "category": "点播",
+   "download_url": "https://github.com/qfw66/xiugou-tv/releases",
+   "install": "Windows 10/11 x64 选 setup.exe 安装版（约 243MB，含 Java/Node/Python/PHP 与媒体运行时，所以包大），或 portable.zip 便携版解压后运行 xiugou_tv.exe；macOS 另有便携包与 dmg。首次打开在设置里导入自己有权使用的 TVBox 配置，升级前先在旧版导出备份。官方 Release 附 SHA256SUMS.windows，下载后可校验哈希。",
+   "intro": "修狗TV 是目前少见的、真正把 TVBox 搬到 Windows 桌面的开源客户端，GPL-3.0，12 月 21 日刚发 v1.6.0，688 个 star，迭代很勤。它认 TVBox 的 JSON 配置、多仓接口、Spider 插件，也认 drpy、苹果 CMS 这类站源，解析层内置 JVM 运行时，既有生态的插件基本原样能跑，手头攒的配置不用重写。播放内核是 libmpv，硬件解码、多音轨、弹幕、自动换源、跳过片头片尾、倍速和断点续播都备着，点播和电视直播在同一套界面里切换。定位同样说得清楚：软件本身不提供任何内容源，装好打开是空的，播放内容来自你自行添加的配置，来源合不合法自己甄别，本站不提供任何接口源。包体积约 243MB，因为随包带了 Java、Node、Python、PHP 等运行时，换来的是不用再装模拟器、不用配环境。适合在电脑上追剧、又想沿用盒子上那套配置的人；指望装完就有片看的，这个不适合。",
+   "name": "修狗TV",
+   "repo": "qfw66/xiugou-tv",
+   "slug": "xiugou-tv",
+   "tagline": "Windows 桌面版 TVBox，配置原样搬过来",
+   "tagline_en": "TVBox for the Windows desktop — reuse your existing configs",
+   "intro_en": "Xiugou TV is one of the few open-source clients that genuinely brings TVBox to the Windows desktop. It is GPL-3.0 licensed, reached v1.6.0 on 21 December 2026, and has 688 stars with a fast release cadence. It accepts TVBox JSON configs, multi-warehouse feeds and Spider plugins, as well as drpy and MacCMS site sources; the resolution layer embeds a JVM runtime so existing ecosystem plugins run largely as-is, meaning configs you already have need no rewrite. Playback runs on libmpv with hardware decoding, multi-track audio, danmaku comments, automatic source switching, intro/outro skipping, speed control and resume playback, with on-demand and live TV in one interface. Its positioning is stated plainly: the app ships no content sources at all and opens empty — everything you play comes from configs you add yourself, whose legality is your responsibility; this directory provides no interface feeds. The roughly 243 MB package bundles Java, Node, Python, PHP and media runtimes, which is the trade for needing no emulator and no environment setup. It suits people who watch on a PC and want to keep the config set from their TV box; if you expect films the moment it installs, this is not it.",
+   "install_en": "On Windows 10/11 x64 pick the setup.exe installer (about 243 MB; it bundles Java, Node, Python, PHP and media runtimes, hence the size) or the portable.zip and run xiugou_tv.exe after extracting; macOS portable and dmg builds are also offered. On first launch import a TVBox config you are entitled to use in Settings, and export a backup from the old version before upgrading. The official release includes SHA256SUMS.windows for hash verification.",
+   "tagline_tw": "Windows 桌面版 TVBox，配置原樣搬過來",
+   "intro_tw": "修狗TV 是目前少見的、真正把 TVBox 搬到 Windows 桌面的開源客戶端，GPL-3.0，12 月 21 日剛發 v1.6.0，688 個 star，迭代很勤。它認 TVBox 的 JSON 配置、多倉介面、Spider 插件，也認 drpy、蘋果 CMS 這類站源，解析層內建 JVM 執行環境，既有生態的插件基本原樣能跑，手頭攢的配置不用重寫。播放核心是 libmpv，硬體解碼、多音軌、彈幕、自動換源、跳過片頭片尾、倍速和斷點續播都備著，點播和電視直播在同一套介面裡切換。定位同樣說得清楚：軟體本身不提供任何內容源，裝好開啟是空的，播放內容來自你自行添加的配置，來源合不合法自己甄別，本站不提供任何介面源。包體積約 243MB，因為隨包帶了 Java、Node、Python、PHP 等執行環境，換來的是不用再裝模擬器、不用配環境。適合在電腦上追劇、又想沿用盒子上那套配置的人；指望裝完就有片看的，這個不適合。",
+   "install_tw": "Windows 10/11 x64 選 setup.exe 安裝版（約 243MB，含 Java/Node/Python/PHP 與媒體執行環境，所以包大），或 portable.zip 便攜版解壓後執行 xiugou_tv.exe；macOS 另有便攜包與 dmg。首次開啟在設定裡匯入自己有權使用的 TVBox 配置，升級前先在舊版匯出備份。官方 Release 附 SHA256SUMS.windows，下載後可校驗雜湊。",
+   "baidu_share_url": "https://pan.baidu.com/s/15iLkOwfitjIhKz5AsNsWTw",
+   "baidu_pwd": "yuzg",
+   "baidu_version": "v1.6.0",
+   "baidu_synced": "2026-12-22"
   }
  ],
  "categories": [
