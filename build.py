@@ -40,7 +40,7 @@ UI = {
                baidu_btn="百度网盘下载", quark_btn="夸克网盘下载", quark_btn_split="夸克网盘下载（分卷）",
                quark_split_note="夸克为分卷压缩包：把文件夹内所有分卷下载到同一目录后解压 .zip；也可直接用百度网盘的完整文件。",
                baidu_note="百度网盘为本站镜像的官方安装包（{ver}，同步于 {date}），与官方 Release 一致；新版发布后镜像可能短暂滞后。",
-               src_btn="查看源码仓库", short_label="手机扫码或打开短地址到本页",
+               src_btn="查看源码仓库", short_title="在电视上下载这个应用", short_step1="电视打开浏览器或 Downloader，输入这个短地址，就会打开本页下载：", short_step2="或用手机扫左边二维码打开本页，再把下载链接发到电视。", short_copy="点按复制", short_copied="已复制 ✓",
                note="下载链接直达开发者官方发布页，本站不托管安装包。安装前请核对架构（多数盒子为 arm64-v8a）。",
                foot1="本站只做开源应用的目录与版本同步，下载直达开发者官方 Release，不托管任何安装包，不收录盗版接口与破解版。",
                foot2="TVBox.org 电视盒子开源官网", cross="装好播放器后：直播频道去直播源订阅，点播配置去点播接口复制。", foot3="应用数据来自 GitHub API，每日同步 · 目录代码开源（MIT）",
@@ -62,7 +62,7 @@ UI = {
                baidu_btn="Baidu Netdisk download", quark_btn="Quark Netdisk download", quark_btn_split="Quark download (split archive)",
                quark_split_note="The Quark mirror is a split archive: download every part in the folder to one directory, then unzip the .zip; or use the complete file on Baidu Netdisk.",
                baidu_note="Baidu Netdisk mirror of the official package ({ver}, synced {date}); it may lag briefly after a new release.",
-               src_btn="Source repository", short_label="Scan or open the short URL to this page",
+               src_btn="Source repository", short_title="Get this app on your TV", short_step1="On the TV, open the browser or Downloader and type this short address to open this page:", short_step2="Or scan the QR code with your phone to open this page, then send the download link to your TV.", short_copy="Tap to copy", short_copied="Copied ✓",
                note="Downloads go straight to the developer's official release page; we host no binaries. Check the CPU architecture first (most TV boxes are arm64-v8a).",
                foot1="A directory of open-source apps with daily version sync. Downloads link to official releases only — we host no installers and list no pirated sources or cracked builds.",
                foot2="TVBox.org — the TV box open-source home", cross="After installing a player: get live channels from Live TV, and the VOD config from VOD Config.", foot3="App data from the GitHub API, synced daily · Directory code is open source (MIT)",
@@ -84,7 +84,7 @@ UI = {
                baidu_btn="百度網盤下載", quark_btn="夸克網盤下載", quark_btn_split="夸克網盤下載（分卷）",
                quark_split_note="夸克為分卷壓縮包：把資料夾內所有分卷下載到同一目錄後解壓 .zip；也可直接用百度網盤的完整檔案。",
                baidu_note="百度網盤為本站鏡像的官方安裝包（{ver}，同步於 {date}），與官方 Release 一致；新版發布後鏡像可能短暫滯後。",
-               src_btn="查看原始碼倉庫", short_label="手機掃碼或打開短地址到本頁",
+               src_btn="查看原始碼倉庫", short_title="在電視上下載這個應用", short_step1="電視打開瀏覽器或 Downloader，輸入這個短地址，就會打開本頁下載：", short_step2="或用手機掃左邊 QR Code 打開本頁，再把下載連結傳到電視。", short_copy="點按複製", short_copied="已複製 ✓",
                note="下載連結直達開發者官方發布頁，本站不託管安裝包。安裝前請核對架構（多數盒子為 arm64-v8a）。",
                foot1="本站只做開源應用的目錄與版本同步，下載直達開發者官方 Release，不託管任何安裝包，不收錄盜版介面與破解版。",
                foot2="TVBox.org 電視盒子開源官網", cross="裝好播放器後：直播頻道去直播源訂閱，點播配置去點播接口複製。", foot3="應用資料來自 GitHub API，每日同步 · 目錄程式碼開源（MIT）",
@@ -320,7 +320,7 @@ def build(cfg, cache):
 <div class="actions"><a class="btn" href="{esc(dl)}" rel="noopener">{esc(dl_label)}</a>{forum_btn}
 <a class="btn ghost" href="https://github.com/{esc(app['repo'])}" rel="noopener">{esc(ui['src_btn'])}</a></div>
 {forum_note}
-<div class="shortrow"><img class="qr" src="https://www.tvbox.org/assets/qr/{short_code(app['slug'])}.svg" alt="QR {short_code(app['slug'])}" width="84" height="84" loading="lazy"><span>{esc(ui['short_label'])}<br><strong>tvbox.org/go/{short_code(app['slug'])}</strong></span></div>
+<div class="shortbox"><img class="qr" src="https://www.tvbox.org/assets/qr/{short_code(app['slug'])}.svg" alt="QR {short_code(app['slug'])}" width="96" height="96" loading="lazy"><div class="shorttxt"><h3>{esc(ui['short_title'])}</h3><p>1. {esc(ui['short_step1'])}</p><p><button type="button" class="shortcode" data-copy="https://tvbox.org/go/{short_code(app['slug'])}" data-copied="{esc(ui['short_copied'])}">tvbox.org/go/{short_code(app['slug'])} <small>{esc(ui['short_copy'])}</small></button></p><p>2. {esc(ui['short_step2'])}</p></div></div>
 <p class="note">{esc(ui['note'])}</p>
 </main>""" + foot(site, lang)
             (outdir / "app" / f"{app['slug']}.html").write_text(page, encoding="utf-8")

@@ -50,3 +50,13 @@ footer{border-top:1px solid #dcebee;padding:26px 28px;color:#6a8891;font-size:14
 @media(max-width:640px){.top{flex-wrap:wrap}.langsw{margin-left:auto;order:2}.top nav{order:3;flex:1 1 100%}}
 
 .shortrow{display:flex;align-items:center;gap:14px;color:#52707a;font-size:14px;line-height:1.6;margin:16px 0}.shortrow strong{color:#0b7d8c;font-size:18px}.shortrow .qr{flex:0 0 auto;width:72px;height:72px;object-fit:contain;background:#fff;border:1px solid #dcebee;border-radius:10px;padding:4px}
+
+/* shortcode-copy 2026-12-22 */
+.shortbox{display:flex;gap:18px;align-items:flex-start;background:#eef6f7;border:1px solid #dcebee;border-radius:14px;padding:18px;margin:18px 0}
+.shortbox .qr{flex:0 0 auto;width:96px;height:96px;object-fit:contain;background:#fff;border:1px solid #dcebee;border-radius:10px;padding:6px}
+.shorttxt h3{margin:0 0 8px;font-size:17px;color:#0b3b46}
+.shorttxt p{margin:4px 0;color:#3d5a63;font-size:14.5px;line-height:1.65}
+.shortcode{white-space:nowrap;font:inherit;font-size:22px;font-weight:800;color:#0b7d8c;background:#fff;border:1.5px dashed #0b7d8c;border-radius:10px;padding:6px 14px;cursor:pointer;letter-spacing:.3px}
+.shortcode small{font-size:12px;font-weight:600;color:#52707a}
+.shortcode:hover{background:#e6f4f5}
+@media(max-width:560px){.shortbox{gap:12px;padding:14px}.shortbox .qr{width:76px;height:76px}.shortcode{font-size:19px}}

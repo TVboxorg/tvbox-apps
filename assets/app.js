@@ -15,3 +15,10 @@ b.addEventListener('click',function(){cat=b.dataset.filter;shown=STEP;
 document.querySelectorAll('.filters button').forEach(function(x){x.classList.toggle('on',x===b);});apply();});});
 if(more)more.addEventListener('click',function(){shown+=STEP;apply();});
 apply();})();
+
+/* shortcode-copy 2026-12-22: tap short address to copy */
+(function(){document.querySelectorAll('.shortcode[data-copy]').forEach(function(b){var orig=b.innerHTML;
+b.addEventListener('click',function(){var t=b.dataset.copy;
+function done(){b.innerHTML=t.replace('https://','')+' <small>'+(b.dataset.copied||'Copied')+'</small>';setTimeout(function(){b.innerHTML=orig;},2000);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(done);}
+else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');}catch(e){}i.remove();done();}});});})();
