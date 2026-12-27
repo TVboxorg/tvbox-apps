@@ -69,7 +69,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1LKhis0jrlxr4hQ64b73PjQ",
    "baidu_pwd": "84ur",
    "baidu_version": "v1.0.29",
-   "baidu_synced": "2026-12-22",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/a796e055cacf",
    "quark_pwd": "",
    "platforms": [
@@ -80,7 +80,16 @@
     "macos"
    ],
    "screenshot": "/assets/screens/cupo-x.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/kbykb/CupO-X/HEAD/docs/assets/02_browse_theater.png"
+   "screenshot_source": "https://raw.githubusercontent.com/kbykb/CupO-X/HEAD/docs/assets/02_browse_theater.png",
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "Linux 无官方包；",
+   "netdisk_no_quark": false
   },
   {
    "category": "点播",
@@ -179,7 +188,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1j8DBIp_LDz3oEg0L7Q5KGA",
    "baidu_pwd": "hxhb",
    "baidu_version": "21.3-Omega",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/c52b1546b39d",
    "quark_pwd": "ih9r",
    "platforms": [
@@ -190,7 +199,15 @@
     "linux"
    ],
    "screenshot": "/assets/screens/kodi.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/kodi.gif"
+   "screenshot_source": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/kodi.gif",
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "Linux 官方为 PPA/Flatpak 无独立直链包；iOS 官方为越狱 deb 非 IPA，未补；",
+   "netdisk_no_quark": false
   },
   {
    "category": "直播",
@@ -210,7 +227,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1RnEXbx2e8n2DX0h0GKchJQ",
    "baidu_pwd": "grct",
    "baidu_version": "4.3-3111~g1d8e8b909~bookworm",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/940eb3445dc2",
    "quark_pwd": "WGY7",
    "platforms": [
@@ -218,7 +235,12 @@
     "web"
    ],
    "screenshot": "/assets/screens/tvheadend.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/tvheadend/tvheadend/master/src/webui/static/img/epg.png"
+   "screenshot_source": "https://raw.githubusercontent.com/tvheadend/tvheadend/master/src/webui/static/img/epg.png",
+   "netdisk_platforms": [
+    "linux"
+   ],
+   "netdisk_note": "仅 Linux 服务端，无 Win/mac/iOS 官方包；",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -315,7 +337,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1p6kGEjOUDQ0t5UVYqgViDw",
    "baidu_pwd": "0jvx",
    "baidu_version": "v1.19.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/6ef622955c8d",
    "quark_pwd": "MubG",
    "platforms": [
@@ -325,7 +347,16 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "iOS 仅 App Store 无 IPA 直链；",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -345,14 +376,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1-jMySnNVvNrkLGWVxzZHDQ",
    "baidu_pwd": "gyys",
    "baidu_version": "v5.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/5687fd867dcd",
    "quark_pwd": "RaPm",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "category": "文件",
@@ -445,17 +483,22 @@
    "tagline_tw": "自建相簿，電視上看家庭照片",
    "intro_tw": "Immich 是開源的自建照片管理方案，體驗對標谷歌相簿：自動備份、人臉識別、時間線瀏覽都在自己的伺服器上完成。它的安卓客戶端裝在盒子上，登入自家 Immich 服務，就能在電視大屏上翻看家庭相簿和影片，比投屏方便。專案這兩年非常活躍，功能迭代快，但服務端部署有一定門檻，需要 Docker 環境。適合有 NAS、重視照片隱私的家庭。客戶端單獨裝沒有用，必須先有 Immich 服務端。它的人臉和場景搜尋都在本地服務端完成，照片不出家門。電視上看相簿時支援幻燈片播放，家庭聚會時開啟就是很好的氛圍屏。",
    "install_tw": "先用 Docker 部署 Immich 服務端，再裝客戶端登入；盒子下載對應架構 release APK。",
-   "baidu_share_url": "https://pan.baidu.com/s/1WsGvwo7iRWy9SpCwQVSFHw",
-   "baidu_pwd": "xdxg",
-   "baidu_version": "v3.4.2",
-   "baidu_synced": "2026-12-16",
-   "quark_share_url": "https://pan.quark.cn/s/516a1fb12d34",
-   "quark_pwd": "98mi",
+   "baidu_share_url": "https://pan.baidu.com/s/1y4THj55-zl2_whfbuYR7eg",
+   "baidu_pwd": "j5h1",
+   "baidu_version": "v4.0.1",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/98c8e1c93e18",
+   "quark_pwd": "",
    "platforms": [
     "android-phone",
     "ios",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone"
+   ],
+   "netdisk_note": "iOS 版仅 App Store，网盘只有安卓包；",
+   "netdisk_no_quark": false
   },
   {
    "category": "系统",
@@ -759,14 +802,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1W5_yhi-FCOIba6c6RTbZMg",
    "baidu_pwd": "rol3",
    "baidu_version": "v2026.914.233613",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/89c9176ebccf",
    "quark_pwd": "ijx7",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "name": "FreeTube",
@@ -786,7 +836,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1gimdej3ZI3G-3gLupOxlzw",
    "baidu_pwd": "azvj",
    "baidu_version": "v0.26.1-beta",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/49c639f1e038",
    "quark_pwd": "n5eM",
    "platforms": [
@@ -795,7 +845,14 @@
     "linux"
    ],
    "screenshot": "/assets/screens/freetube.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/FreeTubeApp/FreeTubeApp.io/master/src/images/FreeTube1.png"
+   "screenshot_source": "https://raw.githubusercontent.com/FreeTubeApp/FreeTubeApp.io/master/src/images/FreeTube1.png",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "name": "Invidious",
@@ -863,7 +920,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1cRZc73sGLxBxESC6CbnP2Q",
    "baidu_pwd": "86cj",
    "baidu_version": "v0.3.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/438fcbc9784c",
    "quark_pwd": "diG5",
    "platforms": [
@@ -872,7 +929,13 @@
     "web"
    ],
    "screenshot": "/assets/screens/owncast.jpg",
-   "screenshot_source": "https://owncast.online/images/owncast-splash.png"
+   "screenshot_source": "https://owncast.online/images/owncast-splash.png",
+   "netdisk_platforms": [
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "Windows 无官方包（官方建议 Linux/macOS/Docker）；",
+   "netdisk_no_quark": false
   },
   {
    "name": "Streamlink",
@@ -892,14 +955,19 @@
    "baidu_share_url": "https://pan.baidu.com/s/1Dyizg0udBbxycxFStodxaA",
    "baidu_pwd": "j699",
    "baidu_version": "8.6.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/9232f1d1f1be",
    "quark_pwd": "YsxP",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows"
+   ],
+   "netdisk_note": "macOS 官方 Homebrew、Linux 官方 pip/发行版源，无独立直链包；原网盘仅源码 tar.gz；",
+   "netdisk_no_quark": false
   },
   {
    "name": "yt-dlp",
@@ -919,14 +987,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1hUDaapkZ8XSYD4na-H7DyQ",
    "baidu_pwd": "fl1t",
    "baidu_version": "2026.12.12",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/cf5ccab500db",
    "quark_pwd": "iwrv",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "name": "Jellyfin Server",
@@ -946,7 +1021,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1P-Ct5QCaUUCHY-uvyQMxjA",
    "baidu_pwd": "cvxd",
    "baidu_version": "12.4",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/4bf85a5b5a14",
    "quark_pwd": "riEP",
    "platforms": [
@@ -954,7 +1029,14 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "name": "Navidrome",
@@ -974,7 +1056,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1xRdT-ZDZA7Glhd7NQyhMbw",
    "baidu_pwd": "40bg",
    "baidu_version": "v0.65.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/eec747ca8530",
    "quark_pwd": "UQbj",
    "platforms": [
@@ -982,7 +1064,14 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "name": "Audiobookshelf App",
@@ -999,16 +1088,22 @@
    "tagline_tw": "自建有聲書與播客服務的官方客戶端",
    "intro_tw": "Audiobookshelf 是自建有聲書和播客伺服器，這個倉庫是它的官方安卓客戶端。服務端部署在 NAS 或伺服器上管理你的有聲書和播客訂閱，客戶端負責播放、下載離線聽、同步進度，倍速、睡眠定時這些聽書剛需都有。裝在盒子上，睡前在電視上放一章有聲書，或者白天當播客播放器，都很順手。客戶端目前仍是 Beta 狀態，功能在持續補齊，偶有小問題要有心理準備。沒有服務端的話它單獨裝了沒法用，順序別搞反。有聲書和播客請使用自己有權收聽的內容，進度同步依賴服務端正常執行。播客訂閱透過 RSS 新增，更新會自動同步到服務端。",
    "install_tw": "先部署 Audiobookshelf 伺服器端，再裝此用戶端登入；目前仍是 Beta 版，安裝包見官方倉庫說明。",
-   "baidu_share_url": "https://pan.baidu.com/s/1U3VFzLgo21vTOWK16MX5aw",
-   "baidu_pwd": "c8vw",
-   "baidu_version": "v0.14.2-beta",
-   "baidu_synced": "2026-12-16",
-   "quark_share_url": "https://pan.quark.cn/s/f80212b84228",
-   "quark_pwd": "3fFF",
+   "baidu_share_url": "https://pan.baidu.com/s/1zjdGQFhFGmUg0S_HlEOnFQ",
+   "baidu_pwd": "u0jn",
+   "baidu_version": "v0.14.3-beta",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/08b49af9bfb3",
+   "quark_pwd": "",
    "platforms": [
     "android-phone",
     "ios"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "ios"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "name": "Finamp",
@@ -1028,7 +1123,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1WlhGZhQ88GweaT11-A3A-g",
    "baidu_pwd": "lgbq",
    "baidu_version": "1.0.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/939221458d62",
    "quark_pwd": "PEBH",
    "platforms": [
@@ -1037,7 +1132,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "iOS 仅 App Store 无 IPA 直链；夸克 Windows 整包多次 ACK/403 失败，改 64MB 分卷 part01-03+合并说明（整包在百度）；",
+   "netdisk_no_quark": false
   },
   {
    "name": "AntennaPod",
@@ -1107,7 +1210,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1dJ2E9XYwf3Oa2Stw9GNV2Q",
    "baidu_pwd": "ik8o",
    "baidu_version": "1.37.6",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/6406f7a635d2",
    "quark_pwd": "9MzD",
    "platforms": [
@@ -1115,7 +1218,14 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "Linux 官方为发行版仓库包，无独立直链；桌面版 26.12.0 与安卓 1.37.6 版本号体系不同；",
+   "netdisk_no_quark": false
   },
   {
    "category": "文件",
@@ -1205,14 +1315,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/18-4PES89eSox2acm_LHBXQ",
    "baidu_pwd": "8dnh",
    "baidu_version": "v1.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/c8f537f3f9a2",
    "quark_pwd": "qdVE",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "macOS/Linux 共用跨平台 zip（需 adb）；",
+   "netdisk_no_quark": false
   },
   {
    "category": "系统",
@@ -1357,7 +1474,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1RaPPO2ynOMjTbyIW5MPoJg",
    "baidu_pwd": "7n2a",
    "baidu_version": "v2.0.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/4bb032ee8344",
    "quark_pwd": "4Lse",
    "platforms": [
@@ -1366,7 +1483,16 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -1386,7 +1512,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1eW3ryQvZpVOeOkw0CIb_vQ",
    "baidu_pwd": "0xc6",
    "baidu_version": "v1.12.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/9af026b6011e",
    "quark_pwd": "VLGi",
    "platforms": [
@@ -1394,7 +1520,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "iOS 无官方包；",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -1439,14 +1573,19 @@
    "baidu_share_url": "https://pan.baidu.com/s/1CC_xhdepl3t6qsYy729aEg",
    "baidu_pwd": "mg40",
    "baidu_version": "release-1.37.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/ee0a2658b240",
    "quark_pwd": "K8xb",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows"
+   ],
+   "netdisk_note": "macOS 官方 Homebrew/源码、Linux 发行版源/源码，无独立二进制直链；",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -1466,14 +1605,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1Swf_uKWsFyhsByGgKWbznw",
    "baidu_pwd": "5brl",
    "baidu_version": "v2.6.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/1e36e81b151f",
    "quark_pwd": "V4nG",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -1518,14 +1664,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/19UdSH2pMlV3PhF_Fs3ZEHQ",
    "baidu_pwd": "8cpj",
    "baidu_version": "release-5.3.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/16b0751ee8ac",
    "quark_pwd": "9c7b",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "macOS 官方包版本 5.2.3 落后于 Win/Linux 5.3.2（官网链接 SourceForge）；",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -1545,14 +1698,20 @@
    "baidu_share_url": "https://pan.baidu.com/s/1ynSg_2skhOK4RohqSXC8mA",
    "baidu_pwd": "anhz",
    "baidu_version": "4.1.5",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/41bc38bb369e",
    "quark_pwd": "6EKV",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "Linux 官方为发行版源/源码 tar，无独立二进制直链；",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -1572,14 +1731,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/158m2auvsoSnqvd31Mriy2A",
    "baidu_pwd": "r908",
    "baidu_version": "v1.76.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/e50cf8af3693",
    "quark_pwd": "QfrU",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "category": "文件",
@@ -1699,7 +1865,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1UWAuevmXO4Zkl0Ka8sbFtw",
    "baidu_pwd": "64y9",
    "baidu_version": "photos-v1.3.72",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "android-phone",
     "ios",
@@ -1707,7 +1873,15 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂无镜像（此前大文件不传夸克），只有百度网盘；iOS 仅 App Store；夸克无既有文件夹（此前大文件不传夸克的决定），本批仅补百度，桌面包版本 2.0.0 与安卓 1.3.72 不同体系；",
+   "netdisk_no_quark": true
   },
   {
    "category": "文件",
@@ -1802,7 +1976,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1--LGMZDpYqCusxkhsd9WKg",
    "baidu_pwd": "f84t",
    "baidu_version": "v2.63.23",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/a3f0f05582c8",
    "quark_pwd": "f9YV",
    "platforms": [
@@ -1810,7 +1984,14 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "category": "文件",
@@ -1830,7 +2011,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1KKM_dd95uvpXxRKBE719Mw",
    "baidu_pwd": "f26k",
    "baidu_version": "v1.20.29",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/53319e9cb71c",
    "quark_pwd": "RLQC",
    "platforms": [
@@ -1838,7 +2019,14 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "macOS/Linux 用跨平台 pyz（需 Python）；",
+   "netdisk_no_quark": false
   },
   {
    "category": "文件",
@@ -2186,12 +2374,19 @@
    "baidu_share_url": "https://pan.baidu.com/s/1-7cPfmWPObPnNyezdWLRJA",
    "baidu_pwd": "9afv",
    "baidu_version": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "android-phone",
     "windows",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂无镜像，只有百度网盘。无夸克分享（此前大文件决定不传夸克），只补百度；无 macOS/iOS 官方包；",
+   "netdisk_no_quark": true
   },
   {
    "category": "系统",
@@ -2211,14 +2406,22 @@
    "baidu_share_url": "https://pan.baidu.com/s/1MKdybK6VelTuPXNArbEpvw",
    "baidu_pwd": "iwg5",
    "baidu_version": "v1.101.63",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "android-phone",
     "ios",
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂无镜像，只有百度网盘。无夸克分享，只补百度；iOS 仅 App Store 无 IPA 直链；",
+   "netdisk_no_quark": true
   },
   {
    "category": "系统",
@@ -2238,7 +2441,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1N_BSB6OhMs5a46McnR8DIA",
    "baidu_pwd": "y1gq",
    "baidu_version": "5.308.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/f1f5f81e8b3f",
    "quark_pwd": "wpLu",
    "platforms": [
@@ -2246,7 +2449,12 @@
     "ios",
     "windows",
     "macos"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone"
+   ],
+   "netdisk_note": "Win/mac 官方页 JS 安装器/商店分发，直链 staticcdn 返回 403，无直链未补；iOS 仅 App Store；",
+   "netdisk_no_quark": false
   },
   {
    "category": "系统",
@@ -2492,7 +2700,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1cMIEz_LNprZJ_vbv_xLfJA",
    "baidu_pwd": "hxy3",
    "baidu_version": "v1.22.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/e24bdccd198e",
    "quark_pwd": "yxeE",
    "platforms": [
@@ -2503,7 +2711,22 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "apple-tv",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂缺 iPhone/iPad、Apple TV 版大包，先用百度网盘完整包。iOS 为官方 nightly IPA（stable 无 iOS 包）分卷；原百度只有源码包、夸克只有旧 APK；",
+   "netdisk_quark_pending": [
+    "ios",
+    "apple-tv"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "category": "电视游戏",
@@ -2524,7 +2747,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1zxwzrpEQFWXeqRJzSP8Yvw",
    "baidu_pwd": "mnqc",
    "baidu_version": "2603a",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/122ee3f888f0",
    "quark_pwd": "HDWu",
    "platforms": [
@@ -2533,7 +2756,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "Linux 官方仅 Flatpak/源码无直链二进制，未补；",
+   "netdisk_no_quark": false
   },
   {
    "category": "电视游戏",
@@ -2553,7 +2784,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1NUiZUIPFzlfQqbkPA3PanQ",
    "baidu_pwd": "t52l",
    "baidu_version": "v2.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/5daa9378ec8d",
    "quark_pwd": "ufhj",
    "platforms": [
@@ -2563,7 +2794,17 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "Linux AppImage 原已有（v2.0），未重复；",
+   "netdisk_no_quark": false
   },
   {
    "category": "电视游戏",
@@ -2609,13 +2850,19 @@
    "baidu_share_url": "https://pan.baidu.com/s/1uMTF2eGFwP29kk3ZHo9R0A",
    "baidu_pwd": "i6rs",
    "baidu_version": "v2026.07.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/5884e76e77ee",
    "quark_pwd": "c4vx",
    "platforms": [
     "android-phone",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "category": "工具",
@@ -2660,7 +2907,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1gA-spZcTmDcpI7bpwkXQvQ",
    "baidu_pwd": "os8a",
    "baidu_version": "weekly_2024w38",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/4fbf26bdf1bd",
    "quark_pwd": "aCAz",
    "platforms": [
@@ -2669,7 +2916,16 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "azahar",
@@ -2689,7 +2945,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1PnqKFkQhVhzzFmhvlU6s6w",
    "baidu_pwd": "bxu0",
    "baidu_version": "2127.1.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/93596cc448a6",
    "quark_pwd": "XhZg",
    "platforms": [
@@ -2698,7 +2954,16 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "iOS 无独立 App，补官方 libretro iOS 核心包；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "melonds-android",
@@ -2743,7 +3008,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/16Cd13ggNEsp9iiy08KizSw",
    "baidu_pwd": "b06i",
    "baidu_version": "v2.7",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/ce87d1ae5484",
    "quark_pwd": "66iD",
    "platforms": [
@@ -2751,7 +3016,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "vita3k",
@@ -2771,7 +3044,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1oJrcCay64cQLyf0Fg53AXw",
    "baidu_pwd": "zxe4",
    "baidu_version": "continuous",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/a82f3bbce370",
    "quark_pwd": "eyxD",
    "platforms": [
@@ -2779,7 +3052,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "armsx2",
@@ -2799,13 +3080,19 @@
    "baidu_share_url": "https://pan.baidu.com/s/1NjLMZSTiYB8c9vRf910dDw",
    "baidu_pwd": "8gyp",
    "baidu_version": "3.0.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/aeb43b18b4ae",
    "quark_pwd": "JU7X",
    "platforms": [
     "android-phone",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "linux"
+   ],
+   "netdisk_note": "Linux 官方仅 arm64 AppImage；Win/mac 无官方包（平台标 linux+android）；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "scummvm",
@@ -2825,7 +3112,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1SsIYHU16DzWP8pZlm0gczg",
    "baidu_pwd": "812l",
    "baidu_version": "2026.4.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/b2e50d493283",
    "quark_pwd": "6UX1",
    "platforms": [
@@ -2834,7 +3121,19 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂缺 iPhone/iPad 版大包，先用百度网盘完整包。Android APK 原夸克已有、百度缺，已补百度；Linux deb 原百度已有；",
+   "netdisk_quark_pending": [
+    "ios"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "mupen64plus-ae",
@@ -2880,13 +3179,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1CsQEYyWEEPVtnL3gYeEKkA",
    "baidu_pwd": "56op",
    "baidu_version": "1.5",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "android-phone",
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂无镜像，只有百度网盘。三桌面包均 >500MB 分卷（400MiB/卷+sha256.txt）；无夸克分享链接（夸克有空文件夹+说明.txt，未传夸克）；",
+   "netdisk_no_quark": true
   },
   {
    "slug": "mindustry",
@@ -2906,7 +3213,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1OC4NYALwx-ebQeKRc0LF_Q",
    "baidu_pwd": "bw2u",
    "baidu_version": "v160.8",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/0cc82e6c4e08",
    "quark_pwd": "8YB5",
    "platforms": [
@@ -2915,7 +3222,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "Mindustry.jar 跨 Win/mac/Linux；夸克原已有 jar，只补百度；iOS 仅 App Store；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "artemis",
@@ -2961,12 +3276,17 @@
    "baidu_share_url": "https://pan.baidu.com/s/1kA3wQakYIdAMS39IvdhHUA",
    "baidu_pwd": "30cb",
    "baidu_version": "v0.4.6",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/e4aa6ed965ae",
    "quark_pwd": "HMck",
    "platforms": [
     "windows"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows"
+   ],
+   "netdisk_note": "原已有 Windows exe，平台仅 windows，无需补；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "luanti",
@@ -2986,7 +3306,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1LFn-l-G8rEQuyC2bbJqLJA",
    "baidu_pwd": "oesq",
    "baidu_version": "5.18.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/753c8e5e3aa4",
    "quark_pwd": "vWa4",
    "platforms": [
@@ -2994,7 +3314,14 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "Linux 官方仅 PPA/Flatpak/Snap 无直链二进制，未补；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "unciv",
@@ -3014,14 +3341,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1GwUlfo97HtCaXiO6uQLb7Q",
    "baidu_pwd": "8ynp",
    "baidu_version": "5.0.7",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/b4411caf6788",
    "quark_pwd": "m8wT",
    "platforms": [
     "android-phone",
     "windows",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "linux"
+   ],
+   "netdisk_note": "macOS 用官方 Unciv.jar（无 mac 专用包）；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "shattered-pixel-dungeon",
@@ -3041,7 +3375,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/13MgAHjMMwLPapQY4se4RRQ",
    "baidu_pwd": "347w",
    "baidu_version": "v4.0.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/fdc60dcfc22a",
    "quark_pwd": "yBN1",
    "platforms": [
@@ -3050,7 +3384,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "iOS 仅 App Store 无 IPA；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "metrolist",
@@ -3070,7 +3412,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1In6c9QuesG7Hylu7zsok6A",
    "baidu_pwd": "sp2f",
    "baidu_version": "v14.1.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/e8da99a899ca",
    "quark_pwd": "4r4m",
    "platforms": [
@@ -3079,7 +3421,16 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "gramophone",
@@ -3324,7 +3675,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1jNEn-GIP21pqeDYBxDgvzA",
    "baidu_pwd": "occv",
    "baidu_version": "2.2.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/670b13360bc9",
    "quark_pwd": "SefJ",
    "platforms": [
@@ -3335,7 +3686,16 @@
     "linux"
    ],
    "screenshot": "/assets/screens/piliplus.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/HEAD/assets/screenshots/main_screen.png"
+   "screenshot_source": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/HEAD/assets/screenshots/main_screen.png",
+   "netdisk_platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "用稳定版 2.2.1（最新为 2.2.2-pre 预发布，未用）；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "bilipai",
@@ -3382,7 +3742,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1VxcxIsGCrUBbptYRi6FvRg",
    "baidu_pwd": "0nyy",
    "baidu_version": "2.5.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/20abeb42b119",
    "quark_pwd": "kUkd",
    "platforms": [
@@ -3393,7 +3753,16 @@
     "linux"
    ],
    "screenshot": "/assets/screens/kazumi.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/Predidit/Kazumi/HEAD/static/screenshot/img_1.png"
+   "screenshot_source": "https://raw.githubusercontent.com/Predidit/Kazumi/HEAD/static/screenshot/img_1.png",
+   "netdisk_platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "animeko",
@@ -3413,7 +3782,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/11ZHjULDYRr9Pl-Tr7QU4OQ",
    "baidu_pwd": "ew93",
    "baidu_version": "v6.4.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "android-tv",
     "android-phone",
@@ -3423,7 +3792,17 @@
     "linux"
    ],
    "screenshot": "/assets/screens/animeko.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/open-ani/animeko/HEAD/.readme/images/features/pc-home.png"
+   "screenshot_source": "https://raw.githubusercontent.com/open-ani/animeko/HEAD/.readme/images/features/pc-home.png",
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂无镜像，只有百度网盘。夸克曾拒分享，只做百度；",
+   "netdisk_no_quark": true
   },
   {
    "slug": "wholphin",
@@ -3467,16 +3846,26 @@
    "tagline_tw": "現代清爽的跨平臺 Jellyfin 客戶端",
    "intro_tw": "Streamyfin 是用 Expo 做的現代 Jellyfin 客戶端，安卓、iOS 和電視端都有，介面清爽，離線下載和 Chromecast 投屏是它的招牌功能。下載可以轉碼成更小的體積，手機儲存不大的時候很實用；把片子投到盒子或電視上看也順手。它需要先部署 Jellyfin 服務端，登入自家伺服器使用，單獨裝沒有內容可播。和官方移動客戶端相比，它更像一個為日常使用打磨的消費級應用，家人上手快。專案更新活躍，實驗性功能不少，個別功能還不穩定，重要場景建議留個官方客戶端兜底。它與 Jellyfin 官方沒有隸屬關係，下載認準官方倉庫和正規應用商店。",
    "install_tw": "先有 Jellyfin 服務端，再從官方 Release 或應用商店安裝，填伺服器地址登入。",
-   "baidu_share_url": "https://pan.baidu.com/s/1BOMDIz30HGTca_fc-nsw4Q",
-   "baidu_pwd": "xnya",
+   "baidu_share_url": "https://pan.baidu.com/s/14g3Sw-JOU2r2AE3okkgw1g",
+   "baidu_pwd": "uwlt",
    "baidu_version": "v0.55.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "android-phone",
     "ios"
    ],
    "screenshot": "/assets/screens/streamyfin.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/streamyfin/streamyfin/HEAD/assets/images/screenshots/01-home.png"
+   "screenshot_source": "https://raw.githubusercontent.com/streamyfin/streamyfin/HEAD/assets/images/screenshots/01-home.png",
+   "quark_share_url": "https://pan.quark.cn/s/bae28bad38ed",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "apple-tv"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "fladder",
@@ -3496,7 +3885,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1BfygwlcYMrj9Jlroggq9dw",
    "baidu_pwd": "br4n",
    "baidu_version": "v0.12.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/cd9c9e56a184",
    "quark_pwd": "Mr1U",
    "platforms": [
@@ -3507,7 +3896,16 @@
     "linux"
    ],
    "screenshot": "/assets/screens/fladder.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Tablet/Dashboard.png?raw=true"
+   "screenshot_source": "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Tablet/Dashboard.png?raw=true",
+   "netdisk_platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "universal-media-server",
@@ -3527,12 +3925,19 @@
    "baidu_share_url": "https://pan.baidu.com/s/1NvMUWumtWctFqjkaHjxv1w",
    "baidu_pwd": "5xz5",
    "baidu_version": "15.10.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克暂无镜像，只有百度网盘。无夸克分享，只补百度；Linux AppImage 原已有；",
+   "netdisk_no_quark": true
   },
   {
    "slug": "gerbera",
@@ -3552,13 +3957,18 @@
    "baidu_share_url": "https://pan.baidu.com/s/1oVACSA59DXkZ0sW7ftmyQA",
    "baidu_pwd": "zbix",
    "baidu_version": "3.3.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/ad43e76b91e3",
    "quark_pwd": "ephR",
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "linux"
+   ],
+   "netdisk_note": "仅Linux官方包(deb)已在双盘;无Win/mac官方桌面包,web为服务端界面；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "castbay",
@@ -3603,7 +4013,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1mP9kOZPUPIoKkJRCuQHxbA",
    "baidu_pwd": "q6w3",
    "baidu_version": "v1.6.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/e65db1f94039",
    "quark_pwd": "3iyR",
    "platforms": [
@@ -3613,7 +4023,14 @@
     "web"
    ],
    "screenshot": "/assets/screens/bazarr.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/morpheus65535/bazarr/HEAD/screenshot/bazarr-screenshot.png"
+   "screenshot_source": "https://raw.githubusercontent.com/morpheus65535/bazarr/HEAD/screenshot/bazarr-screenshot.png",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "bazarr.zip为官方跨平台包(Win/mac/Linux通用)双盘已有；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "subtitle-edit",
@@ -3633,14 +4050,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1dK_WrxMMkM9tY86ThapnQA",
    "baidu_pwd": "h5m1",
    "baidu_version": "v5.4.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/5d632900b202",
    "quark_pwd": "W9sD",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "百度原仅SeConv-Linux(转换器),已补全功能Win/mac/Linux v5.5.0;夸克Linux为旧版同名包,Win已补,mac分卷；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "audiobookshelf-server",
@@ -3660,7 +4084,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1gK9Ykc1csOMgC9LUsmZ4NQ",
    "baidu_pwd": "p6wm",
    "baidu_version": "2.39.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/97a3f685c1f8",
    "quark_pwd": "buBF",
    "platforms": [
@@ -3670,7 +4094,13 @@
     "web"
    ],
    "screenshot": "/assets/screens/audiobookshelf-server.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/master/images/DemoLibrary.png"
+   "screenshot_source": "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/master/images/DemoLibrary.png",
+   "netdisk_platforms": [
+    "windows",
+    "linux"
+   ],
+   "netdisk_note": "Win官方文档链接安装器v3.0.1已补双盘;mac无原生服务端包(官方Docker);Linux deb双盘已有(2.39.0)；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "seerr",
@@ -3732,12 +4162,17 @@
    "baidu_share_url": "https://pan.baidu.com/s/19k6e7_FQJ6IsduadJnO3HQ",
    "baidu_pwd": "1uei",
    "baidu_version": "5.6.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/f445746a9ad5",
    "quark_pwd": "chCp",
    "platforms": [
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "linux"
+   ],
+   "netdisk_note": "仅Linux官方包(deb)双盘已有;无Win/mac包；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "iina",
@@ -3757,14 +4192,19 @@
    "baidu_share_url": "https://pan.baidu.com/s/121JgUcEXvsKyWAlETMw06g",
    "baidu_pwd": "b43v",
    "baidu_version": "v1.5.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/662994dda296",
    "quark_pwd": "qvtN",
    "platforms": [
     "macos"
    ],
    "screenshot": "/assets/screens/iina.jpg",
-   "screenshot_source": "https://iina.io/img/blog/150-release/plugin-store.png"
+   "screenshot_source": "https://iina.io/img/blog/150-release/plugin-store.png",
+   "netdisk_platforms": [
+    "macos"
+   ],
+   "netdisk_note": "mac dmg双盘已有,平台齐；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "komga",
@@ -3784,7 +4224,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1_TIE8HpGsSarjwdtkM6U_g",
    "baidu_pwd": "oewa",
    "baidu_version": "1.30.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/1e6f4527af9b",
    "quark_pwd": "u7Tn",
    "platforms": [
@@ -3792,7 +4232,14 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "komga jar跨平台(Win/mac/Linux)双盘已有；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "owntv",
@@ -3839,7 +4286,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1sH-Xw3YQMw0ZZrQxog_yNQ",
    "baidu_pwd": "hzot",
    "baidu_version": "v0.26.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "windows",
     "macos",
@@ -3847,7 +4294,16 @@
     "web"
    ],
    "screenshot": "/assets/screens/iptvnator.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/4gray/iptvnator/HEAD/apps/website/public/screenshots/screenshot-player.webp"
+   "screenshot_source": "https://raw.githubusercontent.com/4gray/iptvnator/HEAD/apps/website/public/screenshots/screenshot-player.webp",
+   "quark_share_url": "https://pan.quark.cn/s/a99393f4a0ac",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "百度补Win/mac-arm/mac-x64/Linux AppImage;夸克原仅说明.txt,已建文件夹+公开分享,大包分卷上传中；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "threadfin",
@@ -3867,7 +4323,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1oJOeOg4cIf9lNOitrm6EqQ",
    "baidu_pwd": "hiei",
    "baidu_version": "1.2.37",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/e98993aac41e",
    "quark_pwd": "kEBe",
    "platforms": [
@@ -3875,7 +4331,14 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "双盘补齐Win/mac-arm/mac-x64/Linux；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "dispatcharr",
@@ -3917,7 +4380,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1O6Xx54174AvDfDNSQuT0yQ",
    "baidu_pwd": "hvcv",
    "baidu_version": "33.0.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/e472484e0fb3",
    "quark_pwd": "MWsy",
    "quark_split": true,
@@ -3925,7 +4388,18 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（macOS、Linux 版暂缺），先用百度网盘完整包。百度原仅PDB调试包(误选),已补Win安装器/mac Apple/mac Intel/Linux deb;夸克原分卷zip,另补各平台分卷；",
+   "netdisk_quark_pending": [
+    "macos",
+    "linux"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "mediamtx",
@@ -3945,14 +4419,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1RVAG97SsIzDTFES7RIncDA",
    "baidu_pwd": "9xgj",
    "baidu_version": "v1.22.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/13d94137e8e1",
    "quark_pwd": "WxCy",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "补v1.23.0 Win/mac-arm/mac-x64/Linux双盘(旧v1.22.1 Linux保留)；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "xtra",
@@ -3998,7 +4479,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1YYJeAfu7bf2qP59xTLyC8Q",
    "baidu_pwd": "ihc5",
    "baidu_version": "1.5.5",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/f71797ec756b",
    "quark_pwd": "VUB4",
    "platforms": [
@@ -4007,7 +4488,15 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "APK双盘已有,补Win/mac-arm/mac-x64/Linux deb双盘;iOS无官方IPA(App Store分发)；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "avnc",
@@ -4078,14 +4567,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1YJdcnk_l9H7pQvFm0RUOGQ",
    "baidu_pwd": "pvgw",
    "baidu_version": "v1.27.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/407c87c39458",
    "quark_pwd": "p3QE",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "双盘补齐Win/mac-arm/mac-x64/Linux deb；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "wifi-analyzer",
@@ -4130,14 +4626,17 @@
    "baidu_share_url": "https://pan.baidu.com/s/1rr3rDncQr4nyAuSUBSoC-A",
    "baidu_pwd": "m428",
    "baidu_version": "3.22.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/527b29a9c78e",
    "quark_pwd": "aB5t",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [],
+   "netdisk_note": "ESnet不发布任何平台官方二进制,仅源码tar.gz双盘已有;Win/mac为第三方构建/包管理器,不上传第三方包；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "librespeed",
@@ -4182,14 +4681,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1UfUx4ZdUpWB8dO3fZ_LrUQ",
    "baidu_pwd": "lj1o",
    "baidu_version": "v11.7.3",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/b17cb13b8ee2",
    "quark_pwd": "qTNd",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "补v11.7.5 Win/mac-arm/mac-x64/Linux双盘；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "magic-wormhole",
@@ -4209,14 +4715,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/15I8l6E2vdX5Q8jOPG8rhIQ",
    "baidu_pwd": "63ge",
    "baidu_version": "0.25.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/ee1492d1b7bf",
    "quark_pwd": "CstL",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "PyPI wheel跨平台(Win/mac/Linux pip安装)双盘已有,无各平台独立包；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "syncthing",
@@ -4236,14 +4749,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1dPDO1rbtPuFRfFLthBXrmg",
    "baidu_pwd": "4789",
    "baidu_version": "v2.2.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/f3c37ed209f8",
    "quark_pwd": "QHM4",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "补Win/mac universal双盘,Linux双盘已有；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "handbrake",
@@ -4263,14 +4783,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1FI9dRHUY8_kUAikOQqXT9w",
    "baidu_pwd": "48ti",
    "baidu_version": "1.11.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/b3ca542a8901",
    "quark_pwd": "QwZc",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "补v1.12.0 Win/mac/Linux flatpak双盘；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "losslesscut",
@@ -4290,12 +4817,26 @@
    "baidu_share_url": "https://pan.baidu.com/s/1QO8RwzHuMPv8Rl11LvJyLA",
    "baidu_pwd": "dve3",
    "baidu_version": "v3.70.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "quark_share_url": "https://pan.quark.cn/s/1d0f351f05f9",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Windows、macOS、Linux 版暂缺），先用百度网盘完整包。百度补Win/mac-arm/mac-x64(Linux已有);夸克新建文件夹+公开分享,大包分卷上传中；",
+   "netdisk_quark_pending": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "home-assistant",
@@ -4315,13 +4856,18 @@
    "baidu_share_url": "https://pan.baidu.com/s/1xaA-s3Wi5Wvu_eDiuxJLtQ",
    "baidu_pwd": "53xu",
    "baidu_version": "2026.12.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/5b9d9cae482f",
    "quark_pwd": "4ar7",
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "linux"
+   ],
+   "netdisk_note": "PyPI wheel双盘已有;官方另有Docker/HA OS镜像,无Win/mac桌面包；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "duplicati",
@@ -4341,7 +4887,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1k-URnI9grzXNoS-sDES7fg",
    "baidu_pwd": "3ba5",
    "baidu_version": "v2.4.1.2_stable_2026-11-30",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/63ce7649cfe1",
    "quark_pwd": "534G",
    "platforms": [
@@ -4349,7 +4895,17 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Windows 版暂缺），先用百度网盘完整包。百度补Win/mac-arm/mac-x64/Linux GUI;夸克mac双包已传,Win/Linux GUI分卷(Linux 90MB分卷已完成,Win 40MB分卷中)；",
+   "netdisk_quark_pending": [
+    "windows"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "kopia",
@@ -4369,7 +4925,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1c8QlQbomc-PWHd0E5ONiFQ",
    "baidu_pwd": "vk8a",
    "baidu_version": "v0.23.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/197f06091b30",
    "quark_pwd": "vzTQ",
    "quark_split": true,
@@ -4377,7 +4933,19 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Windows、macOS、Linux 版暂缺），先用百度网盘完整包。百度补KopiaUI Win/mac/Linux;夸克原分卷zip,另补各平台分卷；",
+   "netdisk_quark_pending": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "restic",
@@ -4397,14 +4965,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1nEG4HlbbQJx6Q6pYudrU2w",
    "baidu_pwd": "a792",
    "baidu_version": "v0.20.0",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/c8fe7afa226f",
    "quark_pwd": "u6gG",
    "platforms": [
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "双盘补齐Win/mac-arm/mac-x64/Linux；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "seafile-server",
@@ -4424,13 +4999,18 @@
    "baidu_share_url": "https://pan.baidu.com/s/1_uwMLsaO37UR1JQgLEIopQ",
    "baidu_pwd": "hgdo",
    "baidu_version": "12.0.14",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/2126f8195364",
    "quark_pwd": "xUq1",
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "linux"
+   ],
+   "netdisk_note": "Linux服务端tar.gz双盘已有;无Win/mac服务端包；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "nextcloud-server",
@@ -4450,11 +5030,21 @@
    "baidu_share_url": "https://pan.baidu.com/s/1tD2eBYXSMxvaPiHXqOkGRQ",
    "baidu_pwd": "2aei",
    "baidu_version": "35.0.4",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "quark_share_url": "https://pan.quark.cn/s/ee26f28285cc",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Linux 版暂缺），先用百度网盘完整包。百度zip已有;夸克新建文件夹+公开分享,zip分卷上传中;无Win/mac服务端包；",
+   "netdisk_quark_pending": [
+    "linux"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "photoprism",
@@ -4474,11 +5064,18 @@
    "baidu_share_url": "https://pan.baidu.com/s/1IoZm9u6v1_q8rRV6Q0UmNA",
    "baidu_pwd": "vu3d",
    "baidu_version": "261029-963b58c50",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "quark_share_url": "https://pan.quark.cn/s/f33875c607af",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "librera-reader",
@@ -4523,14 +5120,20 @@
    "baidu_share_url": "https://pan.baidu.com/s/1iMoLwjq1o2ZQTP4516MGjA",
    "baidu_pwd": "cfks",
    "baidu_version": "0.6.28",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/2d30b246fd23",
    "quark_pwd": "wvck",
    "platforms": [
     "windows",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "kavita",
@@ -4550,7 +5153,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1aTsLvsAIXlIOQiBsdgqS1Q",
    "baidu_pwd": "5kit",
    "baidu_version": "v0.9.1.4",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/2aebf6b6cbb8",
    "quark_pwd": "MAEZ",
    "platforms": [
@@ -4558,7 +5161,14 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "stirling-pdf",
@@ -4578,13 +5188,22 @@
    "baidu_share_url": "https://pan.baidu.com/s/19SfZJGJYvfq2yX_f7sCB7A",
    "baidu_pwd": "wz4s",
    "baidu_version": "v3.6.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "platforms": [
     "windows",
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "quark_share_url": "https://pan.quark.cn/s/afb7b24a7a32",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "simple-tv-launcher",
@@ -4932,7 +5551,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1XmSTYDfDKsgWqJT7UfnUEw",
    "baidu_pwd": "tb6s",
    "baidu_version": "v2026.12.0-bwpm",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/3117c5882c87",
    "quark_pwd": "x13b",
    "quark_split": true,
@@ -4943,7 +5562,18 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Linux 版暂缺），先用百度网盘完整包。ios 无直链包（App Store only, no official IPA）；",
+   "netdisk_quark_pending": [
+    "linux"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "keepassdx",
@@ -5113,7 +5743,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1hXiC03oJEU3UzKZeQ7sTyQ",
    "baidu_pwd": "zrho",
    "baidu_version": "26.2",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/80269a33a696",
    "quark_pwd": "YwP7",
    "platforms": [
@@ -5121,7 +5751,14 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "linux"
+   ],
+   "netdisk_note": "macos 无直链包（no current official macOS build (KDE macos dir empty; legacy 4.3 only)）；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "kiwix",
@@ -5141,7 +5778,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/1XuH1flBDXB1k-RLPwmI-4w",
    "baidu_pwd": "c6rg",
    "baidu_version": "4.0.1",
-   "baidu_synced": "2026-12-16",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/be0f3ca4468d",
    "quark_pwd": "PSpt",
    "platforms": [
@@ -5150,7 +5787,18 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "netdisk_platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Windows 版暂缺），先用百度网盘完整包。ios 无直链包（App Store only, no release IPA (nightly only)）；",
+   "netdisk_quark_pending": [
+    "windows"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "opentracks",
@@ -5245,7 +5893,7 @@
    "baidu_share_url": "https://pan.baidu.com/s/15iLkOwfitjIhKz5AsNsWTw",
    "baidu_pwd": "yuzg",
    "baidu_version": "v1.6.0",
-   "baidu_synced": "2026-12-22",
+   "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/318d51c09be2",
    "quark_pwd": "",
    "platforms": [
@@ -5253,7 +5901,16 @@
     "macos"
    ],
    "screenshot": "/assets/screens/xiugou-tv.jpg",
-   "screenshot_source": "https://raw.githubusercontent.com/qfw66/xiugou-tv/HEAD/assets/snapshot/home.png"
+   "screenshot_source": "https://raw.githubusercontent.com/qfw66/xiugou-tv/HEAD/assets/snapshot/home.png",
+   "netdisk_platforms": [
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（macOS 版暂缺），先用百度网盘完整包。",
+   "netdisk_quark_pending": [
+    "macos"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "vlc-ios",
@@ -5320,7 +5977,23 @@
    "install_en": "Install from the App Store first (iOS/tvOS 16 or later), or sideload via AltStore or SideStore per the official site to unlock restricted cores. Supply your own ROM and BIOS files and import them through Files, AirDrop or WebDAV.",
    "install_tw": "優先在 App Store 安裝（iOS/tvOS 16 或更高版本），也可按官網說明用 AltStore、SideStore 側載以解鎖受限核心；ROM 與 BIOS 檔案自行準備，經檔案 App、AirDrop 或 WebDAV 匯入。",
    "screenshot": "screens/provenance.jpg",
-   "screenshot_source": "https://provenance-emu.com/images/mockups/iphone-snes.png"
+   "screenshot_source": "https://provenance-emu.com/images/mockups/iphone-snes.png",
+   "baidu_share_url": "https://pan.baidu.com/s/1ac60J3EadL7SJoqhsKUAXA",
+   "baidu_pwd": "yha3",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/f757c4617712",
+   "quark_pwd": "",
+   "baidu_version": "alpha",
+   "netdisk_platforms": [
+    "ios",
+    "apple-tv"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（iPhone/iPad、Apple TV 版暂缺），先用百度网盘。夸克大包（IPA）50MB 分卷续传中，百度为分卷包；macOS 版走官方/App Store；",
+   "netdisk_quark_pending": [
+    "ios",
+    "apple-tv"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "yattee",
@@ -5344,12 +6017,19 @@
    "install_tw": "暫未上架 App Store：透過官網的 TestFlight 公測連結安裝 Yattee 2（iPhone、iPad、Apple TV、Mac），或從 GitHub Release 下載 beta 包自行側載；公測版可能有缺陷，重要裝置慎裝。",
    "screenshot": null,
    "screenshot_source": null,
-   "baidu_share_url": "https://pan.baidu.com/s/14YWENZat7m18jZbZBNq8ZA",
-   "baidu_pwd": "7mj1",
-   "baidu_version": "2.0.0-beta.278",
+   "baidu_share_url": "https://pan.baidu.com/s/1szkqpUdCvFub8h2DtbvlKw",
+   "baidu_pwd": "pbi9",
+   "baidu_version": "2.0.0",
    "baidu_synced": "2026-12-27",
-   "quark_share_url": "https://pan.quark.cn/s/665f8a70cfce",
-   "quark_pwd": ""
+   "quark_share_url": "https://pan.quark.cn/s/229bef3559f5",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "plozz",
@@ -5373,12 +6053,19 @@
    "install_tw": "Apple TV、iPhone、iPad 在 App Store 安裝（系統 18 或更高版本），也可加入 TestFlight 公測；Mac 版從官方 Release 下載 DMG 或用 TestFlight。裝好後新增自己的媒體伺服器、網路共享或 IPTV 列表。",
    "screenshot": "screens/plozz.jpg",
    "screenshot_source": "https://raw.githubusercontent.com/brandomoore/Plozz/HEAD/docs/assets/readme/tv-home.webp",
-   "baidu_share_url": "https://pan.baidu.com/s/1JME1MKqpweIhKCCbcXdYuA",
-   "baidu_pwd": "xjik",
+   "baidu_share_url": "https://pan.baidu.com/s/1ePZGKGEBejsSHoKczHGA3A",
+   "baidu_pwd": "rf9a",
    "baidu_version": "release/080.2",
    "baidu_synced": "2026-12-27",
-   "quark_share_url": "https://pan.quark.cn/s/85caa1681b98",
-   "quark_pwd": ""
+   "quark_share_url": "https://pan.quark.cn/s/acfba5056372",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "netdisk_note": "ios 无直链包（App Store only, no official IPA）；apple-tv 无直链包（App Store only, no official IPA）；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "stingray",
@@ -5619,12 +6306,18 @@
    "install_tw": "iPhone、iPad 在 App Store 安裝 UTM SE（iOS 15 或更高版本，慢速版，無需越獄）；完整版 iOS 需按官網文件側載。Mac 版可從 Mac App Store 付費安裝，或從官方 Release 免費下載 DMG。客戶機映象自行準備。",
    "screenshot": "screens/utm.jpg",
    "screenshot_source": "https://raw.githubusercontent.com/utmapp/UTM/HEAD/screen.png",
-   "baidu_share_url": "https://pan.baidu.com/s/1Wjh6Obft1hH3cgQTuOxMKQ",
-   "baidu_pwd": "xogi",
+   "baidu_share_url": "https://pan.baidu.com/s/1GoKs3qMfgIQQhS2p59shTA",
+   "baidu_pwd": "72g3",
    "baidu_version": "v5.0.9-2",
    "baidu_synced": "2026-12-27",
-   "quark_share_url": "https://pan.quark.cn/s/e7505ebaee84",
-   "quark_pwd": ""
+   "quark_share_url": "https://pan.quark.cn/s/4d1bbf5a9aff",
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "ios",
+    "macos"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "vlc-desktop",
@@ -5674,7 +6367,12 @@
    "baidu_version": "2.8.7",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/a92d5438c6bb",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "smplayer",
@@ -5703,7 +6401,14 @@
    "baidu_version": "v26.8.29",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/118b385a4f68",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "qmplay2",
@@ -5732,7 +6437,13 @@
    "baidu_version": "26.12.21",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/1984f4f68a45",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos"
+   ],
+   "netdisk_note": "linux 无直链包（official AppImage discontinued in current release (AppImage is not provided anymore)）；",
+   "netdisk_no_quark": false
   },
   {
    "slug": "jellyfin-desktop",
@@ -5761,7 +6472,17 @@
    "baidu_version": "v1.12.0",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/44d74a3c725a",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（macOS 版暂缺），先用百度网盘完整包。",
+   "netdisk_quark_pending": [
+    "macos"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "tunarr",
@@ -5791,7 +6512,17 @@
    "baidu_version": "v2026.12.1",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/126a2809e4e5",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Linux 版暂缺），先用百度网盘完整包。",
+   "netdisk_quark_pending": [
+    "linux"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "moonlight-qt",
@@ -5820,7 +6551,14 @@
    "baidu_version": "v6.2.0",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/344cd0ee5fb0",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "chiaki-ng",
@@ -5849,7 +6587,17 @@
    "baidu_version": "v1.10.1",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/8ee877e67c4f",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（macOS 版暂缺），先用百度网盘完整包。",
+   "netdisk_quark_pending": [
+    "macos"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "open-video-downloader",
@@ -5878,7 +6626,14 @@
    "baidu_version": "app-v3.2.1",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/754720f4da25",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "nextcloud-desktop",
@@ -5907,7 +6662,14 @@
    "baidu_version": "v35.0.7",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/d08ef81fe9fd",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "cryptomator",
@@ -5936,7 +6698,14 @@
    "baidu_version": "1.20.0",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/745387bb5943",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "backrest",
@@ -5965,7 +6734,14 @@
    "baidu_version": "v1.15.1",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/11f6eb038ab3",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "rpcs3",
@@ -6017,7 +6793,14 @@
    "baidu_version": "v2.8.2",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/00bca5593220",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "mgba",
@@ -6046,7 +6829,14 @@
    "baidu_version": "0.11.0",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/282fe1bc8a13",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "cemu",
@@ -6075,7 +6865,14 @@
    "baidu_version": "v2.6",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/06ea9e581766",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "",
+   "netdisk_no_quark": false
   },
   {
    "slug": "shotcut",
@@ -6104,7 +6901,17 @@
    "baidu_version": "v26.11.15",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/88953c93cc87",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（Linux 版暂缺），先用百度网盘完整包。",
+   "netdisk_quark_pending": [
+    "linux"
+   ],
+   "netdisk_no_quark": false
   },
   {
    "slug": "calibre",
@@ -6133,7 +6940,18 @@
    "baidu_version": "v9.21.0",
    "baidu_synced": "2026-12-27",
    "quark_share_url": "https://pan.quark.cn/s/4a78b7b1d18b",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "netdisk_platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "netdisk_note": "夸克大包分卷续传中（macOS、Linux 版暂缺），先用百度网盘完整包。",
+   "netdisk_quark_pending": [
+    "macos",
+    "linux"
+   ],
+   "netdisk_no_quark": false
   }
  ],
  "categories": [

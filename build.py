@@ -48,9 +48,10 @@ UI = {
                title_home="TVBox 开源应用 - 电视盒子与 Android TV 开源应用目录",
                desc_home="为电视盒子与 Android TV 精选的开源应用目录：中文介绍、版本同步、下载直达开发者官方 Release。",
                plat_all="全部平台", plat_label="平台", cat_label="功能", by_device="按设备找",
-               plat_note="网盘镜像多为安卓安装包；Windows / macOS / Linux / iOS 版请走上方官方下载。",
+               plat_note="网盘已补各平台官方包，按钮标注所含平台；无包平台请走上方官方下载或 App Store。",
+               nd_has="网盘含 {plats} 版官方包。", nd_missing="{plats} 版网盘无包，请走上方官方下载或 App Store。", nd_quark_pend="夸克大包分卷续传中，{plats} 版暂缺，先用百度网盘完整包。", nd_no_quark="夸克暂无镜像，只有百度网盘。", nd_card_has="网盘含 {plat} 版", nd_card_miss="{plat} 版走官方下载", nd_btn="含 {plats} 版",
                supports="支持平台", plat_h1="{plat} 能装的开源应用",
-               plat_intro="目录 {total} 个应用里，这 {n} 个有官方 {plat} 版。下载直达开发者官方 Release；网盘镜像多为安卓包，{plat} 版请走官方下载。",
+               plat_intro="目录 {total} 个应用里，这 {n} 个有官方 {plat} 版。下载直达开发者官方 Release；网盘已补各平台官方包，卡片标注网盘是否含 {plat} 版，无包的走官方下载。",
                plat_title="{plat} 开源应用 - TVBox 开源应用目录",
                plat_desc="{n} 个有官方 {plat} 版的开源应用：中文介绍、版本每日同步、下载直达开发者官方 Release。",
                not_found="页面不存在", back="回应用目录"),
@@ -76,9 +77,10 @@ UI = {
                title_home="TVBox Open-Source Apps — App Directory for TV Boxes & Android TV",
                desc_home="Hand-picked open-source apps for TV boxes and Android TV: English write-ups, daily version sync, downloads straight from official GitHub releases.",
                plat_all="All platforms", plat_label="Platform", cat_label="Category", by_device="Browse by device",
-               plat_note="Netdisk mirrors are mostly Android packages; for Windows / macOS / Linux / iOS, use the official download above.",
+               plat_note="Netdisk mirrors now carry official packages per platform (see button labels); platforms without a mirror package use the official download or App Store above.",
+               nd_has="Netdisk mirror includes official {plats} packages.", nd_missing="No netdisk package for {plats} — use the official download or App Store above.", nd_quark_pend="Quark large packages are still uploading in split parts ({plats} pending); use the complete Baidu package for now.", nd_no_quark="No Quark mirror yet — Baidu Netdisk only.", nd_card_has="Netdisk: {plat}", nd_card_miss="{plat}: official download", nd_btn="incl. {plats}",
                supports="Platforms", plat_h1="Open-source apps for {plat}",
-               plat_intro="{n} of the {total} apps in this directory ship an official {plat} build. Downloads go to the developer's official release; netdisk mirrors are mostly Android packages, so use the official download for {plat}.",
+               plat_intro="{n} of the {total} apps in this directory ship an official {plat} build. Downloads go to the developer's official release; netdisk mirrors carry per-platform official packages — cards mark whether the mirror includes {plat}.",
                plat_title="{plat} Open-Source Apps - TVBox App Directory",
                plat_desc="{n} open-source apps with an official {plat} build: English write-ups, daily version sync, downloads from official releases.",
                not_found="Page not found", back="Back to the directory"),
@@ -104,9 +106,10 @@ UI = {
                title_home="TVBox 開源應用 - 電視盒子與 Android TV 開源應用目錄",
                desc_home="為電視盒子與 Android TV 精選的開源應用目錄：繁體介紹、版本同步、下載直達開發者官方 Release。",
                plat_all="全部平台", plat_label="平台", cat_label="功能", by_device="按裝置找",
-               plat_note="網盤鏡像多為安卓安裝包；Windows / macOS / Linux / iOS 版請走上方官方下載。",
+               plat_note="網盤已補各平台官方包，按鈕標註所含平台；無包平台請走上方官方下載或 App Store。",
+               nd_has="網盤含 {plats} 版官方包。", nd_missing="{plats} 版網盤無包，請走上方官方下載或 App Store。", nd_quark_pend="夸克大包分卷續傳中，{plats} 版暫缺，先用百度網盤完整包。", nd_no_quark="夸克暫無鏡像，只有百度網盤。", nd_card_has="網盤含 {plat} 版", nd_card_miss="{plat} 版走官方下載", nd_btn="含 {plats} 版",
                supports="支援平台", plat_h1="{plat} 能裝的開源應用",
-               plat_intro="目錄 {total} 個應用裡，這 {n} 個有官方 {plat} 版。下載直達開發者官方 Release；網盤鏡像多為安卓包，{plat} 版請走官方下載。",
+               plat_intro="目錄 {total} 個應用裡，這 {n} 個有官方 {plat} 版。下載直達開發者官方 Release；網盤已補各平台官方包，卡片標註網盤是否含 {plat} 版，無包的走官方下載。",
                plat_title="{plat} 開源應用 - TVBox 開源應用目錄",
                plat_desc="{n} 個有官方 {plat} 版的開源應用：繁體介紹、版本每日同步、下載直達開發者官方 Release。",
                not_found="頁面不存在", back="回應用目錄"),
@@ -264,7 +267,7 @@ def head(title, desc, url, site, lang, path, extra=""):
 <meta property="og:site_name" content="{esc(ui['site_name'])}">
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
 <link rel="apple-touch-icon" href="{esc(site['main_site'])}/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=20261227b">{extra}</head><body>
+<link rel="stylesheet" href="/assets/style.css?v=20261227c">{extra}</head><body>
 <header class="top"><a class="logo" href="{p}/">TVBox <span>{esc(ui['logo_span'])}</span></a>
 <nav><a href="{esc(site['main_site'])}/">{esc(ui['nav_home'])}</a><a class="on" aria-current="page" href="{p}/">{esc(ui['nav_dir'])}</a><a href="https://yuan.tvbox.org{p}/">{esc(ui['nav_live'])}</a><a href="{esc(site['main_site'])}{p}/portal/">{esc(ui['nav_vod'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a></nav><span class="langsw">{switch}</span></header>"""
 
@@ -276,7 +279,7 @@ def foot(site, lang):
 <p>{esc(ui['foot1'])}</p>
 <p><a href="{esc(site['main_site'])}{p}/about/">{trust[0]}</a> · <a href="{esc(site['main_site'])}{p}/contact/">{trust[1]}</a> · <a href="{esc(site['main_site'])}{p}/privacy/">{trust[2]}</a></p>
 <p><a href="{esc(site['main_site'])}">{esc(ui['foot2'])}</a> · {esc(ui['foot3'])}</p></footer>
-<script src="/assets/app.js?v=20261227b"></script><script>/* tvb lang inherit 2026-12-20: choice in .tvbox.org cookie, nav links follow; no auto-redirect */
+<script src="/assets/app.js?v=20261227c"></script><script>/* tvb lang inherit 2026-12-20: choice in .tvbox.org cookie, nav links follow; no auto-redirect */
 (function(){{document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[data-lang]');if(a)document.cookie='tvb_lang='+a.getAttribute('data-lang')+'; domain=.tvbox.org; path=/; max-age=31536000; SameSite=Lax';}});
 var m=document.cookie.match(/(?:^|; )tvb_lang=(zh|en|tw)/);if(!m)return;var p=m[1]==='zh'?'':'/'+m[1];
 document.querySelectorAll('header.top nav a').forEach(function(a){{try{{var u=new URL(a.href);
@@ -296,7 +299,7 @@ def build(cfg, cache):
         ui, p = UI[lang], lcfg["prefix"]
         outdir = DIST / p.strip("/") if p else DIST
         (outdir / "app").mkdir(parents=True, exist_ok=True)
-        def card_html(app):
+        def card_html(app, focus_plat=None):
             c = cache.get(app["slug"], {})
             owner = app["repo"].split("/")[0]
             icon = f"/assets/icons/{app['slug']}.png" if (ROOT/"assets"/"icons"/f"{app['slug']}.png").exists() else f"https://github.com/{owner}.png?size=128"
@@ -304,11 +307,17 @@ def build(cfg, cache):
             plats = app_platforms(app, c)
             badges = "".join(f'<span class="ptag" data-plat="{x}">{esc(PLAT_LABEL[lang][x])}</span>' for x in plats)
             search = " ".join([app['name'].lower(), tagline, app['tagline']] + [PLAT_SEARCH[x] for x in plats])
+            ndline = ""
+            if focus_plat and app.get("netdisk_platforms") is not None:
+                if focus_plat in app["netdisk_platforms"]:
+                    ndline = f'<div class="ndline nd-ok">{esc(ui["nd_card_has"].format(plat=PLAT_LABEL[lang][focus_plat]))}</div>'
+                else:
+                    ndline = f'<div class="ndline">{esc(ui["nd_card_miss"].format(plat=PLAT_LABEL[lang][focus_plat]))}</div>'
             return f"""<article class="card" data-cat="{esc(cat_label(app['category'], lang))}" data-plat="{' '.join(plats)}" data-name="{esc(search)}">
 <a class="card-main" href="{p}/app/{app['slug']}.html"><img class="icon" src="{icon}" alt="{esc(ui['icon_alt'].format(name=app['name']))}" loading="lazy">
 <div><h2>{esc(app['name'])}</h2><p>{esc(tagline)}</p></div></a>
 <div class="meta"><span class="tag">{esc(cat_label(app['category'], lang))}</span><span>★ {stars_fmt(c.get('stars'))}</span><span>{esc(c.get('version') or ui['see_dl'])}</span></div>
-<div class="platbadges">{badges}</div></article>"""
+<div class="platbadges">{badges}</div>{ndline}</article>"""
         cards = [card_html(a) for a in apps]
         cats = f'<button data-filter="*">{esc(ui["all"])}</button>' + "".join(
             f'<button data-filter="{esc(cat_label(x, lang))}">{esc(cat_label(x, lang))}</button>' for x in cfg["categories"])
@@ -348,7 +357,7 @@ def build(cfg, cache):
 <div class="tools"><input id="q" type="search" placeholder="{esc(ui['search_ph'])}" aria-label="{esc(ui['search_ph'])}"></div>
 <div class="filter-row"><span class="filter-label">{esc(ui['plat_label'])}</span><div class="filters">{plat_links}</div></div>
 <div class="filter-row"><span class="filter-label">{esc(ui['cat_label'])}</span><div class="filters filters-cat">{cats}</div></div></section>
-<section class="grid">{''.join(card_html(a) for a in members)}</section>
+<section class="grid">{''.join(card_html(a, plat) for a in members)}</section>
 {AD_SLOT}
 <p class="morewrap"><button id="more" type="button" data-more="{esc(ui['more'])}" data-more-left="{esc(ui['more_left'])}">{esc(ui['more'])}</button></p>
 <p class="empty" hidden>{esc(ui['empty'])}</p></main>""" + foot(site, lang)
@@ -377,12 +386,16 @@ def build(cfg, cache):
             quark_url = app.get("quark_share_url", "")
             if quark_url and app.get("quark_pwd"):
                 quark_url += ("&" if "?" in quark_url else "?") + "pwd=" + app["quark_pwd"]
+            nd_plats = app.get("netdisk_platforms")
+            nd_suffix = ""
+            if nd_plats:
+                nd_suffix = "（" + ui["nd_btn"].format(plats="/".join(PLAT_LABEL[lang][x] for x in nd_plats)) + "）"
             quark_btn = ""
             if quark_url:
-                qlabel = ui["quark_btn_split"] if app.get("quark_split") else ui["quark_btn"]
+                qlabel = (ui["quark_btn_split"] if app.get("quark_split") else ui["quark_btn"]) + nd_suffix
                 quark_btn = f'\n<a class="btn ghost" href="{esc(quark_url)}" rel="noopener">{esc(qlabel)}</a>'
             if baidu_url:
-                forum_btn = f'\n<a class="btn ghost" href="{esc(baidu_url)}" rel="noopener">{esc(ui["baidu_btn"])}</a>' + quark_btn
+                forum_btn = f'\n<a class="btn ghost" href="{esc(baidu_url)}" rel="noopener">{esc(ui["baidu_btn"] + nd_suffix)}</a>' + quark_btn
                 forum_note = '<p class="note">' + esc(ui["baidu_note"].format(
                     ver=app.get("baidu_version", ""), date=app.get("baidu_synced", ""))) + "</p>"
                 if app.get("quark_split"):
@@ -397,7 +410,20 @@ def build(cfg, cache):
             tagline, intro, install = (field(app, lang, k) for k in ("tagline", "intro", "install"))
             plats = app_platforms(app, c)
             plat_badges = "".join(f'<span class="ptag">{esc(PLAT_LABEL[lang][x])}</span>' for x in plats)
-            if (baidu_url or quark_url) and set(plats) & {"windows", "macos", "linux", "ios"}:
+            if nd_plats is not None and (baidu_url or quark_url):
+                if nd_plats:
+                    forum_note += '<p class="note">' + esc(ui["nd_has"].format(
+                        plats="、".join(PLAT_LABEL[lang][x] for x in nd_plats))) + "</p>"
+                missing = [x for x in plats if x not in nd_plats and x != "web"]
+                if missing:
+                    forum_note += '<p class="note">' + esc(ui["nd_missing"].format(
+                        plats="、".join(PLAT_LABEL[lang][x] for x in missing))) + "</p>"
+                if app.get("netdisk_quark_pending"):
+                    forum_note += '<p class="note">' + esc(ui["nd_quark_pend"].format(
+                        plats="、".join(PLAT_LABEL[lang][x] for x in app["netdisk_quark_pending"]))) + "</p>"
+                if app.get("netdisk_no_quark"):
+                    forum_note += f'<p class="note">{esc(ui["nd_no_quark"])}</p>'
+            elif (baidu_url or quark_url) and set(plats) & {"windows", "macos", "linux", "ios"}:
                 forum_note += f'<p class="note">{esc(ui["plat_note"])}</p>' 
             path = f"/app/{app['slug']}.html"
             ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],
