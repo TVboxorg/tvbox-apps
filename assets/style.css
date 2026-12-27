@@ -66,3 +66,18 @@ footer{border-top:1px solid #dcebee;padding:26px 28px;color:#6a8891;font-size:14
 
 .shortcode{box-sizing:border-box;max-width:100%}
 @media(max-width:560px){.shortcode{font-size:16.5px;padding:6px 10px}}
+
+/* platform 2026-12-27 */
+.device-entry{font-size:14.5px;color:#52707a;margin:0 0 14px}
+.filter-row{display:flex;align-items:flex-start;gap:10px;margin-top:12px}
+.filter-label{flex:none;font-size:13px;color:#5b7a82;padding-top:9px;min-width:34px}
+.filters .pbtn{padding:9px 16px;border:1px solid #b9d6dc;background:#fff;border-radius:999px;font-size:14px;color:#0b3b46}
+.filters .pbtn:hover{text-decoration:none;border-color:#0b7d8c}
+.filters .pbtn.on{background:#0b7d8c;color:#fff;border-color:#0b7d8c}
+.platbadges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.ptag{font-size:12px;color:#52707a;border:1px solid #cfe0e3;background:#f4f8f9;padding:1px 9px;border-radius:999px}
+.ptag.on{background:#0b7d8c;border-color:#0b7d8c;color:#fff;font-weight:600}
+.detail-plats{margin-top:8px}
+.detail-plats .filter-label{padding-top:2px;min-width:0}
+.card{gap:10px}
+@media(max-width:640px){.filter-label{min-width:30px}.filters button,.filters .pbtn{padding:7px 12px;font-size:13px}}

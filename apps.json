@@ -20,7 +20,10 @@
    "baidu_version": "20261204-1530",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b654471b6864",
-   "quark_pwd": "6nnt"
+   "quark_pwd": "6nnt",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "category": "点播",
@@ -42,7 +45,11 @@
    "baidu_version": "5.9.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9600cc16b0dd",
-   "quark_pwd": "xB36"
+   "quark_pwd": "xB36",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "点播",
@@ -64,7 +71,14 @@
    "baidu_version": "v1.0.29",
    "baidu_synced": "2026-12-22",
    "quark_share_url": "https://pan.quark.cn/s/a796e055cacf",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "windows",
+    "macos"
+   ]
   },
   {
    "category": "点播",
@@ -86,7 +100,10 @@
    "baidu_version": "32.97s",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9a63ac20e6a9",
-   "quark_pwd": "hY4m"
+   "quark_pwd": "hY4m",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "category": "点播",
@@ -108,7 +125,10 @@
    "baidu_version": "v0.20.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f6163acb04e3",
-   "quark_pwd": "SMfC"
+   "quark_pwd": "SMfC",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "category": "点播",
@@ -130,7 +150,10 @@
    "baidu_version": "v0.29.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e076a88ae348",
-   "quark_pwd": "dbMH"
+   "quark_pwd": "dbMH",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "直播",
@@ -152,7 +175,14 @@
    "baidu_version": "21.3-Omega",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c52b1546b39d",
-   "quark_pwd": "ih9r"
+   "quark_pwd": "ih9r",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "直播",
@@ -174,7 +204,11 @@
    "baidu_version": "4.3-3111~g1d8e8b909~bookworm",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/940eb3445dc2",
-   "quark_pwd": "WGY7"
+   "quark_pwd": "WGY7",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "category": "工具",
@@ -196,7 +230,11 @@
    "baidu_version": "3.7.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/289ec992f1d2",
-   "quark_pwd": "UTet"
+   "quark_pwd": "UTet",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -218,7 +256,10 @@
    "baidu_version": "2026-09-17",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/72d797946fa8",
-   "quark_pwd": "ab7T"
+   "quark_pwd": "ab7T",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -240,7 +281,10 @@
    "baidu_version": "v0.220",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9728c529d121",
-   "quark_pwd": "6yAv"
+   "quark_pwd": "6yAv",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -263,7 +307,15 @@
    "baidu_version": "v1.19.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/6ef622955c8d",
-   "quark_pwd": "MubG"
+   "quark_pwd": "MubG",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -285,7 +337,12 @@
    "baidu_version": "v5.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5687fd867dcd",
-   "quark_pwd": "RaPm"
+   "quark_pwd": "RaPm",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "文件",
@@ -307,7 +364,10 @@
    "baidu_version": "v1.7.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a074402d0a0c",
-   "quark_pwd": "9euD"
+   "quark_pwd": "9euD",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -329,7 +389,10 @@
    "baidu_version": "v2.2.0.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/ab2e123a17ce",
-   "quark_pwd": "LSDh"
+   "quark_pwd": "LSDh",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -352,7 +415,10 @@
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a392f39090c5",
    "quark_pwd": "MXPz",
-   "quark_split": true
+   "quark_split": true,
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -374,7 +440,12 @@
    "baidu_version": "v3.4.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/516a1fb12d34",
-   "quark_pwd": "98mi"
+   "quark_pwd": "98mi",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "web"
+   ]
   },
   {
    "category": "系统",
@@ -396,7 +467,10 @@
    "baidu_version": "v0.118.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5345f8bc5426",
-   "quark_pwd": "GK5U"
+   "quark_pwd": "GK5U",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -418,7 +492,10 @@
    "baidu_version": "1.18.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/fd4910fb9ce5",
-   "quark_pwd": "ZdHy"
+   "quark_pwd": "ZdHy",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -440,7 +517,10 @@
    "baidu_version": "v1.7.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/157ee7507f70",
-   "quark_pwd": "qkeZ"
+   "quark_pwd": "qkeZ",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -462,7 +542,10 @@
    "baidu_version": "v0.7.8",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5c66bc4f557c",
-   "quark_pwd": "Tagu"
+   "quark_pwd": "Tagu",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "name": "Findroid",
@@ -484,7 +567,10 @@
    "baidu_version": "v1.2.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b77ac4a10aff",
-   "quark_pwd": "gReX"
+   "quark_pwd": "gReX",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "name": "Nova Video Player",
@@ -506,7 +592,11 @@
    "baidu_version": "v6.6.14",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/11c96c8ee7da",
-   "quark_pwd": "Qfnb"
+   "quark_pwd": "Qfnb",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "name": "Next Player",
@@ -529,7 +619,10 @@
    "baidu_version": "v0.21.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/1b4523c50c7d",
-   "quark_pwd": "tDyW"
+   "quark_pwd": "tDyW",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "name": "mpvKt",
@@ -551,7 +644,10 @@
    "baidu_version": "v0.1.6",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/292446804a8e",
-   "quark_pwd": "Hc5i"
+   "quark_pwd": "Hc5i",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "name": "LibreTube",
@@ -573,7 +669,10 @@
    "baidu_version": "v32.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/69d67d6acf2a",
-   "quark_pwd": "B1yN"
+   "quark_pwd": "B1yN",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "name": "PipePipe",
@@ -595,7 +694,10 @@
    "baidu_version": "v5.6.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/957241037d50",
-   "quark_pwd": "mskk"
+   "quark_pwd": "mskk",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "name": "Moonlight Android",
@@ -617,7 +719,11 @@
    "baidu_version": "v12.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/0cc0b46d4fea",
-   "quark_pwd": "s7Ai"
+   "quark_pwd": "s7Ai",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "name": "Sunshine",
@@ -639,7 +745,12 @@
    "baidu_version": "v2026.914.233613",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/89c9176ebccf",
-   "quark_pwd": "ijx7"
+   "quark_pwd": "ijx7",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "name": "FreeTube",
@@ -661,7 +772,12 @@
    "baidu_version": "v0.26.1-beta",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/49c639f1e038",
-   "quark_pwd": "n5eM"
+   "quark_pwd": "n5eM",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "name": "Invidious",
@@ -677,7 +793,10 @@
    "install_en": "Deploy it on a server or NAS with Docker following the official docs, then open your instance in the box browser.",
    "tagline_tw": "可自建的 YouTube 替代前端",
    "intro_tw": "Invidious 是 YouTube 的開源替代前端，執行在自己的伺服器上，盒子、手機、電腦用瀏覽器開啟就能看影片，不需要谷歌賬號，訂閱和偏好存在自家例項裡。它提供輕量網頁介面和 API，LibreTube 等客戶端也能接它的資料。對盒子使用者來說，自建例項的價值在於可控：介面乾淨、沒有廣告、資料不出家門。代價是部署和維護需要一點伺服器經驗，YouTube 介面變動時例項可能短暫不可用，要跟隨版本更新。公共例項的可用性參差不齊，能自建就別依賴陌生人運營的例項，更不要在公共例項上存重要訂閱。例項地址收藏到盒子瀏覽器首頁，開啟就能接著看。",
-   "install_tw": "在伺服器或 NAS 上按官方文件用 Docker 部署，盒子瀏覽器開啟自建例項地址即可觀看。"
+   "install_tw": "在伺服器或 NAS 上按官方文件用 Docker 部署，盒子瀏覽器開啟自建例項地址即可觀看。",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "name": "PeerTube",
@@ -699,7 +818,10 @@
    "baidu_version": "v9.0.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5a5f8d928632",
-   "quark_pwd": "Ls9V"
+   "quark_pwd": "Ls9V",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "name": "Owncast",
@@ -721,7 +843,12 @@
    "baidu_version": "v0.3.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/438fcbc9784c",
-   "quark_pwd": "diG5"
+   "quark_pwd": "diG5",
+   "platforms": [
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "name": "Streamlink",
@@ -743,7 +870,12 @@
    "baidu_version": "8.6.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9232f1d1f1be",
-   "quark_pwd": "YsxP"
+   "quark_pwd": "YsxP",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "name": "yt-dlp",
@@ -765,7 +897,12 @@
    "baidu_version": "2026.12.12",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/cf5ccab500db",
-   "quark_pwd": "iwrv"
+   "quark_pwd": "iwrv",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "name": "Jellyfin Server",
@@ -787,7 +924,13 @@
    "baidu_version": "12.4",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/4bf85a5b5a14",
-   "quark_pwd": "riEP"
+   "quark_pwd": "riEP",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "name": "Navidrome",
@@ -809,7 +952,13 @@
    "baidu_version": "v0.65.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/eec747ca8530",
-   "quark_pwd": "UQbj"
+   "quark_pwd": "UQbj",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "name": "Audiobookshelf App",
@@ -831,7 +980,11 @@
    "baidu_version": "v0.14.2-beta",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f80212b84228",
-   "quark_pwd": "3fFF"
+   "quark_pwd": "3fFF",
+   "platforms": [
+    "android-phone",
+    "ios"
+   ]
   },
   {
    "name": "Finamp",
@@ -853,7 +1006,14 @@
    "baidu_version": "1.0.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/939221458d62",
-   "quark_pwd": "PEBH"
+   "quark_pwd": "PEBH",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "name": "AntennaPod",
@@ -875,7 +1035,10 @@
    "baidu_version": "3.13.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c69e8356709b",
-   "quark_pwd": "Nxux"
+   "quark_pwd": "Nxux",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "name": "Jellyfin Android",
@@ -897,7 +1060,10 @@
    "baidu_version": "v2.7.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5bbbc0843d88",
-   "quark_pwd": "6tan"
+   "quark_pwd": "6tan",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -919,7 +1085,13 @@
    "baidu_version": "1.37.6",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/6406f7a635d2",
-   "quark_pwd": "9MzD"
+   "quark_pwd": "9MzD",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "文件",
@@ -941,7 +1113,10 @@
    "baidu_version": "v1.11.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/7bcd17f9d7d2",
-   "quark_pwd": "wYj6"
+   "quark_pwd": "wYj6",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "category": "文件",
@@ -957,7 +1132,10 @@
    "install_en": "Open the official Snapdrop site in the box and phone browsers on the same Wi-Fi, then tap a device to send.",
    "tagline_tw": "區域網檔案傳輸的網頁老將",
    "intro_tw": "Snapdrop 是區域網網頁傳檔案的代表作，後來許多同類工具都受它啟發。用法沒有門檻：裝置連同一個 Wi-Fi，瀏覽器開啟頁面，彼此就會出現在螢幕上，點對方頭像選檔案即可傳送，文字也能直接發。它不依賴賬號和雲端，檔案透過 WebRTC 在裝置間直傳。對盒子使用者，它的價值在於零安裝，臨時把手機裡的安裝包、圖片發到電視上看，一分鐘搞定。專案更新節奏比 PairDrop 慢一些，新裝置相容遇到問題可以換 PairDrop 試試。盒子瀏覽器效能弱時傳大檔案要耐心，期間保持頁面在前臺。它也是理解同類工具原理的好樣本，程式碼量不大且完全公開。",
-   "install_tw": "盒子與手機瀏覽器開啟 Snapdrop 官方站點，連同一 Wi-Fi 後點選裝置傳送。"
+   "install_tw": "盒子與手機瀏覽器開啟 Snapdrop 官方站點，連同一 Wi-Fi 後點選裝置傳送。",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "category": "工具",
@@ -979,7 +1157,11 @@
    "baidu_version": "v3.1.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a82885eaf4ee",
-   "quark_pwd": "A8EB"
+   "quark_pwd": "A8EB",
+   "platforms": [
+    "android-phone",
+    "ios"
+   ]
   },
   {
    "category": "工具",
@@ -1001,7 +1183,12 @@
    "baidu_version": "v1.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c8f537f3f9a2",
-   "quark_pwd": "qdVE"
+   "quark_pwd": "qdVE",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "系统",
@@ -1023,7 +1210,10 @@
    "baidu_version": "v1.12.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/3d6faa9ef4a7",
-   "quark_pwd": "pPd4"
+   "quark_pwd": "pPd4",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -1045,7 +1235,10 @@
    "baidu_version": "v4.10.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/d8d913eea40d",
-   "quark_pwd": "4mTd"
+   "quark_pwd": "4mTd",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1067,7 +1260,10 @@
    "baidu_version": "v0.8.2.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5d8b5cbe94a8",
-   "quark_pwd": "x3Yi"
+   "quark_pwd": "x3Yi",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -1089,7 +1285,10 @@
    "baidu_version": "v1.13.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e77a73398535",
-   "quark_pwd": "SPpj"
+   "quark_pwd": "SPpj",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -1111,7 +1310,10 @@
    "baidu_version": "v1.9.1.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9a7b7ccb6cf5",
-   "quark_pwd": "cg4u"
+   "quark_pwd": "cg4u",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -1133,7 +1335,14 @@
    "baidu_version": "v2.0.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/4bb032ee8344",
-   "quark_pwd": "4Lse"
+   "quark_pwd": "4Lse",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -1155,7 +1364,13 @@
    "baidu_version": "v1.12.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9af026b6011e",
-   "quark_pwd": "VLGi"
+   "quark_pwd": "VLGi",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -1177,7 +1392,10 @@
    "baidu_version": "4.1.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/1dd71a156508",
-   "quark_pwd": "LVJs"
+   "quark_pwd": "LVJs",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -1199,7 +1417,12 @@
    "baidu_version": "release-1.37.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/ee0a2658b240",
-   "quark_pwd": "K8xb"
+   "quark_pwd": "K8xb",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -1221,7 +1444,12 @@
    "baidu_version": "v2.6.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/1e36e81b151f",
-   "quark_pwd": "V4nG"
+   "quark_pwd": "V4nG",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -1243,7 +1471,10 @@
    "baidu_version": "1.3.15",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/643afb5fa593",
-   "quark_pwd": "wx6X"
+   "quark_pwd": "wx6X",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "category": "工具",
@@ -1265,7 +1496,12 @@
    "baidu_version": "release-5.3.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/16b0751ee8ac",
-   "quark_pwd": "9c7b"
+   "quark_pwd": "9c7b",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -1287,7 +1523,12 @@
    "baidu_version": "4.1.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/41bc38bb369e",
-   "quark_pwd": "6EKV"
+   "quark_pwd": "6EKV",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -1309,7 +1550,12 @@
    "baidu_version": "v1.76.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e50cf8af3693",
-   "quark_pwd": "QfrU"
+   "quark_pwd": "QfrU",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "文件",
@@ -1331,7 +1577,10 @@
    "baidu_version": "v2.5.6",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9f368d376d0e",
-   "quark_pwd": "DsKA"
+   "quark_pwd": "DsKA",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -1353,7 +1602,10 @@
    "baidu_version": "v3.11.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/171b6c7d3391",
-   "quark_pwd": "Sx6n"
+   "quark_pwd": "Sx6n",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -1375,7 +1627,10 @@
    "baidu_version": "1.6.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a3917aee73b7",
-   "quark_pwd": "Eq8Z"
+   "quark_pwd": "Eq8Z",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -1397,7 +1652,10 @@
    "baidu_version": "v1.15.14",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/8de4a62fd82e",
-   "quark_pwd": "W5K8"
+   "quark_pwd": "W5K8",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -1417,7 +1675,15 @@
    "baidu_share_url": "https://pan.baidu.com/s/1UWAuevmXO4Zkl0Ka8sbFtw",
    "baidu_pwd": "64y9",
    "baidu_version": "photos-v1.3.72",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "category": "文件",
@@ -1439,7 +1705,10 @@
    "baidu_version": "v4.0.17",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9cbdea571939",
-   "quark_pwd": "Z8tH"
+   "quark_pwd": "Z8tH",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -1461,7 +1730,10 @@
    "baidu_version": "v4.8.4",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/2004159d3f68",
-   "quark_pwd": "T2MP"
+   "quark_pwd": "T2MP",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -1483,7 +1755,10 @@
    "baidu_version": "v4.5.22-ose",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f33b21d7d7a9",
-   "quark_pwd": "XjyE"
+   "quark_pwd": "XjyE",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "文件",
@@ -1505,7 +1780,13 @@
    "baidu_version": "v2.63.23",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a3f0f05582c8",
-   "quark_pwd": "f9YV"
+   "quark_pwd": "f9YV",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "category": "文件",
@@ -1527,7 +1808,13 @@
    "baidu_version": "v1.20.29",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/53319e9cb71c",
-   "quark_pwd": "RLQC"
+   "quark_pwd": "RLQC",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "category": "文件",
@@ -1549,7 +1836,10 @@
    "baidu_version": "1.14.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/0e24f6f017a5",
-   "quark_pwd": "wUHL"
+   "quark_pwd": "wUHL",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1571,7 +1861,11 @@
    "baidu_version": "v13.6.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/8816ad3f2a7d",
-   "quark_pwd": "9BbB"
+   "quark_pwd": "9BbB",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1593,7 +1887,10 @@
    "baidu_version": "v4.1.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e31afeb4b8a2",
-   "quark_pwd": "pN9d"
+   "quark_pwd": "pN9d",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1615,7 +1912,11 @@
    "baidu_version": "v1.11.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e608682380e8",
-   "quark_pwd": "wXkY"
+   "quark_pwd": "wXkY",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1637,7 +1938,10 @@
    "baidu_version": "v2.3.0-rc0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/60e1e0f44141",
-   "quark_pwd": "4VgT"
+   "quark_pwd": "4VgT",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1659,7 +1963,10 @@
    "baidu_version": "v6.1.4",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/6eab4d94d666",
-   "quark_pwd": "2f1W"
+   "quark_pwd": "2f1W",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1681,7 +1988,10 @@
    "baidu_version": "2.337",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/2f94f5a52e7e",
-   "quark_pwd": "d58Y"
+   "quark_pwd": "d58Y",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1703,7 +2013,10 @@
    "baidu_version": "v0.5.8",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a71266bada94",
-   "quark_pwd": "j6HV"
+   "quark_pwd": "j6HV",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1725,7 +2038,11 @@
    "baidu_version": "1.0.20260315",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/923b848f5928",
-   "quark_pwd": "xA86"
+   "quark_pwd": "xA86",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1747,7 +2064,11 @@
    "baidu_version": "1.106.5-t051131ddb-ga2299de8f",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e52410a89207",
-   "quark_pwd": "dqhX"
+   "quark_pwd": "dqhX",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1769,7 +2090,10 @@
    "baidu_version": "17.9.9-RC-2-tor-0.4.9.18.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/07bd0b8f4917",
-   "quark_pwd": "1SX9"
+   "quark_pwd": "1SX9",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1789,7 +2113,10 @@
    "baidu_share_url": "https://pan.baidu.com/s/1tB1-HWOL6N_IWek909SFnw",
    "baidu_pwd": "k00f",
    "baidu_version": "v3.2.0",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "category": "系统",
@@ -1812,7 +2139,10 @@
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/7938f87d4069",
    "quark_pwd": "nbPt",
-   "quark_split": true
+   "quark_split": true,
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1832,7 +2162,12 @@
    "baidu_share_url": "https://pan.baidu.com/s/1-7cPfmWPObPnNyezdWLRJA",
    "baidu_pwd": "9afv",
    "baidu_version": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "linux"
+   ]
   },
   {
    "category": "系统",
@@ -1852,7 +2187,14 @@
    "baidu_share_url": "https://pan.baidu.com/s/1MKdybK6VelTuPXNArbEpvw",
    "baidu_pwd": "iwg5",
    "baidu_version": "v1.101.63",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "系统",
@@ -1874,7 +2216,13 @@
    "baidu_version": "5.308.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f1f5f81e8b3f",
-   "quark_pwd": "wpLu"
+   "quark_pwd": "wpLu",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos"
+   ]
   },
   {
    "category": "系统",
@@ -1896,7 +2244,10 @@
    "baidu_version": "1.9.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f4ad0d9a4759",
-   "quark_pwd": "KSLt"
+   "quark_pwd": "KSLt",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "category": "系统",
@@ -1918,7 +2269,10 @@
    "baidu_version": "v3.30.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/96f5fa3176af",
-   "quark_pwd": "dqvH"
+   "quark_pwd": "dqvH",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1940,7 +2294,10 @@
    "baidu_version": "1.2.0.1884",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c532bf80d268",
-   "quark_pwd": "Ci1x"
+   "quark_pwd": "Ci1x",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1962,7 +2319,10 @@
    "baidu_version": "v0.5.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/65973f1819b6",
-   "quark_pwd": "zX71"
+   "quark_pwd": "zX71",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -1984,7 +2344,10 @@
    "baidu_version": "v4.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c4519c01bab3",
-   "quark_pwd": "akjz"
+   "quark_pwd": "akjz",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -2006,7 +2369,10 @@
    "baidu_version": "v3.3.13",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/bc1ff917e8ba",
-   "quark_pwd": "3VEu"
+   "quark_pwd": "3VEu",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -2028,7 +2394,11 @@
    "baidu_version": "v31.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5ae031858ad3",
-   "quark_pwd": "sNCB"
+   "quark_pwd": "sNCB",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -2050,7 +2420,10 @@
    "baidu_version": "v3.3.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e4c099cc5d89",
-   "quark_pwd": "KBFq"
+   "quark_pwd": "KBFq",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "系统",
@@ -2072,7 +2445,10 @@
    "baidu_version": "11307",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/d295fa4b1cb6",
-   "quark_pwd": "52eX"
+   "quark_pwd": "52eX",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "电视游戏",
@@ -2094,7 +2470,16 @@
    "baidu_version": "v1.22.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e24bdccd198e",
-   "quark_pwd": "yxeE"
+   "quark_pwd": "yxeE",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "apple-tv",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "电视游戏",
@@ -2117,7 +2502,14 @@
    "baidu_version": "2603a",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/122ee3f888f0",
-   "quark_pwd": "HDWu"
+   "quark_pwd": "HDWu",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "电视游戏",
@@ -2139,7 +2531,15 @@
    "baidu_version": "v2.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5daa9378ec8d",
-   "quark_pwd": "ufhj"
+   "quark_pwd": "ufhj",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "category": "电视游戏",
@@ -2161,7 +2561,11 @@
    "baidu_version": "1.17.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/d3d42e73a228",
-   "quark_pwd": "Fq7T"
+   "quark_pwd": "Fq7T",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "category": "工具",
@@ -2183,7 +2587,11 @@
    "baidu_version": "v2026.07.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5884e76e77ee",
-   "quark_pwd": "c4vx"
+   "quark_pwd": "c4vx",
+   "platforms": [
+    "android-phone",
+    "linux"
+   ]
   },
   {
    "category": "工具",
@@ -2205,7 +2613,10 @@
    "baidu_version": "v0.21.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/7037b6285839",
-   "quark_pwd": "fRgG"
+   "quark_pwd": "fRgG",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "pegasus-frontend",
@@ -2227,7 +2638,14 @@
    "baidu_version": "weekly_2024w38",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/4fbf26bdf1bd",
-   "quark_pwd": "aCAz"
+   "quark_pwd": "aCAz",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "azahar",
@@ -2249,7 +2667,14 @@
    "baidu_version": "2127.1.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/93596cc448a6",
-   "quark_pwd": "XhZg"
+   "quark_pwd": "XhZg",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "melonds-android",
@@ -2271,7 +2696,10 @@
    "baidu_version": "2.0.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/7b067c2c20c5",
-   "quark_pwd": "sCRg"
+   "quark_pwd": "sCRg",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "flycast",
@@ -2293,7 +2721,13 @@
    "baidu_version": "v2.7",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/ce87d1ae5484",
-   "quark_pwd": "66iD"
+   "quark_pwd": "66iD",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "vita3k",
@@ -2315,7 +2749,13 @@
    "baidu_version": "continuous",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a82f3bbce370",
-   "quark_pwd": "eyxD"
+   "quark_pwd": "eyxD",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "armsx2",
@@ -2337,7 +2777,11 @@
    "baidu_version": "3.0.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/aeb43b18b4ae",
-   "quark_pwd": "JU7X"
+   "quark_pwd": "JU7X",
+   "platforms": [
+    "android-phone",
+    "linux"
+   ]
   },
   {
    "slug": "scummvm",
@@ -2359,7 +2803,14 @@
    "baidu_version": "2026.4.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b2e50d493283",
-   "quark_pwd": "6UX1"
+   "quark_pwd": "6UX1",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "mupen64plus-ae",
@@ -2381,7 +2832,11 @@
    "baidu_version": "3.0.246 (beta)",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/765e85b85219",
-   "quark_pwd": "Y12s"
+   "quark_pwd": "Y12s",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "slug": "supertuxkart",
@@ -2401,7 +2856,13 @@
    "baidu_share_url": "https://pan.baidu.com/s/1CsQEYyWEEPVtnL3gYeEKkA",
    "baidu_pwd": "56op",
    "baidu_version": "1.5",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "mindustry",
@@ -2423,7 +2884,14 @@
    "baidu_version": "v160.8",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/0cc82e6c4e08",
-   "quark_pwd": "8YB5"
+   "quark_pwd": "8YB5",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "artemis",
@@ -2445,7 +2913,11 @@
    "baidu_version": "v20.2.6",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/0af7f1bc9bd3",
-   "quark_pwd": "59bz"
+   "quark_pwd": "59bz",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "slug": "apollo",
@@ -2467,7 +2939,10 @@
    "baidu_version": "v0.4.6",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e4aa6ed965ae",
-   "quark_pwd": "HMck"
+   "quark_pwd": "HMck",
+   "platforms": [
+    "windows"
+   ]
   },
   {
    "slug": "luanti",
@@ -2489,7 +2964,13 @@
    "baidu_version": "5.18.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/753c8e5e3aa4",
-   "quark_pwd": "vWa4"
+   "quark_pwd": "vWa4",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "unciv",
@@ -2511,7 +2992,12 @@
    "baidu_version": "5.0.7",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b4411caf6788",
-   "quark_pwd": "m8wT"
+   "quark_pwd": "m8wT",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "linux"
+   ]
   },
   {
    "slug": "shattered-pixel-dungeon",
@@ -2533,7 +3019,14 @@
    "baidu_version": "v4.0.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/fdc60dcfc22a",
-   "quark_pwd": "yBN1"
+   "quark_pwd": "yBN1",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "metrolist",
@@ -2555,7 +3048,14 @@
    "baidu_version": "v14.1.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e8da99a899ca",
-   "quark_pwd": "4r4m"
+   "quark_pwd": "4r4m",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "gramophone",
@@ -2577,7 +3077,10 @@
    "baidu_version": "1.1.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/d07834049f24",
-   "quark_pwd": "Db22"
+   "quark_pwd": "Db22",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "retro-music",
@@ -2599,7 +3102,10 @@
    "baidu_version": "v7.0.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/930137377bc6",
-   "quark_pwd": "MScf"
+   "quark_pwd": "MScf",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "radiodroid",
@@ -2621,7 +3127,10 @@
    "baidu_version": "0.86",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/d7d8df8aa68e",
-   "quark_pwd": "iKwq"
+   "quark_pwd": "iKwq",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "voice-audiobook",
@@ -2643,7 +3152,10 @@
    "baidu_version": "26.12.5-5449966",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/1025a71208c0",
-   "quark_pwd": "TBFG"
+   "quark_pwd": "TBFG",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "auxio",
@@ -2665,7 +3177,10 @@
    "baidu_version": "v4.1.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/93a65982fce4",
-   "quark_pwd": "d5k6"
+   "quark_pwd": "d5k6",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "phonograph-plus",
@@ -2687,7 +3202,10 @@
    "baidu_version": "v2.0.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b10e3707bdb9",
-   "quark_pwd": "hyqX"
+   "quark_pwd": "hyqX",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "podcini",
@@ -2709,7 +3227,10 @@
    "baidu_version": "7.3.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/64e25b97c6eb",
-   "quark_pwd": "axnP"
+   "quark_pwd": "axnP",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "symphony",
@@ -2731,7 +3252,10 @@
    "baidu_version": "v2024.12.115",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/4c46e9a7197e",
-   "quark_pwd": "aX8F"
+   "quark_pwd": "aX8F",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "vanilla-music",
@@ -2753,7 +3277,10 @@
    "baidu_version": "1.3.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e2d1a9545087",
-   "quark_pwd": "TsKH"
+   "quark_pwd": "TsKH",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "piliplus",
@@ -2775,7 +3302,14 @@
    "baidu_version": "2.2.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/670b13360bc9",
-   "quark_pwd": "SefJ"
+   "quark_pwd": "SefJ",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "bilipai",
@@ -2797,7 +3331,10 @@
    "baidu_version": "v0.13.8",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/d0446809064b",
-   "quark_pwd": "VxQ8"
+   "quark_pwd": "VxQ8",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "kazumi",
@@ -2819,7 +3356,14 @@
    "baidu_version": "2.5.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/20abeb42b119",
-   "quark_pwd": "kUkd"
+   "quark_pwd": "kUkd",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "animeko",
@@ -2839,7 +3383,15 @@
    "baidu_share_url": "https://pan.baidu.com/s/11ZHjULDYRr9Pl-Tr7QU4OQ",
    "baidu_pwd": "ew93",
    "baidu_version": "v6.4.1",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "android-tv",
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "wholphin",
@@ -2861,7 +3413,10 @@
    "baidu_version": "v1.1.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/1cafa82b1089",
-   "quark_pwd": "gzkp"
+   "quark_pwd": "gzkp",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "slug": "streamyfin",
@@ -2881,7 +3436,11 @@
    "baidu_share_url": "https://pan.baidu.com/s/1BOMDIz30HGTca_fc-nsw4Q",
    "baidu_pwd": "xnya",
    "baidu_version": "v0.55.2",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "android-phone",
+    "ios"
+   ]
   },
   {
    "slug": "fladder",
@@ -2903,7 +3462,14 @@
    "baidu_version": "v0.12.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/cd9c9e56a184",
-   "quark_pwd": "Mr1U"
+   "quark_pwd": "Mr1U",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "universal-media-server",
@@ -2923,7 +3489,12 @@
    "baidu_share_url": "https://pan.baidu.com/s/1NvMUWumtWctFqjkaHjxv1w",
    "baidu_pwd": "5xz5",
    "baidu_version": "15.10.0",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "gerbera",
@@ -2945,7 +3516,11 @@
    "baidu_version": "3.3.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/ad43e76b91e3",
-   "quark_pwd": "ephR"
+   "quark_pwd": "ephR",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "castbay",
@@ -2967,7 +3542,10 @@
    "baidu_version": "v1.13.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/734c3b0fded2",
-   "quark_pwd": "PWHL"
+   "quark_pwd": "PWHL",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "slug": "bazarr",
@@ -2989,7 +3567,13 @@
    "baidu_version": "v1.6.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e65db1f94039",
-   "quark_pwd": "3iyR"
+   "quark_pwd": "3iyR",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "subtitle-edit",
@@ -3011,7 +3595,12 @@
    "baidu_version": "v5.4.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5d632900b202",
-   "quark_pwd": "W9sD"
+   "quark_pwd": "W9sD",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "audiobookshelf-server",
@@ -3033,7 +3622,13 @@
    "baidu_version": "2.39.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/97a3f685c1f8",
-   "quark_pwd": "buBF"
+   "quark_pwd": "buBF",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "seerr",
@@ -3049,7 +3644,11 @@
    "install_en": "Deploy with Docker on a NAS or server, connect your media server, and let family members submit what they want to watch.",
    "tagline_tw": "為 Jellyfin/Plex/Emby 管理點播請求",
    "intro_tw": "Seerr 是 Jellyseerr 與 Overseerr 合併後的延續，一個自建的媒體點播請求管理器，支援 Jellyfin、Plex 和 Emby。家裡人想看什麼，在它的網頁裡搜到並提交請求，管理員批准後，內容進入你的媒體庫流程，不用再在微信群裡發片名、靠記憶整理。它帶發現頁、排行榜和請求狀態跟蹤，介面做得像正經的流媒體服務，家人上手沒有門檻。部署在 NAS 或伺服器上，Docker 起步，和媒體伺服器同網段最省事。它只管理請求，不提供任何內容，片源從哪來、是否合法，完全是管理員自己的事。它與 Jellyfin、Plex、Emby 官方均無隸屬關係。適合片庫由一個人維護、全家一起看的家庭。",
-   "install_tw": "在 NAS 或伺服器上用 Docker 部署，連線你的媒體伺服器後，家人即可提交想看的內容。"
+   "install_tw": "在 NAS 或伺服器上用 Docker 部署，連線你的媒體伺服器後，家人即可提交想看的內容。",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "swiftfin",
@@ -3065,7 +3664,11 @@
    "install_en": "Deploy a Jellyfin server first, then install from the App Store or official releases on Apple TV or iOS and sign in.",
    "tagline_tw": "Apple TV 與 iOS 的原生 Jellyfin 客戶端",
    "intro_tw": "Swiftfin 是 Jellyfin 在蘋果生態的原生客戶端，iPhone、iPad 和 Apple TV 都能用，介面按蘋果的設計語言重做，播放底層用 VLC，儘量讓檔案直接播放、少轉碼。家裡除了安卓盒子還有 Apple TV 的，用它登入自家 Jellyfin 伺服器，大屏體驗和安卓端各有千秋，進度在服務端同步，哪臺裝置接著看都行。它需要先部署 Jellyfin 服務端，單獨裝沒有內容。專案在 Jellyfin 官方組織下維護，更新穩定，但蘋果平臺的稽核和簽名決定了它不像安卓那樣隨便側載，認準 App Store 和官方倉庫。字幕和音軌切換都在播放頁裡完成。它不提供任何內容，片庫來自你的伺服器。",
-   "install_tw": "先部署 Jellyfin 服務端，再從 App Store 或官方 Release 安裝到 Apple TV 或 iOS 裝置登入。"
+   "install_tw": "先部署 Jellyfin 服務端，再從 App Store 或官方 Release 安裝到 Apple TV 或 iOS 裝置登入。",
+   "platforms": [
+    "ios",
+    "apple-tv"
+   ]
   },
   {
    "slug": "shairport-sync",
@@ -3087,7 +3690,10 @@
    "baidu_version": "5.6.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f445746a9ad5",
-   "quark_pwd": "chCp"
+   "quark_pwd": "chCp",
+   "platforms": [
+    "linux"
+   ]
   },
   {
    "slug": "iina",
@@ -3109,7 +3715,10 @@
    "baidu_version": "v1.5.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/662994dda296",
-   "quark_pwd": "qvtN"
+   "quark_pwd": "qvtN",
+   "platforms": [
+    "macos"
+   ]
   },
   {
    "slug": "komga",
@@ -3131,7 +3740,13 @@
    "baidu_version": "1.30.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/1e6f4527af9b",
-   "quark_pwd": "u7Tn"
+   "quark_pwd": "u7Tn",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "owntv",
@@ -3153,7 +3768,10 @@
    "baidu_version": "v5.2.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c3b0927b158d",
-   "quark_pwd": "scKg"
+   "quark_pwd": "scKg",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "slug": "iptvnator",
@@ -3173,7 +3791,13 @@
    "baidu_share_url": "https://pan.baidu.com/s/1sH-Xw3YQMw0ZZrQxog_yNQ",
    "baidu_pwd": "hzot",
    "baidu_version": "v0.26.0",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "threadfin",
@@ -3195,7 +3819,13 @@
    "baidu_version": "1.2.37",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e98993aac41e",
-   "quark_pwd": "kEBe"
+   "quark_pwd": "kEBe",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "dispatcharr",
@@ -3211,7 +3841,11 @@
    "install_en": "Deploy with Docker on a NAS or server and import playlists you are entitled to use to manage channels and guides in one place.",
    "tagline_tw": "IPTV 播放列表與頻道管理中心",
    "intro_tw": "Dispatcharr 是自建的 IPTV 與流媒體管理中心，把多個播放列表、頻道和節目單收進一個網頁後臺統一整理，再分發給盒子和其他播放器使用。頻道分組、去重、節目單匹配、使用者管理這些在播放器裡做很痛苦的事，在它這裡都是正經的管理功能。適合源不止一個、家裡裝置又多的使用者，整理一次，到處可用。必須說清：它不含任何頻道源，只管理你匯入的列表，源必須自備且合法，本站不提供任何頻道。部署在 NAS 或伺服器上，Docker 起步，資源佔用比輕量代理大一些，老裝置先掂量。專案更新活躍，功能面寬，第一次配置建議對照官方文件慢慢來，別一次匯入全部再回頭排錯。",
-   "install_tw": "在 NAS 或伺服器上用 Docker 部署，匯入自己有權使用的播放列表後統一管理頻道與節目單。"
+   "install_tw": "在 NAS 或伺服器上用 Docker 部署，匯入自己有權使用的播放列表後統一管理頻道與節目單。",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "obs-studio",
@@ -3234,7 +3868,12 @@
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e472484e0fb3",
    "quark_pwd": "MWsy",
-   "quark_split": true
+   "quark_split": true,
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "mediamtx",
@@ -3256,7 +3895,12 @@
    "baidu_version": "v1.22.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/13d94137e8e1",
-   "quark_pwd": "WxCy"
+   "quark_pwd": "WxCy",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "xtra",
@@ -3278,7 +3922,11 @@
    "baidu_version": "latest",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/412a96e8dfa3",
-   "quark_pwd": "9mv3"
+   "quark_pwd": "9mv3",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "slug": "rustdesk",
@@ -3300,7 +3948,14 @@
    "baidu_version": "1.5.5",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f71797ec756b",
-   "quark_pwd": "VUB4"
+   "quark_pwd": "VUB4",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "avnc",
@@ -3322,7 +3977,10 @@
    "baidu_version": "v3.3.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/277ecc897ea1",
-   "quark_pwd": "5eyr"
+   "quark_pwd": "5eyr",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "droidvnc-ng",
@@ -3344,7 +4002,11 @@
    "baidu_version": "v2.22.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/a80188f477ff",
-   "quark_pwd": "h5sc"
+   "quark_pwd": "h5sc",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "slug": "deskflow",
@@ -3366,7 +4028,12 @@
    "baidu_version": "v1.27.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/407c87c39458",
-   "quark_pwd": "p3QE"
+   "quark_pwd": "p3QE",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "wifi-analyzer",
@@ -3388,7 +4055,10 @@
    "baidu_version": "V3.3.1-F-DROID",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/d034f6e763e4",
-   "quark_pwd": "qdYP"
+   "quark_pwd": "qdYP",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "iperf3",
@@ -3410,7 +4080,12 @@
    "baidu_version": "3.22.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/527b29a9c78e",
-   "quark_pwd": "aB5t"
+   "quark_pwd": "aB5t",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "librespeed",
@@ -3432,7 +4107,10 @@
    "baidu_version": "v6.3.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/df8a6c6cd747",
-   "quark_pwd": "W9jK"
+   "quark_pwd": "W9jK",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "slug": "croc",
@@ -3454,7 +4132,12 @@
    "baidu_version": "v11.7.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b17cb13b8ee2",
-   "quark_pwd": "qTNd"
+   "quark_pwd": "qTNd",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "magic-wormhole",
@@ -3476,7 +4159,12 @@
    "baidu_version": "0.25.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/ee1492d1b7bf",
-   "quark_pwd": "CstL"
+   "quark_pwd": "CstL",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "syncthing",
@@ -3498,7 +4186,12 @@
    "baidu_version": "v2.2.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f3c37ed209f8",
-   "quark_pwd": "QHM4"
+   "quark_pwd": "QHM4",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "handbrake",
@@ -3520,7 +4213,12 @@
    "baidu_version": "1.11.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b3ca542a8901",
-   "quark_pwd": "QwZc"
+   "quark_pwd": "QwZc",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "losslesscut",
@@ -3540,7 +4238,12 @@
    "baidu_share_url": "https://pan.baidu.com/s/1QO8RwzHuMPv8Rl11LvJyLA",
    "baidu_pwd": "dve3",
    "baidu_version": "v3.70.2",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "home-assistant",
@@ -3562,7 +4265,11 @@
    "baidu_version": "2026.12.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/5b9d9cae482f",
-   "quark_pwd": "4ar7"
+   "quark_pwd": "4ar7",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "duplicati",
@@ -3584,7 +4291,13 @@
    "baidu_version": "v2.4.1.2_stable_2026-11-30",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/63ce7649cfe1",
-   "quark_pwd": "534G"
+   "quark_pwd": "534G",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "kopia",
@@ -3607,7 +4320,12 @@
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/197f06091b30",
    "quark_pwd": "vzTQ",
-   "quark_split": true
+   "quark_split": true,
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "restic",
@@ -3629,7 +4347,12 @@
    "baidu_version": "v0.20.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c8fe7afa226f",
-   "quark_pwd": "u6gG"
+   "quark_pwd": "u6gG",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "seafile-server",
@@ -3651,7 +4374,11 @@
    "baidu_version": "12.0.14",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/2126f8195364",
-   "quark_pwd": "xUq1"
+   "quark_pwd": "xUq1",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "nextcloud-server",
@@ -3671,7 +4398,11 @@
    "baidu_share_url": "https://pan.baidu.com/s/1tD2eBYXSMxvaPiHXqOkGRQ",
    "baidu_pwd": "2aei",
    "baidu_version": "35.0.4",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "photoprism",
@@ -3691,7 +4422,11 @@
    "baidu_share_url": "https://pan.baidu.com/s/1IoZm9u6v1_q8rRV6Q0UmNA",
    "baidu_pwd": "vu3d",
    "baidu_version": "261029-963b58c50",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "librera-reader",
@@ -3713,7 +4448,10 @@
    "baidu_version": "10.2.36",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c7fe90f67878",
-   "quark_pwd": "AeJE"
+   "quark_pwd": "AeJE",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "calibre-web",
@@ -3735,7 +4473,12 @@
    "baidu_version": "0.6.28",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/2d30b246fd23",
-   "quark_pwd": "wvck"
+   "quark_pwd": "wvck",
+   "platforms": [
+    "windows",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "kavita",
@@ -3757,7 +4500,13 @@
    "baidu_version": "v0.9.1.4",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/2aebf6b6cbb8",
-   "quark_pwd": "MAEZ"
+   "quark_pwd": "MAEZ",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "stirling-pdf",
@@ -3777,7 +4526,13 @@
    "baidu_share_url": "https://pan.baidu.com/s/19SfZJGJYvfq2yX_f7sCB7A",
    "baidu_pwd": "wz4s",
    "baidu_version": "v3.6.1",
-   "baidu_synced": "2026-12-16"
+   "baidu_synced": "2026-12-16",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "simple-tv-launcher",
@@ -3799,7 +4554,10 @@
    "baidu_version": "v2.0.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/f9304474483d",
-   "quark_pwd": "xCAX"
+   "quark_pwd": "xCAX",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "slug": "leankeyboard",
@@ -3821,7 +4579,10 @@
    "baidu_version": "6.1.31",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/bea850296beb",
-   "quark_pwd": "vDDr"
+   "quark_pwd": "vDDr",
+   "platforms": [
+    "android-tv"
+   ]
   },
   {
    "slug": "fcitx5-android",
@@ -3843,7 +4604,10 @@
    "baidu_version": "0.1.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/720886186dfe",
-   "quark_pwd": "zPxR"
+   "quark_pwd": "zPxR",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "aurora-store",
@@ -3866,7 +4630,10 @@
    "baidu_version": "4.8.4",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e1c2dc61600f",
-   "quark_pwd": "R6iq"
+   "quark_pwd": "R6iq",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "neo-store",
@@ -3888,7 +4655,10 @@
    "baidu_version": "1.3.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/0e3e400aa9e5",
-   "quark_pwd": "ncjs"
+   "quark_pwd": "ncjs",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "canta",
@@ -3910,7 +4680,11 @@
    "baidu_version": "v4.1.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/b86985175ab3",
-   "quark_pwd": "sRyp"
+   "quark_pwd": "sRyp",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "slug": "shelter",
@@ -3932,7 +4706,10 @@
    "baidu_version": "1.9.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/2924fb3692fc",
-   "quark_pwd": "KTx1"
+   "quark_pwd": "KTx1",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "neo-backup",
@@ -3954,7 +4731,10 @@
    "baidu_version": "8.4.0-1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/c7b28eb43067",
-   "quark_pwd": "qrNw"
+   "quark_pwd": "qrNw",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "vector",
@@ -3976,7 +4756,10 @@
    "baidu_version": "v2.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/9b77355926a0",
-   "quark_pwd": "C1Gr"
+   "quark_pwd": "C1Gr",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "mmrl",
@@ -3998,7 +4781,10 @@
    "baidu_version": "v34412",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/95ed86f7387a",
-   "quark_pwd": "9bvb"
+   "quark_pwd": "9bvb",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "key-mapper",
@@ -4020,7 +4806,11 @@
    "baidu_version": "v4.7.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/718c3f6d72bd",
-   "quark_pwd": "Ewpw"
+   "quark_pwd": "Ewpw",
+   "platforms": [
+    "android-tv",
+    "android-phone"
+   ]
   },
   {
    "slug": "trackercontrol",
@@ -4042,7 +4832,10 @@
    "baidu_version": "2026110101",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/53c84854ad8d",
-   "quark_pwd": "5KMJ"
+   "quark_pwd": "5KMJ",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "invizible-pro",
@@ -4064,7 +4857,10 @@
    "baidu_version": "v2.7.9-beta",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/e3b5092e5365",
-   "quark_pwd": "weDx"
+   "quark_pwd": "weDx",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "bitwarden",
@@ -4087,7 +4883,15 @@
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/3117c5882c87",
    "quark_pwd": "x13b",
-   "quark_split": true
+   "quark_split": true,
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ]
   },
   {
    "slug": "keepassdx",
@@ -4109,7 +4913,10 @@
    "baidu_version": "4.6.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/84f064b67402",
-   "quark_pwd": "rTny"
+   "quark_pwd": "rTny",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "aegis",
@@ -4131,7 +4938,10 @@
    "baidu_version": "v3.4.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/bbb86ff0fc75",
-   "quark_pwd": "UUMb"
+   "quark_pwd": "UUMb",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "breezy-weather",
@@ -4153,7 +4963,10 @@
    "baidu_version": "v6.2.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/3f6144957ec3",
-   "quark_pwd": "D8uz"
+   "quark_pwd": "D8uz",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "fossify-clock",
@@ -4175,7 +4988,10 @@
    "baidu_version": "1.6.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/4acd4a156bf7",
-   "quark_pwd": "Mg2X"
+   "quark_pwd": "Mg2X",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "muzei",
@@ -4197,7 +5013,10 @@
    "baidu_version": "3.7.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/da1d6577ea65",
-   "quark_pwd": "51AA"
+   "quark_pwd": "51AA",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "ankidroid",
@@ -4219,7 +5038,10 @@
    "baidu_version": "v2.25.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/8bea10fccf71",
-   "quark_pwd": "1mx3"
+   "quark_pwd": "1mx3",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "gcompris",
@@ -4241,7 +5063,13 @@
    "baidu_version": "26.2",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/80269a33a696",
-   "quark_pwd": "YwP7"
+   "quark_pwd": "YwP7",
+   "platforms": [
+    "android-phone",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "kiwix",
@@ -4263,7 +5091,14 @@
    "baidu_version": "4.0.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/be0f3ca4468d",
-   "quark_pwd": "PSpt"
+   "quark_pwd": "PSpt",
+   "platforms": [
+    "android-phone",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+   ]
   },
   {
    "slug": "opentracks",
@@ -4285,7 +5120,10 @@
    "baidu_version": "v4.22.0",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/0c4d8a757a37",
-   "quark_pwd": "LAPP"
+   "quark_pwd": "LAPP",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "fitotrack",
@@ -4307,7 +5145,10 @@
    "baidu_version": "v16.3",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/fc3bd8cade83",
-   "quark_pwd": "hxYF"
+   "quark_pwd": "hxYF",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "slug": "gadgetbridge",
@@ -4329,7 +5170,10 @@
    "baidu_version": "2026.11.1",
    "baidu_synced": "2026-12-16",
    "quark_share_url": "https://pan.quark.cn/s/3581a74d64e3",
-   "quark_pwd": "kwGF"
+   "quark_pwd": "kwGF",
+   "platforms": [
+    "android-phone"
+   ]
   },
   {
    "category": "点播",
@@ -4351,7 +5195,11 @@
    "baidu_version": "v1.6.0",
    "baidu_synced": "2026-12-22",
    "quark_share_url": "https://pan.quark.cn/s/318d51c09be2",
-   "quark_pwd": ""
+   "quark_pwd": "",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
   }
  ],
  "categories": [

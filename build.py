@@ -47,6 +47,12 @@ UI = {
                site_name="TVBox 开源应用",
                title_home="TVBox 开源应用 - 电视盒子与 Android TV 开源应用目录",
                desc_home="为电视盒子与 Android TV 精选的开源应用目录：中文介绍、版本同步、下载直达开发者官方 Release。",
+               plat_all="全部平台", plat_label="平台", cat_label="功能", by_device="按设备找",
+               plat_note="网盘镜像多为安卓安装包；Windows / macOS / Linux / iOS 版请走上方官方下载。",
+               supports="支持平台", plat_h1="{plat} 能装的开源应用",
+               plat_intro="目录 {total} 个应用里，这 {n} 个有官方 {plat} 版。下载直达开发者官方 Release；网盘镜像多为安卓包，{plat} 版请走官方下载。",
+               plat_title="{plat} 开源应用 - TVBox 开源应用目录",
+               plat_desc="{n} 个有官方 {plat} 版的开源应用：中文介绍、版本每日同步、下载直达开发者官方 Release。",
                not_found="页面不存在", back="回应用目录"),
     "en": dict(logo_span="Open-Source Apps", nav_home="Home", nav_dir="Apps", nav_live="Live TV", nav_vod="VOD Config", nav_forum="Community", nav_tut="Tutorials",
                nav_gh="GitHub", h1="Open-Source Apps for TV Boxes & Android TV",
@@ -69,6 +75,12 @@ UI = {
                site_name="TVBox Open-Source Apps",
                title_home="TVBox Open-Source Apps — App Directory for TV Boxes & Android TV",
                desc_home="Hand-picked open-source apps for TV boxes and Android TV: English write-ups, daily version sync, downloads straight from official GitHub releases.",
+               plat_all="All platforms", plat_label="Platform", cat_label="Category", by_device="Browse by device",
+               plat_note="Netdisk mirrors are mostly Android packages; for Windows / macOS / Linux / iOS, use the official download above.",
+               supports="Platforms", plat_h1="Open-source apps for {plat}",
+               plat_intro="{n} of the {total} apps in this directory ship an official {plat} build. Downloads go to the developer's official release; netdisk mirrors are mostly Android packages, so use the official download for {plat}.",
+               plat_title="{plat} Open-Source Apps - TVBox App Directory",
+               plat_desc="{n} open-source apps with an official {plat} build: English write-ups, daily version sync, downloads from official releases.",
                not_found="Page not found", back="Back to the directory"),
     "tw": dict(logo_span="開源應用", nav_home="首頁", nav_dir="應用", nav_live="直播源", nav_vod="點播接口", nav_forum="社群", nav_tut="知識教程",
                nav_gh="GitHub 開源", h1="電視盒子開源應用目錄",
@@ -91,8 +103,55 @@ UI = {
                site_name="TVBox 開源應用",
                title_home="TVBox 開源應用 - 電視盒子與 Android TV 開源應用目錄",
                desc_home="為電視盒子與 Android TV 精選的開源應用目錄：繁體介紹、版本同步、下載直達開發者官方 Release。",
+               plat_all="全部平台", plat_label="平台", cat_label="功能", by_device="按裝置找",
+               plat_note="網盤鏡像多為安卓安裝包；Windows / macOS / Linux / iOS 版請走上方官方下載。",
+               supports="支援平台", plat_h1="{plat} 能裝的開源應用",
+               plat_intro="目錄 {total} 個應用裡，這 {n} 個有官方 {plat} 版。下載直達開發者官方 Release；網盤鏡像多為安卓包，{plat} 版請走官方下載。",
+               plat_title="{plat} 開源應用 - TVBox 開源應用目錄",
+               plat_desc="{n} 個有官方 {plat} 版的開源應用：繁體介紹、版本每日同步、下載直達開發者官方 Release。",
                not_found="頁面不存在", back="回應用目錄"),
 }
+
+# 平台分类 2026-12-27：多选标签与功能分类并存；apps.json platforms 人工标注，
+# sync 存 Release 资产名后自动补桌面/iOS（冲突纠错表 PLATFORM_REMOVE）
+PLATFORMS = ["android-tv", "android-phone", "ios", "apple-tv", "windows", "macos", "linux", "web"]
+PLAT_LABEL = {
+ "zh": {"android-tv": "Android电视", "android-phone": "安卓手机", "ios": "iPhone/iPad", "apple-tv": "Apple TV",
+        "windows": "Windows", "macos": "macOS", "linux": "Linux", "web": "网页/自托管"},
+ "en": {"android-tv": "Android TV", "android-phone": "Android Phone", "ios": "iPhone/iPad", "apple-tv": "Apple TV",
+        "windows": "Windows", "macos": "macOS", "linux": "Linux", "web": "Web / Self-hosted"},
+ "tw": {"android-tv": "Android電視", "android-phone": "安卓手機", "ios": "iPhone/iPad", "apple-tv": "Apple TV",
+        "windows": "Windows", "macos": "macOS", "linux": "Linux", "web": "網頁/自架"},
+}
+PLAT_LANDING = ["windows", "macos", "android-phone", "ios", "linux", "web"]  # Apple TV/Android电视只做标签
+PLAT_SEARCH = {"android-tv": "android tv 电视 盒子 tvbox", "android-phone": "android 手机 安卓",
+               "ios": "ios iphone ipad 苹果", "apple-tv": "apple tv tvos 苹果电视",
+               "windows": "windows win 电脑", "macos": "macos mac 苹果电脑", "linux": "linux",
+               "web": "web 网页 自托管 docker nas"}
+PLATFORM_REMOVE = {"kernelsu": ["windows", "macos", "linux"], "sunshine": ["android-phone"]}
+
+def auto_platforms(assets):
+    import re as _re
+    out = set()
+    for name in assets or []:
+        n = name.lower()
+        if n.endswith((".sha256", ".sha512", ".sig", ".asc", ".txt", ".json", ".blockmap", ".yml", ".yaml")):
+            continue
+        if n.endswith((".exe", ".msi", ".msix", ".appx")) or (_re.search(r"(?<![a-z])win(dows|32|64|-|_|\.)", n) and "darwin" not in n):
+            out.add("windows")
+        if n.endswith((".dmg", ".pkg")) or "macos" in n or "darwin" in n or _re.search(r"(?<![a-z])osx", n) or "-mac" in n or "_mac" in n:
+            out.add("macos")
+        if n.endswith((".appimage", ".deb", ".rpm", ".flatpak")) or "linux" in n:
+            out.add("linux")
+        if n.endswith(".ipa") or _re.search(r"(?<![a-z])ios(?![a-z])", n):
+            out.add("ios")
+    return out
+
+def app_platforms(app, cache_entry):
+    plats = set(app.get("platforms") or [])
+    plats |= auto_platforms((cache_entry or {}).get("assets"))
+    plats -= set(PLATFORM_REMOVE.get(app["slug"], []))
+    return [x for x in PLATFORMS if x in plats]
 
 def short_code(slug):
     # gap3 2026-12-21: stable numeric short code, whitelist in www go.php
@@ -136,6 +195,7 @@ def sync(apps, cache):
             entry["updated"] = (rel.get("published_at") or "")[:10] or entry.get("updated", "")
             entry["release_url"] = rel.get("html_url", "")
             entry["no_release"] = False
+            entry["assets"] = [a.get("name", "") for a in rel.get("assets") or []]
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 # 仓库无 Release：标记降级，构建时下载按钮改指仓库主页，
@@ -204,17 +264,19 @@ def head(title, desc, url, site, lang, path, extra=""):
 <meta property="og:site_name" content="{esc(ui['site_name'])}">
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
 <link rel="apple-touch-icon" href="{esc(site['main_site'])}/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=20261222c">{extra}</head><body>
+<link rel="stylesheet" href="/assets/style.css?v=20261227a">{extra}</head><body>
 <header class="top"><a class="logo" href="{p}/">TVBox <span>{esc(ui['logo_span'])}</span></a>
 <nav><a href="{esc(site['main_site'])}/">{esc(ui['nav_home'])}</a><a class="on" aria-current="page" href="{p}/">{esc(ui['nav_dir'])}</a><a href="https://yuan.tvbox.org{p}/">{esc(ui['nav_live'])}</a><a href="{esc(site['main_site'])}{p}/portal/">{esc(ui['nav_vod'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a></nav><span class="langsw">{switch}</span></header>"""
 
 def foot(site, lang):
     ui = UI[lang]
     p = LANGS[lang]["prefix"]
+    trust = {'zh': ('关于我们','联系我们','隐私政策'), 'en': ('About','Contact','Privacy'), 'tw': ('關於我們','聯絡我們','隱私政策')}[lang]
     return f"""<footer><p>{esc(ui['cross'])} <a href="https://yuan.tvbox.org{p}/">{esc(ui['nav_live'])}</a> · <a href="{esc(site['main_site'])}{p}/portal/">{esc(ui['nav_vod'])}</a></p>
 <p>{esc(ui['foot1'])}</p>
+<p><a href="{esc(site['main_site'])}{p}/about/">{trust[0]}</a> · <a href="{esc(site['main_site'])}{p}/contact/">{trust[1]}</a> · <a href="{esc(site['main_site'])}{p}/privacy/">{trust[2]}</a></p>
 <p><a href="{esc(site['main_site'])}">{esc(ui['foot2'])}</a> · {esc(ui['foot3'])}</p></footer>
-<script src="/assets/app.js?v=20261222c"></script><script>/* tvb lang inherit 2026-12-20: choice in .tvbox.org cookie, nav links follow; no auto-redirect */
+<script src="/assets/app.js?v=20261227a"></script><script>/* tvb lang inherit 2026-12-20: choice in .tvbox.org cookie, nav links follow; no auto-redirect */
 (function(){{document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[data-lang]');if(a)document.cookie='tvb_lang='+a.getAttribute('data-lang')+'; domain=.tvbox.org; path=/; max-age=31536000; SameSite=Lax';}});
 var m=document.cookie.match(/(?:^|; )tvb_lang=(zh|en|tw)/);if(!m)return;var p=m[1]==='zh'?'':'/'+m[1];
 document.querySelectorAll('header.top nav a').forEach(function(a){{try{{var u=new URL(a.href);
@@ -234,29 +296,65 @@ def build(cfg, cache):
         ui, p = UI[lang], lcfg["prefix"]
         outdir = DIST / p.strip("/") if p else DIST
         (outdir / "app").mkdir(parents=True, exist_ok=True)
-        cards = []
-        for app in apps:
+        def card_html(app):
             c = cache.get(app["slug"], {})
             owner = app["repo"].split("/")[0]
             icon = f"/assets/icons/{app['slug']}.png" if (ROOT/"assets"/"icons"/f"{app['slug']}.png").exists() else f"https://github.com/{owner}.png?size=128"
             tagline = field(app, lang, "tagline")
-            cards.append(f"""<article class="card" data-cat="{esc(cat_label(app['category'], lang))}" data-name="{esc(app['name'].lower())} {esc(tagline)} {esc(app['tagline'])}">
+            plats = app_platforms(app, c)
+            badges = "".join(f'<span class="ptag" data-plat="{x}">{esc(PLAT_LABEL[lang][x])}</span>' for x in plats)
+            search = " ".join([app['name'].lower(), tagline, app['tagline']] + [PLAT_SEARCH[x] for x in plats])
+            return f"""<article class="card" data-cat="{esc(cat_label(app['category'], lang))}" data-plat="{' '.join(plats)}" data-name="{esc(search)}">
 <a class="card-main" href="{p}/app/{app['slug']}.html"><img class="icon" src="{icon}" alt="{esc(ui['icon_alt'].format(name=app['name']))}" loading="lazy">
 <div><h2>{esc(app['name'])}</h2><p>{esc(tagline)}</p></div></a>
-<div class="meta"><span class="tag">{esc(cat_label(app['category'], lang))}</span><span>★ {stars_fmt(c.get('stars'))}</span><span>{esc(c.get('version') or ui['see_dl'])}</span></div></article>""")
+<div class="meta"><span class="tag">{esc(cat_label(app['category'], lang))}</span><span>★ {stars_fmt(c.get('stars'))}</span><span>{esc(c.get('version') or ui['see_dl'])}</span></div>
+<div class="platbadges">{badges}</div></article>"""
+        cards = [card_html(a) for a in apps]
         cats = f'<button data-filter="*">{esc(ui["all"])}</button>' + "".join(
             f'<button data-filter="{esc(cat_label(x, lang))}">{esc(cat_label(x, lang))}</button>' for x in cfg["categories"])
+        plat_btns = f'<button data-plat="*">{esc(ui["plat_all"])}</button>' + "".join(
+            f'<button data-plat="{x}">{esc(PLAT_LABEL[lang][x])}</button>' for x in PLATFORMS)
+        device_entry = " · ".join(
+            [f'<a href="{p}/?platform=android-tv">{esc(PLAT_LABEL[lang]["android-tv"])}</a>'] +
+            [f'<a href="{p}/platform/{x}/">{esc(PLAT_LABEL[lang][x])}</a>' for x in PLAT_LANDING] +
+            [f'<a href="{p}/?platform=apple-tv">{esc(PLAT_LABEL[lang]["apple-tv"])}</a>'])
         index = head(ui["title_home"], ui["desc_home"], f"{site['domain']}{p}/", site, lang, "/") + f"""
 <main><section class="hero"><h1>{esc(ui['h1'])}</h1>
 <p>{esc(ui['hero'].format(n=len(apps)))}</p>
-<div class="tools"><input id="q" type="search" placeholder="{esc(ui['search_ph'])}" aria-label="{esc(ui['search_ph'])}">
-<div class="filters">{cats}</div></div></section>
+<p class="device-entry">{esc(ui['by_device'])}：{device_entry}</p>
+<div class="tools"><input id="q" type="search" placeholder="{esc(ui['search_ph'])}" aria-label="{esc(ui['search_ph'])}"></div>
+<div class="filter-row"><span class="filter-label">{esc(ui['plat_label'])}</span><div class="filters filters-plat">{plat_btns}</div></div>
+<div class="filter-row"><span class="filter-label">{esc(ui['cat_label'])}</span><div class="filters filters-cat">{cats}</div></div></section>
 <section class="grid">{''.join(cards)}</section>
 {AD_SLOT}
 <p class="morewrap"><button id="more" type="button" data-more="{esc(ui['more'])}" data-more-left="{esc(ui['more_left'])}">{esc(ui['more'])}</button></p>
 <p class="empty" hidden>{esc(ui['empty'])}</p></main>""" + foot(site, lang)
         (outdir / "index.html").write_text(index, encoding="utf-8")
         urls.append("/")
+
+        # 平台落地页（6 个，三语）：平台行链到各落地页，功能筛选页内叠加
+        for plat in PLAT_LANDING:
+            members = [a for a in apps if plat in app_platforms(a, cache.get(a["slug"], {}))]
+            label = PLAT_LABEL[lang][plat]
+            path = f"/platform/{plat}/"
+            plat_links = f'<a class="pbtn" href="{p}/">{esc(ui["plat_all"])}</a>' + "".join(
+                f'<a class="pbtn{" on" if x == plat else ""}" href="{p}/platform/{x}/">{esc(PLAT_LABEL[lang][x])}</a>'
+                for x in PLATFORMS if x in PLAT_LANDING)
+            page = head(ui["plat_title"].format(plat=label),
+                        ui["plat_desc"].format(plat=label, n=len(members)),
+                        f"{site['domain']}{p}{path}", site, lang, path) + f"""
+<main data-default-plat="{plat}"><section class="hero"><h1>{esc(ui['plat_h1'].format(plat=label))}</h1>
+<p>{esc(ui['plat_intro'].format(plat=label, n=len(members), total=len(apps)))}</p>
+<div class="tools"><input id="q" type="search" placeholder="{esc(ui['search_ph'])}" aria-label="{esc(ui['search_ph'])}"></div>
+<div class="filter-row"><span class="filter-label">{esc(ui['plat_label'])}</span><div class="filters">{plat_links}</div></div>
+<div class="filter-row"><span class="filter-label">{esc(ui['cat_label'])}</span><div class="filters filters-cat">{cats}</div></div></section>
+<section class="grid">{''.join(card_html(a) for a in members)}</section>
+{AD_SLOT}
+<p class="morewrap"><button id="more" type="button" data-more="{esc(ui['more'])}" data-more-left="{esc(ui['more_left'])}">{esc(ui['more'])}</button></p>
+<p class="empty" hidden>{esc(ui['empty'])}</p></main>""" + foot(site, lang)
+            (outdir / "platform" / plat).mkdir(parents=True, exist_ok=True)
+            (outdir / "platform" / plat / "index.html").write_text(page, encoding="utf-8")
+            urls.append(path)
 
         for app in apps:
             c = cache.get(app["slug"], {})
@@ -297,10 +395,14 @@ def build(cfg, cache):
                              if forum_url else "")
                 forum_note = f'<p class="note">{esc(ui["forum_note"])}</p>' if forum_url else ""
             tagline, intro, install = (field(app, lang, k) for k in ("tagline", "intro", "install"))
+            plats = app_platforms(app, c)
+            plat_badges = "".join(f'<span class="ptag">{esc(PLAT_LABEL[lang][x])}</span>' for x in plats)
+            if (baidu_url or quark_url) and set(plats) & {"windows", "macos", "linux", "ios"}:
+                forum_note += f'<p class="note">{esc(ui["plat_note"])}</p>' 
             path = f"/app/{app['slug']}.html"
             ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": app["name"],
                   "applicationCategory": cat_label(app["category"], lang),
-                  "operatingSystem": "Android TV / Android",
+                  "operatingSystem": ", ".join(PLAT_LABEL["en"][x] for x in plats) or "Android TV / Android",
                   "softwareVersion": c.get("version", ""), "license": c.get("license", ""),
                   "inLanguage": lcfg["html_lang"],
                   "url": f"{site['domain']}{p}{path}", "downloadUrl": dl,
@@ -313,7 +415,8 @@ def build(cfg, cache):
 <div><h1>{esc(app['name'])}</h1><p class="tagline">{esc(tagline)}</p>
 <div class="meta"><span class="tag">{esc(cat_label(app['category'], lang))}</span><span>★ {stars_fmt(c.get('stars'))}</span>
 <span>{esc(ui['version'])} {esc(c.get('version') or ui['see_dl'])}</span><span>{esc(ui['updated'])} {esc(c.get('updated') or c.get('pushed_at') or '-')}</span>
-<span>{esc(c.get('license') or ui['license'])}</span></div></div></div>
+<span>{esc(c.get('license') or ui['license'])}</span></div>
+<div class="platbadges detail-plats"><span class="filter-label">{esc(ui['supports'])}</span>{plat_badges}</div></div></div>
 <img class="banner" src="{banner}" alt="{esc(ui['banner_alt'].format(name=app['name']))}" loading="lazy">
 {AD_SLOT}
 <section><h2>{esc(ui['about'])}</h2><p>{esc(intro)}</p></section>
