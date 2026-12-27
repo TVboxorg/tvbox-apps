@@ -78,7 +78,9 @@
     "ios",
     "windows",
     "macos"
-   ]
+   ],
+   "screenshot": "/assets/screens/cupo-x.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/kbykb/CupO-X/HEAD/docs/assets/02_browse_theater.png"
   },
   {
    "category": "点播",
@@ -103,7 +105,9 @@
    "quark_pwd": "hY4m",
    "platforms": [
     "android-tv"
-   ]
+   ],
+   "screenshot": "/assets/screens/smarttube.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/yuliskov/SmartTube/HEAD/images/browse_home.png"
   },
   {
    "category": "点播",
@@ -153,7 +157,9 @@
    "quark_pwd": "dbMH",
    "platforms": [
     "android-phone"
-   ]
+   ],
+   "screenshot": "/assets/screens/newpipe.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/HEAD/fastlane/metadata/android/en-US/images/tenInchScreenshots/09.png"
   },
   {
    "category": "直播",
@@ -182,7 +188,9 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "screenshot": "/assets/screens/kodi.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/docs/resources/kodi.gif"
   },
   {
    "category": "直播",
@@ -208,7 +216,9 @@
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/tvheadend.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/tvheadend/tvheadend/master/src/webui/static/img/epg.png"
   },
   {
    "category": "工具",
@@ -570,7 +580,9 @@
    "quark_pwd": "gReX",
    "platforms": [
     "android-phone"
-   ]
+   ],
+   "screenshot": "/assets/screens/findroid.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/jarnedemeulemeester/findroid/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png"
   },
   {
    "name": "Nova Video Player",
@@ -672,7 +684,9 @@
    "quark_pwd": "B1yN",
    "platforms": [
     "android-phone"
-   ]
+   ],
+   "screenshot": "/assets/screens/libretube.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/libre-tube/LibreTube/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_1.jpg"
   },
   {
    "name": "PipePipe",
@@ -697,7 +711,9 @@
    "quark_pwd": "mskk",
    "platforms": [
     "android-phone"
-   ]
+   ],
+   "screenshot": "/assets/screens/pipepipe.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/InfinityLoop1308/PipePipe/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01-player.png"
   },
   {
    "name": "Moonlight Android",
@@ -777,7 +793,9 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "screenshot": "/assets/screens/freetube.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/FreeTubeApp/FreeTubeApp.io/master/src/images/FreeTube1.png"
   },
   {
    "name": "Invidious",
@@ -796,7 +814,9 @@
    "install_tw": "在伺服器或 NAS 上按官方文件用 Docker 部署，盒子瀏覽器開啟自建例項地址即可觀看。",
    "platforms": [
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/invidious.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/iv-org/invidious/HEAD/screenshots/01_player.png"
   },
   {
    "name": "PeerTube",
@@ -821,7 +841,9 @@
    "quark_pwd": "Ls9V",
    "platforms": [
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/peertube.jpg",
+   "screenshot_source": "https://asso.framasoft.org/pic/wI6n1YIH/hKfCL8Xi.png"
   },
   {
    "name": "Owncast",
@@ -848,7 +870,9 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/owncast.jpg",
+   "screenshot_source": "https://owncast.online/images/owncast-splash.png"
   },
   {
    "name": "Streamlink",
@@ -3309,7 +3333,9 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "screenshot": "/assets/screens/piliplus.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/HEAD/assets/screenshots/main_screen.png"
   },
   {
    "slug": "bilipai",
@@ -3334,7 +3360,9 @@
    "quark_pwd": "VxQ8",
    "platforms": [
     "android-phone"
-   ]
+   ],
+   "screenshot": "/assets/screens/bilipai.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/jay3-yy/BiliPai/HEAD/docs/images/screenshot-glass-1.png"
   },
   {
    "slug": "kazumi",
@@ -3363,7 +3391,9 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "screenshot": "/assets/screens/kazumi.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/Predidit/Kazumi/HEAD/static/screenshot/img_1.png"
   },
   {
    "slug": "animeko",
@@ -3391,7 +3421,9 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "screenshot": "/assets/screens/animeko.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/open-ani/animeko/HEAD/.readme/images/features/pc-home.png"
   },
   {
    "slug": "wholphin",
@@ -3416,7 +3448,9 @@
    "quark_pwd": "gzkp",
    "platforms": [
     "android-tv"
-   ]
+   ],
+   "screenshot": "/assets/screens/wholphin.jpg",
+   "screenshot_source": "https://github.com/user-attachments/assets/62bb1703-abdf-4154-9054-e00b6ceb57b5"
   },
   {
    "slug": "streamyfin",
@@ -3440,7 +3474,9 @@
    "platforms": [
     "android-phone",
     "ios"
-   ]
+   ],
+   "screenshot": "/assets/screens/streamyfin.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/streamyfin/streamyfin/HEAD/assets/images/screenshots/01-home.png"
   },
   {
    "slug": "fladder",
@@ -3469,7 +3505,9 @@
     "windows",
     "macos",
     "linux"
-   ]
+   ],
+   "screenshot": "/assets/screens/fladder.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Tablet/Dashboard.png?raw=true"
   },
   {
    "slug": "universal-media-server",
@@ -3573,7 +3611,9 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/bazarr.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/morpheus65535/bazarr/HEAD/screenshot/bazarr-screenshot.png"
   },
   {
    "slug": "subtitle-edit",
@@ -3628,7 +3668,9 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/audiobookshelf-server.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/master/images/DemoLibrary.png"
   },
   {
    "slug": "seerr",
@@ -3648,7 +3690,9 @@
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/seerr.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/seerr-team/seerr/HEAD/public/preview.jpg"
   },
   {
    "slug": "swiftfin",
@@ -3718,7 +3762,9 @@
    "quark_pwd": "qvtN",
    "platforms": [
     "macos"
-   ]
+   ],
+   "screenshot": "/assets/screens/iina.jpg",
+   "screenshot_source": "https://iina.io/img/blog/150-release/plugin-store.png"
   },
   {
    "slug": "komga",
@@ -3771,7 +3817,9 @@
    "quark_pwd": "scKg",
    "platforms": [
     "android-tv"
-   ]
+   ],
+   "screenshot": "/assets/screens/owntv.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/ahXN00/OwnTV/HEAD/extras/screenshots/Home.png"
   },
   {
    "slug": "iptvnator",
@@ -3797,7 +3845,9 @@
     "macos",
     "linux",
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/iptvnator.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/4gray/iptvnator/HEAD/apps/website/public/screenshots/screenshot-player.webp"
   },
   {
    "slug": "threadfin",
@@ -3845,7 +3895,9 @@
    "platforms": [
     "linux",
     "web"
-   ]
+   ],
+   "screenshot": "/assets/screens/dispatcharr.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/Dispatcharr/Dispatcharr/HEAD/docs/images/channels.png"
   },
   {
    "slug": "obs-studio",
@@ -5199,7 +5251,889 @@
    "platforms": [
     "windows",
     "macos"
-   ]
+   ],
+   "screenshot": "/assets/screens/xiugou-tv.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/qfw66/xiugou-tv/HEAD/assets/snapshot/home.png"
+  },
+  {
+   "slug": "vlc-ios",
+   "name": "VLC for iOS/tvOS",
+   "repo": "videolan/vlc-ios",
+   "category": "工具",
+   "platforms": [
+    "ios",
+    "apple-tv"
+   ],
+   "download_url": "https://apps.apple.com/app/vlc-media-player/id650377962",
+   "tagline": "VideoLAN 官方的 iPhone 与 Apple TV 万能播放器",
+   "tagline_en": "VideoLAN's official do-it-all player for iPhone and Apple TV",
+   "tagline_tw": "VideoLAN 官方的 iPhone 與 Apple TV 萬能播放器",
+   "intro": "VLC for iOS/tvOS 是 VideoLAN 官方维护的 Apple 端版本，和桌面版、安卓版同属一个家族，仓库在 GitHub 上是官方镜像，主仓在 VideoLAN 自己的 GitLab。它不提供任何影视内容，价值在于解码能力：本地导入的文件、局域网共享里的视频、自己有权使用的网络流地址，都能交给它播，冷门封装和字幕轨也不用先转码。在 Apple TV 上它补的是系统自带播放器管不到的那块——NAS 里存的原盘文件、电脑共享文件夹里的剧集，用遥控器就能打开。iPhone 和 iPad 上则适合处理别人发来的各种格式附件，省去找专用播放器的麻烦。界面不算花哨，但胜在稳定老牌，格式兼容问题交给它通常就结束了。",
+   "intro_en": "VLC for iOS/tvOS is VideoLAN's official Apple release, sibling to the desktop and Android versions; the GitHub repo is the official mirror, with the main tree on VideoLAN's own GitLab. It supplies no films or shows of its own — its worth is decoding: files you import locally, videos on a home network share, and network streams you are entitled to watch all play without converting first, obscure containers and subtitle tracks included. On Apple TV it covers what the built-in player cannot, namely original files sitting on a NAS or in a shared folder on your computer, opened with the remote. On iPhone and iPad it is the easy answer to odd-format attachments people send you. The interface is plain rather than pretty, but it is a stable, long-lived project, and format headaches usually end here.",
+   "intro_tw": "VLC for iOS/tvOS 是 VideoLAN 官方維護的 Apple 端版本，和桌面版、安卓版同屬一個家族，倉庫在 GitHub 上是官方映象，主倉在 VideoLAN 自己的 GitLab。它不提供任何影視內容，價值在於解碼能力：本地匯入的檔案、區域網共享裡的影片、自己有權使用的網路流地址，都能交給它播，冷門封裝和字幕軌也不用先轉碼。在 Apple TV 上它補的是系統自帶播放器管不到的那塊——NAS 裡存的原盤檔案、電腦共享資料夾裡的劇集，用遙控器就能開啟。iPhone 和 iPad 上則適合處理別人發來的各種格式附件，省去找專用播放器的麻煩。介面不算花哨，但勝在穩定老牌，格式相容問題交給它通常就結束了。",
+   "install": "在 App Store 搜索「VLC media player」或用本站下载链接安装，iPhone、iPad 与 Apple TV 通用，要求 iOS/tvOS 13 或更高版本；装好后从本地文件、局域网共享或网络地址添加自己有权播放的内容。",
+   "install_en": "Install \"VLC media player\" from the App Store via the download link; it is universal across iPhone, iPad and Apple TV and needs iOS/tvOS 13 or later. Then add media you have the right to play from local files, a network share or a stream address.",
+   "install_tw": "在 App Store 搜尋「VLC media player」或用本站下載連結安裝，iPhone、iPad 與 Apple TV 通用，要求 iOS/tvOS 13 或更高版本；裝好後從本地檔案、區域網共享或網路地址新增自己有權播放的內容。",
+   "screenshot": null,
+   "screenshot_source": null
+  },
+  {
+   "slug": "moonlight-ios",
+   "name": "Moonlight iOS/tvOS",
+   "repo": "moonlight-stream/moonlight-ios",
+   "category": "电视游戏",
+   "platforms": [
+    "ios",
+    "apple-tv"
+   ],
+   "download_url": "https://apps.apple.com/us/app/moonlight-game-streaming/id1000551566",
+   "tagline": "把自家电脑游戏串流到 Apple TV 和 iPhone",
+   "tagline_en": "Stream your own PC games to Apple TV and iPhone",
+   "tagline_tw": "把自家電腦遊戲串流到 Apple TV 和 iPhone",
+   "intro": "Moonlight iOS/tvOS 是 GameStream 协议的开源客户端，作用是把家里那台性能足够的电脑变成游戏主机，再把画面串流到 Apple TV 或 iPhone 上。它本身不含任何游戏，电脑端需要先装好 Sunshine 这类串流服务端，配对之后就能在电视上打开电脑里的游戏库，用手柄坐在沙发上玩。画质和延迟主要取决于家庭网络，有线连接 Apple TV 的体验明显好于 Wi-Fi 隔墙。家里有台闲置的游戏 PC、又不想再买一台主机的人，这是成本最低的客厅方案。需要说明的是，App Store 上的现行版本更新节奏不快，但协议与 Sunshine 配合稳定，日常串流够用；重度玩家对延迟敏感的话，先在同一局域网里实测再决定是否长期用。",
+   "intro_en": "Moonlight for iOS/tvOS is an open-source GameStream client that turns a capable computer at home into the games machine and streams the picture to an Apple TV or iPhone. It contains no games itself: the PC first needs a streaming host such as Sunshine, and once paired you can open your PC library on the TV and play from the sofa with a controller. Picture quality and latency mostly come down to your home network, and a wired Apple TV behaves noticeably better than Wi-Fi through walls. If a gaming PC is sitting idle and you do not want another console, this is the cheapest living-room route. The App Store build is not updated often, but it works steadily with Sunshine; latency-sensitive players should test on their own LAN before committing.",
+   "intro_tw": "Moonlight iOS/tvOS 是 GameStream 協議的開源客戶端，作用是把家裡那臺效能足夠的電腦變成遊戲主機，再把畫面串流到 Apple TV 或 iPhone 上。它本身不含任何遊戲，電腦端需要先裝好 Sunshine 這類串流服務端，配對之後就能在電視上開啟電腦裡的遊戲庫，用手柄坐在沙發上玩。畫質和延遲主要取決於家庭網路，有線連線 Apple TV 的體驗明顯好於 Wi-Fi 隔牆。家裡有臺閒置的遊戲 PC、又不想再買一臺主機的人，這是成本最低的客廳方案。需要說明的是，App Store 上的現行版本更新節奏不快，但協議與 Sunshine 配合穩定，日常串流夠用；重度玩家對延遲敏感的話，先在同一區域網裡實測再決定是否長期用。",
+   "install": "在 App Store 安装 Moonlight Game Streaming，iPhone、iPad 与 Apple TV 通用；电脑端先安装 Sunshine 并与应用配对，建议 Apple TV 用网线连接、配蓝牙手柄使用。",
+   "install_en": "Install Moonlight Game Streaming from the App Store on iPhone, iPad or Apple TV; set up Sunshine on the host PC first and pair it with the app. A wired connection for the Apple TV and a Bluetooth controller are recommended.",
+   "install_tw": "在 App Store 安裝 Moonlight Game Streaming，iPhone、iPad 與 Apple TV 通用；電腦端先安裝 Sunshine 並與應用配對，建議 Apple TV 用網線連線、配藍芽手柄使用。",
+   "screenshot": null,
+   "screenshot_source": null
+  },
+  {
+   "slug": "provenance",
+   "name": "Provenance",
+   "repo": "Provenance-Emu/Provenance",
+   "category": "电视游戏",
+   "platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/us/app/provenance-app/id1596862805",
+   "tagline": "iPhone 与 Apple TV 上的多机种模拟器前端",
+   "tagline_en": "A multi-system emulator front end for iPhone and Apple TV",
+   "tagline_tw": "iPhone 與 Apple TV 上的多機種模擬器前端",
+   "intro": "Provenance 是 Apple 平台上少见的原生多机种模拟器前端，一个应用里集成六十多个开源模拟核心，覆盖任天堂、世嘉、索尼、雅达利等多个年代的主机与掌机，iPhone、iPad、Mac 和 Apple TV 都有对应界面，存档、ROM 与封面还能靠 iCloud 在设备间同步。它不内置任何游戏，ROM 和部分机种需要的 BIOS 文件都得自己准备并导入，只玩自己合法拥有的游戏备份。在 Apple TV 上它有专门的大屏界面和 TopShelf，配手柄就是一台怀旧游戏机；和 RetroArch 相比，它的长处是原生界面与开箱即用的整合，短处是部分核心在 App Store 版受限，例如 PS2 核心需要 JIT、MAME 在商店版隐藏，这类需求要靠侧载版。导入前先看官方 wiki 的机种与 BIOS 说明，能少走弯路。",
+   "intro_en": "Provenance is a rare native multi-system emulator front end on Apple platforms, bundling more than sixty open-source cores covering Nintendo, Sega, Sony, Atari and other eras of consoles and handhelds, with interfaces for iPhone, iPad, Mac and Apple TV and iCloud sync for ROMs, saves and artwork. It ships with no games: ROMs, and the BIOS files some systems need, are yours to supply and import, and only for games you legally own. On Apple TV it has a proper big-screen interface with TopShelf, so with a controller it becomes a retro console; against RetroArch its edge is the native UI and ready-made integration, while its limit is that some cores are restricted in the App Store build — the PS2 core needs JIT and MAME is hidden there, so those need a sideloaded build. Read the official wiki on systems and BIOS files before importing to save yourself detours.",
+   "intro_tw": "Provenance 是 Apple 平臺上少見的原生多機種模擬器前端，一個應用裡整合六十多個開源模擬核心，覆蓋任天堂、世嘉、索尼、雅達利等多個年代的主機與掌機，iPhone、iPad、Mac 和 Apple TV 都有對應介面，存檔、ROM 與封面還能靠 iCloud 在裝置間同步。它不內建任何遊戲，ROM 和部分機種需要的 BIOS 檔案都得自己準備並匯入，只玩自己合法擁有的遊戲備份。在 Apple TV 上它有專門的大屏介面和 TopShelf，配手柄就是一臺懷舊遊戲機；和 RetroArch 相比，它的長處是原生介面與開箱即用的整合，短處是部分核心在 App Store 版受限，例如 PS2 核心需要 JIT、MAME 在商店版隱藏，這類需求要靠側載版。匯入前先看官方 wiki 的機種與 BIOS 說明，能少走彎路。",
+   "install": "优先在 App Store 安装（iOS/tvOS 16 或更高版本），也可按官网说明用 AltStore、SideStore 侧载以解锁受限核心；ROM 与 BIOS 文件自行准备，经文件 App、AirDrop 或 WebDAV 导入。",
+   "install_en": "Install from the App Store first (iOS/tvOS 16 or later), or sideload via AltStore or SideStore per the official site to unlock restricted cores. Supply your own ROM and BIOS files and import them through Files, AirDrop or WebDAV.",
+   "install_tw": "優先在 App Store 安裝（iOS/tvOS 16 或更高版本），也可按官網說明用 AltStore、SideStore 側載以解鎖受限核心；ROM 與 BIOS 檔案自行準備，經檔案 App、AirDrop 或 WebDAV 匯入。",
+   "screenshot": "screens/provenance.jpg",
+   "screenshot_source": "https://provenance-emu.com/images/mockups/iphone-snes.png"
+  },
+  {
+   "slug": "yattee",
+   "name": "Yattee",
+   "repo": "yattee/yattee",
+   "category": "点播",
+   "platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "download_url": "https://yattee.stream/beta2",
+   "tagline": "隐私向的 Apple 端视频播放器，实例自己选",
+   "tagline_en": "A privacy-minded Apple video player with instances you choose",
+   "tagline_tw": "隱私向的 Apple 端影片播放器，例項自己選",
+   "intro": "Yattee 是为 iOS、tvOS 和 macOS 做的隐私向视频播放器，思路和安卓上的 NewPipe 相近：不直连官方客户端那套账号与推荐体系，而是接用户自己选的 Invidious、Piped 等实例来浏览和播放 YouTube 内容，订阅与历史尽量留在本地。它有原生 SwiftUI 界面、播放队列、画中画、后台音频和 SponsorBlock 跳过片段等实用功能，在 Apple TV 上也能用遥控器操作。需要如实说明的是，它目前没有上架 App Store，现行 Yattee 2 还在 TestFlight 公测阶段，并配套一个可自建的服务端后端；也就是说安装门槛和稳定性都不如商店应用，适合愿意折腾、看重隐私的用户，图省事的人请等它正式上架。实例的可用性和速度由所选实例决定，本站不推荐具体实例。",
+   "intro_en": "Yattee is a privacy-oriented video player for iOS, tvOS and macOS, close in spirit to NewPipe on Android: instead of the official client's account and recommendation machinery, it connects to Invidious, Piped or similar instances that you choose yourself to browse and play YouTube content, keeping subscriptions and history as local as possible. It has a native SwiftUI interface, a play queue, picture-in-picture, background audio and SponsorBlock skipping, and works with the remote on Apple TV. To be plain about the catch: it is not on the App Store, and the current Yattee 2 is a TestFlight beta paired with an optional self-hosted server backend, so installation effort and stability are not at store-app level. It suits tinkerers who value privacy; if you want zero fuss, wait for a store release. Instance availability and speed depend on the instance you pick, and this directory does not recommend specific ones.",
+   "intro_tw": "Yattee 是為 iOS、tvOS 和 macOS 做的隱私向影片播放器，思路和安卓上的 NewPipe 相近：不直連官方客戶端那套賬號與推薦體系，而是接使用者自己選的 Invidious、Piped 等例項來瀏覽和播放 YouTube 內容，訂閱與歷史儘量留在本地。它有原生 SwiftUI 介面、播放佇列、畫中畫、後臺音訊和 SponsorBlock 跳過片段等實用功能，在 Apple TV 上也能用遙控器操作。需要如實說明的是，它目前沒有上架 App Store，現行 Yattee 2 還在 TestFlight 公測階段，並配套一個可自建的服務端後端；也就是說安裝門檻和穩定性都不如商店應用，適合願意折騰、看重隱私的使用者，圖省事的人請等它正式上架。例項的可用性和速度由所選例項決定，本站不推薦具體例項。",
+   "install": "暂未上架 App Store：通过官网的 TestFlight 公测链接安装 Yattee 2（iPhone、iPad、Apple TV、Mac），或从 GitHub Release 下载 beta 包自行侧载；公测版可能有缺陷，重要设备慎装。",
+   "install_en": "Not on the App Store yet: install the Yattee 2 beta through the official TestFlight link (iPhone, iPad, Apple TV, Mac), or sideload the beta packages from GitHub Releases. Beta builds may have defects, so keep them off critical devices.",
+   "install_tw": "暫未上架 App Store：透過官網的 TestFlight 公測連結安裝 Yattee 2（iPhone、iPad、Apple TV、Mac），或從 GitHub Release 下載 beta 包自行側載；公測版可能有缺陷，重要裝置慎裝。",
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/14YWENZat7m18jZbZBNq8ZA",
+   "baidu_pwd": "7mj1",
+   "baidu_version": "2.0.0-beta.278",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/665f8a70cfce",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "plozz",
+   "name": "Plozz",
+   "repo": "brandomoore/Plozz",
+   "category": "点播",
+   "platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/app/plozz-player/id6782668147",
+   "tagline": "新项目：把 Jellyfin、Plex 与 IPTV 聚到一处",
+   "tagline_en": "New project: Jellyfin, Plex and IPTV gathered in one place",
+   "tagline_tw": "新專案：把 Jellyfin、Plex 與 IPTV 聚到一處",
+   "intro": "Plozz 是 2026 年 6 月才建仓的新项目，先把丑话说在前面：功能野心很大，长期维护还没经过时间验证，适合尝鲜，不适合当全家唯一的播放器。它的卖点是聚合——一个原生 SwiftUI 界面里同时接 Jellyfin、Plex、Emby、Silo 等媒体服务器，也能直连 SMB、WebDAV、NFS、SFTP、FTP 网络共享，还能导入自己准备的 M3U、Xtream IPTV 列表与节目单，搜索和继续观看跨来源统一。它不提供任何电影、频道或订阅，内容全部来自用户自己的服务器与列表，服务器的访问规则照常适用。Apple TV、iPhone、iPad 要求系统 18 或更高版本，Mac 版还在 beta 阶段，部分新功能会先出现在 TestFlight 版里，商店版与公测版功能不完全一致，装之前先看清自己要的那项在哪个版本。",
+   "intro_en": "Plozz is a new project, created in June 2026, so the caveat comes first: its ambitions are large and its long-term maintenance is unproven, making it one for early adopters rather than the household's only player. The pitch is aggregation — one native SwiftUI interface that connects to Jellyfin, Plex, Emby and Silo servers, reads SMB, WebDAV, NFS, SFTP and FTP network shares directly, and imports M3U or Xtream IPTV lists and guides that you supply, with search and Continue Watching unified across sources. It provides no movies, channels or subscriptions; everything comes from your own servers and lists, and their access rules still apply. Apple TV, iPhone and iPad need OS 18 or later, the Mac version is still in beta, and some features land in TestFlight before the App Store build, so check which build has the feature you want before installing.",
+   "intro_tw": "Plozz 是 2026 年 6 月才建倉的新專案，先把醜話說在前面：功能野心很大，長期維護還沒經過時間驗證，適合嚐鮮，不適合當全家唯一的播放器。它的賣點是聚合——一個原生 SwiftUI 介面裡同時接 Jellyfin、Plex、Emby、Silo 等媒體伺服器，也能直連 SMB、WebDAV、NFS、SFTP、FTP 網路共享，還能匯入自己準備的 M3U、Xtream IPTV 列表與節目單，搜尋和繼續觀看跨來源統一。它不提供任何電影、頻道或訂閱，內容全部來自使用者自己的伺服器與列表，伺服器的訪問規則照常適用。Apple TV、iPhone、iPad 要求系統 18 或更高版本，Mac 版還在 beta 階段，部分新功能會先出現在 TestFlight 版裡，商店版與公測版功能不完全一致，裝之前先看清自己要的那項在哪個版本。",
+   "install": "Apple TV、iPhone、iPad 在 App Store 安装（系统 18 或更高版本），也可加入 TestFlight 公测；Mac 版从官方 Release 下载 DMG 或用 TestFlight。装好后添加自己的媒体服务器、网络共享或 IPTV 列表。",
+   "install_en": "Install from the App Store on Apple TV, iPhone and iPad (OS 18 or later) or join the TestFlight beta; on Mac, use the official DMG from Releases or TestFlight. Then add your own media servers, network shares or IPTV lists.",
+   "install_tw": "Apple TV、iPhone、iPad 在 App Store 安裝（系統 18 或更高版本），也可加入 TestFlight 公測；Mac 版從官方 Release 下載 DMG 或用 TestFlight。裝好後新增自己的媒體伺服器、網路共享或 IPTV 列表。",
+   "screenshot": "screens/plozz.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/brandomoore/Plozz/HEAD/docs/assets/readme/tv-home.webp",
+   "baidu_share_url": "https://pan.baidu.com/s/1JME1MKqpweIhKCCbcXdYuA",
+   "baidu_pwd": "xjik",
+   "baidu_version": "release/080.2",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/85caa1681b98",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "stingray",
+   "name": "Stingray",
+   "repo": "benjaminRoberts01375/Stingray",
+   "category": "点播",
+   "platforms": [
+    "apple-tv"
+   ],
+   "download_url": "https://apps.apple.com/us/app/stingray-streaming/id6756280505",
+   "tagline": "新项目：只做 Apple TV 的原生 Jellyfin 客户端",
+   "tagline_en": "New project: a native Jellyfin client for Apple TV only",
+   "tagline_tw": "新專案：只做 Apple TV 的原生 Jellyfin 客戶端",
+   "intro": "Stingray 是 2025 年 11 月建仓的新项目，定位非常专一：只做 Apple TV 的第三方 Jellyfin 客户端，没有 iPhone 版。作者的路线是尽量调用 tvOS 原生 API，换来接近系统应用的流畅度和无障碍支持，功能上该有的都有——全码率或转码播放、音轨与字幕选择、剧集续播、画中画、多服务器多档案加 PIN 锁、Quick Connect 登录。它不提供任何内容，使用前提是你已经有一台自己的 Jellyfin 服务器，家里 NAS 或云上自建都可以。和老牌的 Swiftfin 相比，它更新、更小众，胜在专注大屏体验；代价同样是新项目通病，长期维护和边缘格式兼容都还没被时间验证，要求 tvOS 18 或更高版本，老款 Apple TV 先确认系统版本再装。",
+   "intro_en": "Stingray is a new project from November 2025 with a narrow brief: a third-party Jellyfin client for Apple TV only, with no iPhone version. The author leans on native tvOS APIs wherever possible, which buys system-app smoothness and strong accessibility support, and the feature list is complete where it counts — full-bitrate or transcoded playback, audio and subtitle track selection, episode resume, picture-in-picture, multiple servers and profiles with PIN locks, and Quick Connect sign-in. It provides no content; you need your own Jellyfin server, on a home NAS or self-hosted in the cloud. Against the older Swiftfin it is newer and more niche, winning on big-screen focus, with the usual new-project caveats about long-term maintenance and edge-case format support. It needs tvOS 18 or later, so check older Apple TV models first.",
+   "intro_tw": "Stingray 是 2025 年 11 月建倉的新專案，定位非常專一：只做 Apple TV 的第三方 Jellyfin 客戶端，沒有 iPhone 版。作者的路線是儘量呼叫 tvOS 原生 API，換來接近系統應用的流暢度和無障礙支援，功能上該有的都有——全位元速率或轉碼播放、音軌與字幕選擇、劇集續播、畫中畫、多伺服器多檔案加 PIN 鎖、Quick Connect 登入。它不提供任何內容，使用前提是你已經有一臺自己的 Jellyfin 伺服器，家裡 NAS 或雲上自建都可以。和老牌的 Swiftfin 相比，它更新、更小眾，勝在專注大屏體驗；代價同樣是新專案通病，長期維護和邊緣格式相容都還沒被時間驗證，要求 tvOS 18 或更高版本，老款 Apple TV 先確認系統版本再裝。",
+   "install": "在 Apple TV 的 App Store 安装（tvOS 18 或更高版本），也可加入 TestFlight 公测；首次打开填入自己 Jellyfin 服务器的地址并登录，没有服务器则无法使用。",
+   "install_en": "Install from the App Store on Apple TV (tvOS 18 or later) or join the TestFlight beta; on first launch, enter your own Jellyfin server address and sign in. Without a server it does nothing.",
+   "install_tw": "在 Apple TV 的 App Store 安裝（tvOS 18 或更高版本），也可加入 TestFlight 公測；首次開啟填入自己 Jellyfin 伺服器的地址並登入，沒有伺服器則無法使用。",
+   "screenshot": "screens/stingray.jpg",
+   "screenshot_source": "https://github.com/user-attachments/assets/6da1375b-a57c-4829-9e6b-827d47d146d9"
+  },
+  {
+   "slug": "strimr",
+   "name": "Strimr",
+   "repo": "wunax/strimr",
+   "category": "点播",
+   "platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/us/app/strimr/id6757491271",
+   "tagline": "新项目：Plex 与 Jellyfin 双栖的原生客户端",
+   "tagline_en": "New project: a native client for both Plex and Jellyfin",
+   "tagline_tw": "新專案：Plex 與 Jellyfin 雙棲的原生客戶端",
+   "intro": "Strimr 是 2025 年 11 月建仓的新项目，做的是目录里此前缺位的事：Plex 官方客户端闭源，而它用原生 Swift 同时接 Plex 和 Jellyfin 两套服务器，iPhone、iPad、Mac、Apple TV 一套界面，多服务器统一首页与搜索，适合家里两套媒体库并存的人。播放规格写得很足，HDR、杜比视界、杜比全景声、片头片尾跳过、直播电视与 DVR 都在列表里，但 Apple 平台对 TrueHD、DTS 等格式的直通限制它也如实标注了，别指望盒子级的源码直通。门槛要先说清：iOS 18 起步，macOS 和 tvOS 却要求 26 或更高版本，不少在用设备会被挡在门外；加上新项目长期维护未经验证，建议先在主力设备确认系统版本，再小范围试用，不要一上来替换全家播放器。",
+   "intro_en": "Strimr is a new project from November 2025 filling a gap in this directory: Plex's own client is closed source, while Strimr is native Swift that speaks to both Plex and Jellyfin servers across iPhone, iPad, Mac and Apple TV, with a unified home and search for households running both libraries. The playback spec is ambitious — HDR, Dolby Vision, Dolby Atmos, intro and credits skipping, live TV and DVR — though it honestly notes Apple's passthrough limits for TrueHD and DTS, so do not expect set-top-box bitstreaming. The threshold matters: iOS 18 is enough, but macOS and tvOS require version 26 or later, which shuts out plenty of devices still in use. As a new project with unproven longevity, check your system versions and trial it small before replacing the family player.",
+   "intro_tw": "Strimr 是 2025 年 11 月建倉的新專案，做的是目錄裡此前缺位的事：Plex 官方客戶端閉源，而它用原生 Swift 同時接 Plex 和 Jellyfin 兩套伺服器，iPhone、iPad、Mac、Apple TV 一套介面，多伺服器統一首頁與搜尋，適合家裡兩套媒體庫並存的人。播放規格寫得很足，HDR、杜比視界、杜比全景聲、片頭片尾跳過、直播電視與 DVR 都在列表裡，但 Apple 平臺對 TrueHD、DTS 等格式的直通限制它也如實標註了，別指望盒子級的原始碼直通。門檻要先說清：iOS 18 起步，macOS 和 tvOS 卻要求 26 或更高版本，不少在用裝置會被擋在門外；加上新專案長期維護未經驗證，建議先在主力裝置確認系統版本，再小範圍試用，不要一上來替換全家播放器。",
+   "install": "在 App Store 安装（iOS 18 或更高版本；Mac 与 Apple TV 需 macOS/tvOS 26 或更高版本），也可加入 TestFlight 公测；装好后登录自己的 Plex 或 Jellyfin 服务器。",
+   "install_en": "Install from the App Store (iOS 18 or later; Mac and Apple TV need macOS/tvOS 26 or later) or join the TestFlight beta, then sign in to your own Plex or Jellyfin server.",
+   "install_tw": "在 App Store 安裝（iOS 18 或更高版本；Mac 與 Apple TV 需 macOS/tvOS 26 或更高版本），也可加入 TestFlight 公測；裝好後登入自己的 Plex 或 Jellyfin 伺服器。",
+   "screenshot": "screens/strimr.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/wunax/strimr/HEAD/Screenshots/appletv/appletv_home.jpg"
+  },
+  {
+   "slug": "bro-iptv-player",
+   "name": "Bro IPTV Player",
+   "repo": "mikehouse/Apple-TV-Player",
+   "category": "直播",
+   "platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/us/app/bro-iptv-player/id6762360135",
+   "tagline": "极简的 M3U 直播播放器，频道列表自己导入",
+   "tagline_en": "A minimal M3U live-TV player; bring your own playlist",
+   "tagline_tw": "極簡的 M3U 直播播放器，頻道列表自己匯入",
+   "intro": "Bro IPTV Player 是 Apple 平台上难得的极简 M3U 播放器，iPhone、iPad、Mac、Apple TV 一套应用，仓库名叫 Apple-TV-Player。它把定位写得很直白：不提供、不托管、不销售任何频道和播放列表，只播放用户自己添加的 M3U/M3U8 列表，本地文件或远程地址都行，支持 EPG 节目单、画中画，还能给列表加 PIN 锁。播放列表和应用数据都留在设备本地，不需要注册账号，也没有广告；需要说明的是它集成了 Firebase Crashlytics 收集崩溃报告，介意的人心里有数。Apple 端此前一直缺一个像样的空壳直播播放器，它补的正是这个位置，适合已经有自己合法直播源、只缺一个大屏播放器的人。界面语言包含简体中文，上手没有障碍。",
+   "intro_en": "Bro IPTV Player is a rare minimal M3U player on Apple platforms, one app across iPhone, iPad, Mac and Apple TV from the Apple-TV-Player repository. Its stance is stated plainly: it does not provide, host or sell any channels or playlists, and only plays M3U/M3U8 lists you add yourself, from local files or remote addresses, with EPG guide support, picture-in-picture and PIN protection for playlists. Playlists and app data stay on the device, no account is required and there are no ads; for completeness, it does include Firebase Crashlytics for crash reports, which privacy-sensitive users should know. Apple platforms long lacked a decent empty-shell live player, and this fills that slot for people who already have a lawful source and just need a big-screen player. Simplified Chinese is among its interface languages.",
+   "intro_tw": "Bro IPTV Player 是 Apple 平臺上難得的極簡 M3U 播放器，iPhone、iPad、Mac、Apple TV 一套應用，倉庫名叫 Apple-TV-Player。它把定位寫得很直白：不提供、不託管、不銷售任何頻道和播放列表，只播放使用者自己新增的 M3U/M3U8 列表，本地檔案或遠端地址都行，支援 EPG 節目單、畫中畫，還能給列表加 PIN 鎖。播放列表和應用資料都留在裝置本地，不需要註冊賬號，也沒有廣告；需要說明的是它整合了 Firebase Crashlytics 收集崩潰報告，介意的人心裡有數。Apple 端此前一直缺一個像樣的空殼直播播放器，它補的正是這個位置，適合已經有自己合法直播源、只缺一個大屏播放器的人。介面語言包含簡體中文，上手沒有障礙。",
+   "install": "在 App Store 安装，iPhone、iPad、Mac 与 Apple TV 通用；装好后导入自己有权使用的 M3U/M3U8 播放列表（本地文件或地址），应用本身不含任何频道。",
+   "install_en": "Install from the App Store on iPhone, iPad, Mac or Apple TV, then import an M3U/M3U8 playlist you have the right to use, as a local file or address. The app contains no channels of its own.",
+   "install_tw": "在 App Store 安裝，iPhone、iPad、Mac 與 Apple TV 通用；裝好後匯入自己有權使用的 M3U/M3U8 播放列表（本地檔案或地址），應用本身不含任何頻道。",
+   "screenshot": "screens/bro-iptv-player.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/mikehouse/Apple-TV-Player/HEAD/docs/tvos-dark.webp"
+  },
+  {
+   "slug": "smarttube-ios",
+   "name": "SmartTube (iOS/tvOS)",
+   "repo": "milika/SmartTubeIOS",
+   "category": "点播",
+   "platforms": [
+    "ios",
+    "apple-tv",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/us/app/smart-tube-bdp/id6761388918",
+   "tagline": "新项目：原生 Swift 的 YouTube 客户端",
+   "tagline_en": "New project: a native Swift YouTube client",
+   "tagline_tw": "新專案：原生 Swift 的 YouTube 客戶端",
+   "intro": "先把关系说清：这个 SmartTube 是 2026 年 4 月建仓的新项目，作者自述受安卓 TV 版 SmartTube 启发，但与 yuliskov 的安卓版没有任何官方关系，不是同一团队的移植，商店里的名字叫 Smart Tube BDP。它用原生 Swift/SwiftUI 为 iPhone、iPad、Apple TV 和 Mac 做了一个 YouTube 客户端，主打无广告播放、SponsorBlock 自动跳过赞助片段、DeArrow 还原标题与封面，支持 Google 登录同步订阅，Apple TV 上有完整的 Siri Remote 方向键导航。收录口径与目录里已有的 SmartTube、NewPipe 一致，看的是它作为第三方前端的完成度；但新项目加第三方前端的双重不确定性要心里有数，接口变动时可能阶段性失效，长期维护也未经验证。要求 iOS/tvOS 17 或更高版本。",
+   "intro_en": "First, the relationship: this SmartTube is a new project from April 2026 whose author says it was inspired by the Android TV SmartTube, but it has no official connection to yuliskov's Android app and is not a port by the same team; on the store it is called Smart Tube BDP. Built natively in Swift and SwiftUI for iPhone, iPad, Apple TV and Mac, it is a YouTube client offering ad-free playback, SponsorBlock auto-skipping of sponsor segments, DeArrow titles and thumbnails, Google sign-in for subscriptions, and full Siri Remote navigation on Apple TV. It is listed on the same basis as the SmartTube and NewPipe already in this directory — judged as a third-party front end — but that also means double uncertainty: interface changes upstream can break it for stretches, and its longevity is unproven. It needs iOS/tvOS 17 or later.",
+   "intro_tw": "先把關係說清：這個 SmartTube 是 2026 年 4 月建倉的新專案，作者自述受安卓 TV 版 SmartTube 啟發，但與 yuliskov 的安卓版沒有任何官方關係，不是同一團隊的移植，商店裡的名字叫 Smart Tube BDP。它用原生 Swift/SwiftUI 為 iPhone、iPad、Apple TV 和 Mac 做了一個 YouTube 客戶端，主打無廣告播放、SponsorBlock 自動跳過贊助片段、DeArrow 還原標題與封面，支援 Google 登入同步訂閱，Apple TV 上有完整的 Siri Remote 方向鍵導航。收錄口徑與目錄裡已有的 SmartTube、NewPipe 一致，看的是它作為第三方前端的完成度；但新專案加第三方前端的雙重不確定性要心裡有數，介面變動時可能階段性失效，長期維護也未經驗證。要求 iOS/tvOS 17 或更高版本。",
+   "install": "在 App Store 搜索「Smart Tube BDP」或用本站下载链接安装（iOS/tvOS 17 或更高版本，含 Mac 版）；可选择登录 Google 账号同步订阅，不登录也能浏览。",
+   "install_en": "Install \"Smart Tube BDP\" from the App Store via the download link (iOS/tvOS 17 or later, Mac included). Google sign-in is optional for subscription sync; browsing works without it.",
+   "install_tw": "在 App Store 搜尋「Smart Tube BDP」或用本站下載連結安裝（iOS/tvOS 17 或更高版本，含 Mac 版）；可選擇登入 Google 賬號同步訂閱，不登入也能瀏覽。",
+   "screenshot": "screens/smarttube-ios.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/milika/SmartTubeIOS/HEAD/docs/screenshots/home.png"
+  },
+  {
+   "slug": "delta",
+   "name": "Delta",
+   "repo": "rileytestut/Delta",
+   "category": "电视游戏",
+   "platforms": [
+    "ios"
+   ],
+   "download_url": "https://apps.apple.com/us/app/delta-game-emulator/id1048524688",
+   "tagline": "iOS 上的经典游戏模拟器，ROM 自己导入",
+   "tagline_en": "The classic-game emulator for iOS; bring your own ROMs",
+   "tagline_tw": "iOS 上的經典遊戲模擬器，ROM 自己匯入",
+   "intro": "Delta 是 iOS 上名气最大的经典游戏模拟器，出自 AltStore 作者之手，经历过多年只能侧载的阶段，如今已经正式上架 App Store。它在一个应用里集成 NES、SNES、N64、GB/GBC、GBA、NDS 以及测试中的世嘉 Genesis 核心，界面是为 iOS 原生设计的，导入游戏自动配封面，控制器皮肤可以换，手柄、键盘映射、即时存档、快进都齐全。它不内置任何游戏，ROM 必须自己准备并导入，只玩自己合法拥有的游戏备份，这条和所有模拟器一样。需要提醒的是它只有 iPhone 和 iPad 版，没有 Apple TV 版，想在大屏上玩请看 Provenance 或 RetroArch；现行商店版要求 iOS 17.4 或更高版本，老设备先确认系统。触屏皮肤对动作游戏终究不如实体手柄，配个蓝牙手柄体验完整得多。",
+   "intro_en": "Delta is the best-known classic-game emulator on iOS, from the author of AltStore; after years of sideload-only distribution it is now properly on the App Store. One app covers NES, SNES, N64, GB/GBC, GBA, NDS and a beta Sega Genesis core, with an interface designed natively for iOS, automatic box art on import, swappable controller skins, controller and keyboard mapping, save states and fast-forward. It contains no games: ROMs are yours to supply and import, for titles you legally own, as with every emulator here. Note it is iPhone and iPad only, with no Apple TV version — for the big screen see Provenance or RetroArch — and the current store build needs iOS 17.4 or later, so check older devices. Touch skins are no match for a real controller in action games; a Bluetooth pad completes the experience.",
+   "intro_tw": "Delta 是 iOS 上名氣最大的經典遊戲模擬器，出自 AltStore 作者之手，經歷過多年只能側載的階段，如今已經正式上架 App Store。它在一個應用裡整合 NES、SNES、N64、GB/GBC、GBA、NDS 以及測試中的世嘉 Genesis 核心，介面是為 iOS 原生設計的，匯入遊戲自動配封面，控制器皮膚可以換，手柄、鍵盤對映、即時存檔、快進都齊全。它不內建任何遊戲，ROM 必須自己準備並匯入，只玩自己合法擁有的遊戲備份，這條和所有模擬器一樣。需要提醒的是它只有 iPhone 和 iPad 版，沒有 Apple TV 版，想在大屏上玩請看 Provenance 或 RetroArch；現行商店版要求 iOS 17.4 或更高版本，老裝置先確認系統。觸屏皮膚對動作遊戲終究不如實體手柄，配個藍芽手柄體驗完整得多。",
+   "install": "在 App Store 安装（iOS 17.4 或更高版本，仅 iPhone 与 iPad，无 Apple TV 版）；ROM 文件自行准备，经文件 App 或分享菜单导入，建议配蓝牙手柄游玩。",
+   "install_en": "Install from the App Store (iOS 17.4 or later, iPhone and iPad only, no Apple TV version). Supply your own ROM files and import them via Files or the share sheet; a Bluetooth controller is recommended.",
+   "install_tw": "在 App Store 安裝（iOS 17.4 或更高版本，僅 iPhone 與 iPad，無 Apple TV 版）；ROM 檔案自行準備，經檔案 App 或分享選單匯入，建議配藍芽手柄遊玩。",
+   "screenshot": "screens/delta.jpg",
+   "screenshot_source": "https://user-images.githubusercontent.com/705880/115471008-203aa480-a1ec-11eb-8aba-237a46799543.png"
+  },
+  {
+   "slug": "xplayer",
+   "name": "XPlayer",
+   "repo": "TNT-Likely/xplayer",
+   "category": "直播",
+   "platforms": [
+    "ios",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/app/id6783271337",
+   "tagline": "中文界面的 M3U 播放器，只推 App Store 空壳版",
+   "tagline_en": "A Chinese-interface M3U player; App Store shell build only",
+   "tagline_tw": "中文介面的 M3U 播放器，只推 App Store 空殼版",
+   "intro": "XPlayer 是跨平台 IPTV/M3U 播放器，本站只收录并推荐它的 App Store 版，原因要写在前面：商店版是纯播放器空壳，不内置任何频道，必须自己导入 M3U/M3U8 播放列表；而 GitHub Releases 的非商店版另外带可选的 iptv-org 公开源，首启会自动加载「中国」频道组，本站不提供、也不推荐那个版本，用户自行下载前请知悉这一区别。商店版本身做得对中文用户友好：中文界面、国区 App Store 可直接下载，频道分组、搜索、EPG 节目单、收藏齐全，基础播放与列表管理免费，可选的 Pro 会员提供 iCloud 同步、局域网跨端同步、手机推送链接到电视等增强功能。它没有 Apple TV 版，电视大屏请看 Bro IPTV Player；播放列表的来源合法性由使用者自己负责。",
+   "intro_en": "XPlayer is a cross-platform IPTV/M3U player, and this directory lists and recommends only its App Store build, for a reason that belongs up front: the store build is an empty-shell player with no built-in channels, so you import your own M3U/M3U8 playlists, whereas the non-store GitHub Releases builds additionally include optional iptv-org public sources and auto-load a \"China\" channel group on first launch. This directory neither provides nor recommends that build, and anyone downloading it elsewhere should know the difference. The store build itself suits Chinese users well: a Chinese interface, availability in the China App Store, channel grouping, search, EPG guide and favourites, with basic playback and list management free and an optional Pro tier for iCloud sync, LAN sync across devices and pushing links from phone to TV. There is no Apple TV version — see Bro IPTV Player for the big screen — and playlist legality is the user's responsibility.",
+   "intro_tw": "XPlayer 是跨平臺 IPTV/M3U 播放器，本站只收錄並推薦它的 App Store 版，原因要寫在前面：商店版是純播放器空殼，不內建任何頻道，必須自己匯入 M3U/M3U8 播放列表；而 GitHub Releases 的非商店版另外帶可選的 iptv-org 公開源，首啟會自動載入「中國」頻道組，本站不提供、也不推薦那個版本，使用者自行下載前請知悉這一區別。商店版本身做得對中文使用者友好：中文介面、國區 App Store 可直接下載，頻道分組、搜尋、EPG 節目單、收藏齊全，基礎播放與列表管理免費，可選的 Pro 會員提供 iCloud 同步、區域網跨端同步、手機推送連結到電視等增強功能。它沒有 Apple TV 版，電視大屏請看 Bro IPTV Player；播放列表的來源合法性由使用者自己負責。",
+   "install": "只在 App Store 安装（国区可下，iPhone、iPad 与 Mac 通用，无 Apple TV 版），不要从第三方渠道装非商店版；装好后导入自己有权使用的 M3U/M3U8 列表，Pro 为可选付费项，基础播放免费。",
+   "install_en": "Install only from the App Store (available in the China store; iPhone, iPad and Mac, no Apple TV version) and avoid non-store builds from third parties. Then import an M3U/M3U8 list you have the right to use; Pro is an optional paid extra and basic playback is free.",
+   "install_tw": "只在 App Store 安裝（國區可下，iPhone、iPad 與 Mac 通用，無 Apple TV 版），不要從第三方渠道裝非商店版；裝好後匯入自己有權使用的 M3U/M3U8 列表，Pro 為可選付費項，基礎播放免費。",
+   "screenshot": null,
+   "screenshot_source": null
+  },
+  {
+   "slug": "amperfy",
+   "name": "Amperfy",
+   "repo": "BLeeEZ/amperfy",
+   "category": "音乐电台",
+   "platforms": [
+    "ios",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/app/amperfy-music/id1530145038",
+   "tagline": "接自建 Navidrome 的 Apple 端音乐客户端",
+   "tagline_en": "An Apple music client for your own Navidrome server",
+   "tagline_tw": "接自建 Navidrome 的 Apple 端音樂客戶端",
+   "intro": "Amperfy 是给自建音乐服务器配的 Apple 端客户端，支持 Subsonic 与 Ampache 协议，家里跑着 Navidrome 的人，iPhone 和 Mac 上就靠它听自己曲库。它是原生 Swift 应用，功能按认真听歌的标准做：离线缓存、无缝播放、均衡器、睡眠定时、五星评分、Scrobble 记录、CarPlay 和 Siri 语音点歌都有，还能管理多个服务器账号。内容完全来自用户自己的服务器，应用本身不提供任何歌曲，这正是自建曲库的意义——歌在自己手里，客户端只是个好用的遥控器。和目录里的 Navidrome 服务端正好配成一套，服务端负责存与转码，它负责在 Apple 设备上播。门槛提醒一句：现行商店版要求 iOS 26 或更高版本，系统还没升级的设备暂时装不了，先确认再折腾服务器。",
+   "intro_en": "Amperfy is the Apple-side client for a self-hosted music server, speaking Subsonic and Ampache, so anyone running Navidrome at home can listen to their own library on iPhone and Mac. It is a native Swift app built to serious listening standards: offline caching, gapless playback, an equaliser, sleep timer, five-star ratings, scrobbling, CarPlay and Siri requests, plus multiple server accounts. All content comes from your own server — the app provides no songs, which is the point of a self-hosted library: the music stays yours and the client is just a good remote. It pairs directly with the Navidrome server already in this directory, one storing and transcoding, the other playing on Apple devices. One threshold to note: the current store build requires iOS 26 or later, so check your system before setting up a server for it.",
+   "intro_tw": "Amperfy 是給自建音樂伺服器配的 Apple 端客戶端，支援 Subsonic 與 Ampache 協議，家裡跑著 Navidrome 的人，iPhone 和 Mac 上就靠它聽自己曲庫。它是原生 Swift 應用，功能按認真聽歌的標準做：離線快取、無縫播放、均衡器、睡眠定時、五星評分、Scrobble 記錄、CarPlay 和 Siri 語音點歌都有，還能管理多個伺服器賬號。內容完全來自使用者自己的伺服器，應用本身不提供任何歌曲，這正是自建曲庫的意義——歌在自己手裡，客戶端只是個好用的遙控器。和目錄裡的 Navidrome 服務端正好配成一套，服務端負責存與轉碼，它負責在 Apple 裝置上播。門檻提醒一句：現行商店版要求 iOS 26 或更高版本，系統還沒升級的裝置暫時裝不了，先確認再折騰伺服器。",
+   "install": "在 App Store 安装（iPhone、iPad 与 Mac 通用，现行版需 iOS 26 或更高版本）；首次打开填入自己 Subsonic/Ampache 服务器（如 Navidrome）的地址与账号，没有服务器则无歌可播。",
+   "install_en": "Install from the App Store on iPhone, iPad or Mac (the current build needs iOS 26 or later), then enter your own Subsonic/Ampache server, such as Navidrome, and account. Without a server there is nothing to play.",
+   "install_tw": "在 App Store 安裝（iPhone、iPad 與 Mac 通用，現行版需 iOS 26 或更高版本）；首次開啟填入自己 Subsonic/Ampache 伺服器（如 Navidrome）的地址與賬號，沒有伺服器則無歌可播。",
+   "screenshot": "screens/amperfy.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/BLeeEZ/amperfy/HEAD/.github/Screenshots/Player.jpg"
+  },
+  {
+   "slug": "pocket-casts-ios",
+   "name": "Pocket Casts iOS",
+   "repo": "Automattic/pocket-casts-ios",
+   "category": "音乐电台",
+   "platforms": [
+    "ios"
+   ],
+   "download_url": "https://apps.apple.com/us/app/pocket-casts-podcast-player/id414834813",
+   "tagline": "Automattic 开源的播客播放器，进度跨端同步",
+   "tagline_en": "Automattic's open-source podcast player with cross-device sync",
+   "tagline_tw": "Automattic 開源的播客播放器，進度跨端同步",
+   "intro": "Pocket Casts 是老牌播客播放器，现由 Automattic 维护，iOS 客户端以 MPL-2.0 开源，目录里此前只有安卓端的 AntennaPod 和 Podcini，iOS 播客一直是空位，它补的正是这一格。它的长处在订阅管理与跨端一致性：节目发现、播放列表、下载、倍速与静音跳过这些播客刚需都做得成熟，注册账号后订阅和播放进度能在手机、平板、网页之间同步，Apple Watch 也有伴随应用。免费版可以正常订阅收听，Plus 是可选订阅，解锁更多主题、文件夹与云端功能，不付费不影响听节目。两个现实提醒：一是它目前不在国区 App Store 上架，需要外区账号下载；二是账号与同步走 Automattic 的服务，看重完全本地化的人，安卓端 AntennaPod 那种纯本地路线更对路，iOS 上则要接受这个取舍。",
+   "intro_en": "Pocket Casts is a long-running podcast player now maintained by Automattic, with its iOS client open-sourced under MPL-2.0; this directory previously had only the Android AntennaPod and Podcini, so it fills the empty iOS podcast slot. Its strengths are subscription management and cross-device consistency: discovery, playlists, downloads, variable speed and silence trimming are all mature, and with an account your subscriptions and playback progress sync across phone, tablet and web, with an Apple Watch companion besides. The free tier covers normal subscribing and listening; Plus is an optional subscription for extra themes, folders and cloud features. Two practical notes: it is not currently listed in the China App Store, so a non-China account is needed, and accounts and sync run on Automattic's service — those who want a fully local setup are better served by AntennaPod's approach on Android, a trade-off iOS users have to accept.",
+   "intro_tw": "Pocket Casts 是老牌播客播放器，現由 Automattic 維護，iOS 客戶端以 MPL-2.0 開源，目錄裡此前只有安卓端的 AntennaPod 和 Podcini，iOS 播客一直是空位，它補的正是這一格。它的長處在訂閱管理與跨端一致性：節目發現、播放列表、下載、倍速與靜音跳過這些播客剛需都做得成熟，註冊賬號後訂閱和播放進度能在手機、平板、網頁之間同步，Apple Watch 也有伴隨應用。免費版可以正常訂閱收聽，Plus 是可選訂閱，解鎖更多主題、資料夾與雲端功能，不付費不影響聽節目。兩個現實提醒：一是它目前不在國區 App Store 上架，需要外區賬號下載；二是賬號與同步走 Automattic 的服務，看重完全本地化的人，安卓端 AntennaPod 那種純本地路線更對路，iOS 上則要接受這個取捨。",
+   "install": "在 App Store 安装（国区未上架，需外区账号；iOS 17 或更高版本，含 Apple Watch 伴随应用）；免费版即可订阅收听，Plus 为可选订阅，注册账号可同步订阅与进度。",
+   "install_en": "Install from the App Store (not listed in the China store, so a non-China account is needed; iOS 17 or later, Apple Watch companion included). The free tier covers subscribing and listening, Plus is optional, and an account syncs subscriptions and progress.",
+   "install_tw": "在 App Store 安裝（國區未上架，需外區賬號；iOS 17 或更高版本，含 Apple Watch 伴隨應用）；免費版即可訂閱收聽，Plus 為可選訂閱，註冊賬號可同步訂閱與進度。",
+   "screenshot": null,
+   "screenshot_source": null
+  },
+  {
+   "slug": "bookplayer",
+   "name": "BookPlayer",
+   "repo": "TortugaPower/BookPlayer",
+   "category": "音乐电台",
+   "platforms": [
+    "ios"
+   ],
+   "download_url": "https://apps.apple.com/us/app/bookplayer/id1138219998",
+   "tagline": "导入自己音频文件的无 DRM 有声书播放器",
+   "tagline_en": "A DRM-free audiobook player for your own audio files",
+   "tagline_tw": "匯入自己音訊檔案的無 DRM 有聲書播放器",
+   "intro": "BookPlayer 解决的是一个很具体的场景：你有一批自己买的或自己整理的 M4B、M4A、MP3 有声书文件，不想被某个平台的 DRM 和会员绑住，只想在 iPhone 上好好听完。它支持从文件 App、AirDrop、电脑文件共享导入，也能连自己搭建的 Audiobookshelf 或 Jellyfin 服务器下载，压缩包可以直接变成播放列表；书架管理、章节、进度记忆、倍速、智能回退、睡眠定时这些听书刚需都齐全，界面语言包含简体中文。和目录里的 Audiobookshelf 客户端相比，它是本地文件优先的路线，不依赖服务器常开，适合书在本地、听完一本换一本的人。Pro 版是可选付费，解锁云同步、Apple Watch 独立播放和更多主题；现行商店版要求 iOS 26 或更高版本，老系统先确认。",
+   "intro_en": "BookPlayer solves a specific problem: you own a pile of M4B, M4A or MP3 audiobook files, bought or organised yourself, and want to listen on your iPhone without a platform's DRM and membership. It imports from Files, AirDrop and computer file sharing, can download from your own Audiobookshelf or Jellyfin server, and turns zip archives straight into playlists; library management, chapters, progress memory, speed control, smart rewind and a sleep timer cover the listening essentials, with Simplified Chinese among its languages. Against the Audiobookshelf client in this directory it is the local-file-first route, needing no always-on server, suited to keeping books on the device and swapping them as you finish. Pro is an optional purchase for cloud sync, standalone Apple Watch playback and extra themes; the current store build requires iOS 26 or later, so check older systems first.",
+   "intro_tw": "BookPlayer 解決的是一個很具體的場景：你有一批自己買的或自己整理的 M4B、M4A、MP3 有聲書檔案，不想被某個平臺的 DRM 和會員綁住，只想在 iPhone 上好好聽完。它支援從檔案 App、AirDrop、電腦檔案共享匯入，也能連自己搭建的 Audiobookshelf 或 Jellyfin 伺服器下載，壓縮包可以直接變成播放列表；書架管理、章節、進度記憶、倍速、智慧回退、睡眠定時這些聽書剛需都齊全，介面語言包含簡體中文。和目錄裡的 Audiobookshelf 客戶端相比，它是本地檔案優先的路線，不依賴伺服器常開，適合書在本地、聽完一本換一本的人。Pro 版是可選付費，解鎖雲同步、Apple Watch 獨立播放和更多主題；現行商店版要求 iOS 26 或更高版本，老系統先確認。",
+   "install": "在 App Store 安装（现行版需 iOS 26 或更高版本）；有声书文件自行准备，经文件 App、AirDrop 或自建 Audiobookshelf/Jellyfin 服务器导入，Pro 为可选付费项。",
+   "install_en": "Install from the App Store (the current build needs iOS 26 or later). Supply your own audiobook files and import them via Files, AirDrop or your own Audiobookshelf/Jellyfin server; Pro is an optional purchase.",
+   "install_tw": "在 App Store 安裝（現行版需 iOS 26 或更高版本）；有聲書檔案自行準備，經檔案 App、AirDrop 或自建 Audiobookshelf/Jellyfin 伺服器匯入，Pro 為可選付費項。",
+   "screenshot": "screens/bookplayer.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/TortugaPower/BookPlayer/HEAD/.github/readme-screenshots@2x.png"
+  },
+  {
+   "slug": "nextcloud-ios",
+   "name": "Nextcloud iOS",
+   "repo": "nextcloud/ios",
+   "category": "文件",
+   "platforms": [
+    "ios"
+   ],
+   "download_url": "https://apps.apple.com/app/nextcloud/id1125420102",
+   "tagline": "Nextcloud 官方 iOS 客户端，文件在自己服务器",
+   "tagline_en": "The official Nextcloud iOS client; files stay on your server",
+   "tagline_tw": "Nextcloud 官方 iOS 客戶端，檔案在自己伺服器",
+   "intro": "Nextcloud iOS 是 Nextcloud 官方的 iPhone 与 iPad 客户端，配合自建的 Nextcloud 服务器使用，文件存放在自己的服务器上，而不是某个商业网盘的机房里。日常功能覆盖完整：浏览与预览文件、离线收藏、照片自动上传、分享链接、文档协作入口，界面也跟得上系统设计语言。目录里已有它的安卓客户端与服务端条目，这条补的是 Apple 端，让全家设备都能接同一台自建云盘。需要把预期放对：它不是开箱即用的网盘服务，没有服务器就无处登录，自建服务器的域名、证书、备份与更新都要自己维护，换来的是数据主权和不受容量套餐限制。已经在跑 Nextcloud 的人直接装；还没服务器的人，先想清楚是否愿意长期维护，再决定入坑，半途而废的自建云盘比不用更糟。",
+   "intro_en": "Nextcloud iOS is the official iPhone and iPad client for a self-hosted Nextcloud server, keeping your files on your own machine rather than in a commercial cloud provider's data centre. Day-to-day coverage is complete: browsing and previewing files, offline favourites, automatic photo upload, share links and document collaboration entry points, in an interface that follows current system design. This directory already lists its Android client and the server; this entry completes the Apple side so every device in the house can reach the same self-hosted cloud. Set expectations correctly, though: it is not a ready-made storage service, and without a server there is nothing to sign in to. The domain, certificates, backups and updates of a self-hosted server are yours to maintain, in exchange for data sovereignty and no capacity tiers. If you already run Nextcloud, just install it; if not, decide honestly whether you will maintain a server long term first.",
+   "intro_tw": "Nextcloud iOS 是 Nextcloud 官方的 iPhone 與 iPad 客戶端，配合自建的 Nextcloud 伺服器使用，檔案存放在自己的伺服器上，而不是某個商業網盤的機房裡。日常功能覆蓋完整：瀏覽與預覽檔案、離線收藏、照片自動上傳、分享連結、文件協作入口，介面也跟得上系統設計語言。目錄裡已有它的安卓客戶端與服務端條目，這條補的是 Apple 端，讓全家裝置都能接同一臺自建雲盤。需要把預期放對：它不是開箱即用的網盤服務，沒有伺服器就無處登入，自建伺服器的域名、證書、備份與更新都要自己維護，換來的是資料主權和不受容量套餐限制。已經在跑 Nextcloud 的人直接裝；還沒伺服器的人，先想清楚是否願意長期維護，再決定入坑，半途而廢的自建雲盤比不用更糟。",
+   "install": "在 App Store 安装（iOS 17 或更高版本），也可加入 TestFlight 公测；首次打开填入自己 Nextcloud 服务器的地址并登录，没有自建服务器则无法使用。",
+   "install_en": "Install from the App Store (iOS 17 or later) or join the TestFlight beta, then enter your own Nextcloud server address and sign in. Without a self-hosted server it cannot be used.",
+   "install_tw": "在 App Store 安裝（iOS 17 或更高版本），也可加入 TestFlight 公測；首次開啟填入自己 Nextcloud 伺服器的地址並登入，沒有自建伺服器則無法使用。",
+   "screenshot": "screens/nextcloud-ios.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/nextcloud/ios/HEAD/Animation.gif"
+  },
+  {
+   "slug": "utm",
+   "name": "UTM",
+   "repo": "utmapp/UTM",
+   "category": "系统",
+   "platforms": [
+    "ios",
+    "macos"
+   ],
+   "download_url": "https://apps.apple.com/us/app/utm-se-retro-pc-emulator/id1564628856",
+   "tagline": "iOS 与 macOS 上的虚拟机，商店版是慢速版",
+   "tagline_en": "Virtual machines on iOS and macOS; the store build is the slow edition",
+   "tagline_tw": "iOS 與 macOS 上的虛擬機器，商店版是慢速版",
+   "intro": "UTM 是基于 QEMU 的系统模拟器与虚拟机宿主，能在 Mac、iPhone 和 iPad 上运行 Windows、Linux 等完整操作系统，支持三十多种处理器架构。两个版本的区别必须先说清：iOS 商店里的是 UTM SE 慢速版，用线程解释器绕开苹果对 JIT 的限制，不用越狱就能装，代价是性能明显弱于完整版，定位是复古 PC 模拟；完整版 UTM 在 iOS 上要靠侧载并处理 JIT 限制，门槛高得多。Mac 上则是另一番景象，有硬件加速虚拟化，商店版付费、官网 DMG 免费，两者功能一致，付费算是支持开发。无论哪个版本，客户机系统镜像都要自己准备，只装自己有权使用的系统；指望在 iPhone 上流畅跑现代 Windows 的人请先降预期，它更适合学习、怀旧和轻量实验。",
+   "intro_en": "UTM is a QEMU-based system emulator and virtual machine host that runs full operating systems such as Windows and Linux on Mac, iPhone and iPad, across more than thirty processor architectures. The two editions must be distinguished first: the iOS store version is UTM SE, the slow edition, which uses a threaded interpreter to work around Apple's JIT restrictions so it installs without jailbreaking, at a clear performance cost, positioned as a retro PC emulator; the full UTM on iOS requires sideloading and dealing with JIT limits, a much higher bar. On Mac the picture differs, with hardware-accelerated virtualisation; the store build is paid while the official DMG is free, with identical features, so paying is a way to support development. Either way, guest system images are yours to supply, for systems you are entitled to use, and anyone expecting smooth modern Windows on an iPhone should lower expectations — it suits learning, nostalgia and light experiments.",
+   "intro_tw": "UTM 是基於 QEMU 的系統模擬器與虛擬機器宿主，能在 Mac、iPhone 和 iPad 上執行 Windows、Linux 等完整作業系統，支援三十多種處理器架構。兩個版本的區別必須先說清：iOS 商店裡的是 UTM SE 慢速版，用執行緒直譯器繞開蘋果對 JIT 的限制，不用越獄就能裝，代價是效能明顯弱於完整版，定位是復古 PC 模擬；完整版 UTM 在 iOS 上要靠側載並處理 JIT 限制，門檻高得多。Mac 上則是另一番景象，有硬體加速虛擬化，商店版付費、官網 DMG 免費，兩者功能一致，付費算是支援開發。無論哪個版本，客戶機系統映象都要自己準備，只裝自己有權使用的系統；指望在 iPhone 上流暢跑現代 Windows 的人請先降預期，它更適合學習、懷舊和輕量實驗。",
+   "install": "iPhone、iPad 在 App Store 安装 UTM SE（iOS 15 或更高版本，慢速版，无需越狱）；完整版 iOS 需按官网文档侧载。Mac 版可从 Mac App Store 付费安装，或从官方 Release 免费下载 DMG。客户机镜像自行准备。",
+   "install_en": "On iPhone and iPad, install UTM SE from the App Store (iOS 15 or later, the slow edition, no jailbreak needed); the full iOS build requires sideloading per the official docs. On Mac, buy it from the Mac App Store or download the free DMG from official Releases. Guest images are yours to supply.",
+   "install_tw": "iPhone、iPad 在 App Store 安裝 UTM SE（iOS 15 或更高版本，慢速版，無需越獄）；完整版 iOS 需按官網文件側載。Mac 版可從 Mac App Store 付費安裝，或從官方 Release 免費下載 DMG。客戶機映象自行準備。",
+   "screenshot": "screens/utm.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/utmapp/UTM/HEAD/screen.png",
+   "baidu_share_url": "https://pan.baidu.com/s/1Wjh6Obft1hH3cgQTuOxMKQ",
+   "baidu_pwd": "xogi",
+   "baidu_version": "v5.0.9-2",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/e7505ebaee84",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "vlc-desktop",
+   "name": "VLC Desktop",
+   "repo": "videolan/vlc",
+   "category": "点播",
+   "tagline": "桌面版万能播放器 官网包下载",
+   "intro": "目录里已有 VLC 安卓版，桌面版一直是缺口，这次补上。VLC 桌面版的本事还是兼容性：本地文件、局域网共享、网络串流，冷门封装和编码基本都能打开，字幕加载、音轨切换、倍速和播放列表也齐全。盒子用户用它多半是在电脑上先验片源，确认文件能播、字幕对得上，再传到 NAS 或盒子，省得在大屏前反复折腾。它没有海报墙，就是老实可靠的播放工具。需要说明的是，桌面版官方包不在 GitHub Release 发布，GitHub 仓库只是源码镜像，下载请认准 VideoLAN 官网，别下网上流传的山寨安装包。它只播放你自己的文件和有权使用的串流地址，内容请使用有权拥有的媒体。它的设置项很多，字幕字体、快捷键、串流输出都能按习惯调，调一次长期受用。",
+   "install": "桌面版为官网包：到 VideoLAN 官网按系统下载 Windows/macOS/Linux 版安装，GitHub 仓库只有源码、没有官方安装包。",
+   "download_url": "https://www.videolan.org/vlc/download-windows.html",
+   "tagline_en": "The plays-anything player for desktop, from the official site",
+   "intro_en": "This directory already lists VLC for Android; the desktop version was the obvious gap. Desktop VLC is still about compatibility: local files, network shares and streams in obscure containers and codecs usually just open, with subtitle loading, audio track switching, speed control and playlists included. Box owners mostly use it on the computer to check media first — confirming a file plays and its subtitles line up before sending it to the NAS or the TV, instead of troubleshooting in front of the big screen. There is no poster wall, just a dependable playback tool. Note that the official desktop packages are not published as GitHub releases; the GitHub repository is a source mirror, so download from the VideoLAN website and avoid lookalike installers floating around. It plays only your own files and streams you are entitled to use, so keep to media you have the right to own. Its settings run deep — subtitle fonts, hotkeys and streaming output can all be tuned once to your habits and then forgotten.",
+   "install_en": "Official-site package: download the Windows, macOS or Linux build from the VideoLAN website. The GitHub repository holds source only, with no official installer.",
+   "tagline_tw": "桌面版萬能播放器 官網包下載",
+   "intro_tw": "目錄裡已有 VLC 安卓版，桌面版一直是缺口，這次補上。VLC 桌面版的本事還是相容性：本地檔案、區域網共享、網路串流，冷門封裝和編碼基本都能開啟，字幕載入、音軌切換、倍速和播放列表也齊全。盒子使用者用它多半是在電腦上先驗片源，確認檔案能播、字幕對得上，再傳到 NAS 或盒子，省得在大屏前反覆折騰。它沒有海報牆，就是老實可靠的播放工具。需要說明的是，桌面版官方包不在 GitHub Release 釋出，GitHub 倉庫只是原始碼映象，下載請認準 VideoLAN 官網，別下網上流傳的山寨安裝包。它只播放你自己的檔案和有權使用的串流地址，內容請使用有權擁有的媒體。它的設定項很多，字幕字型、快捷鍵、串流輸出都能按習慣調，調一次長期受用。",
+   "install_tw": "桌面版為官網包：到 VideoLAN 官網按系統下載 Windows/macOS/Linux 版安裝，GitHub 倉庫只有原始碼、沒有官方安裝包。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null
+  },
+  {
+   "slug": "mpc-hc",
+   "name": "MPC-HC",
+   "repo": "clsid2/mpc-hc",
+   "category": "点播",
+   "tagline": "Windows 经典轻量播放器",
+   "intro": "MPC-HC 是 Windows 上用了很多年的经典轻量播放器，界面简单、启动快，不跟你抢资源。这一维护分支内置 LAV Filters 和 MPC Video Renderer，本地高清文件、复杂字幕、多音轨基本开箱就能播，渲染和色彩设置也给得细，适合在电脑上认真看片、验片的人。它只有 Windows 版，没有 macOS 包，Mac 用户请看目录里的 IINA。盒子用户的用法很实际：新到的文件先在电脑上用 MPC-HC 打开确认编码、字幕和音轨没问题，再进媒体库，免得传到盒子才发现播不了。下载认准官方仓库 Release 的 x64 安装包，第三方打包的所谓增强版不要碰。它只播放你自己的文件，内容请使用有权拥有的媒体。快捷键和画面设置都能按习惯改，老用户换机后把配置带过去就能接着用。",
+   "install": "Windows 专用：从官方 Release 下载 x64 安装包（.exe）安装；没有 macOS 版。",
+   "download_url": "https://github.com/clsid2/mpc-hc/releases",
+   "tagline_en": "The classic lightweight player for Windows",
+   "intro_en": "MPC-HC is the classic lightweight Windows player people have used for years: a simple interface, fast startup, and no appetite for your resources. This maintained fork bundles LAV Filters and the MPC Video Renderer, so local high-definition files, complex subtitles and multiple audio tracks mostly just work, with detailed rendering and colour settings for people who watch or check media carefully on a computer. It is Windows-only with no macOS build; Mac users should look at IINA in this directory instead. For box owners the use is practical: open a new file in MPC-HC first to confirm codec, subtitles and audio tracks, then add it to the library, rather than discovering on the TV that it will not play. Get the x64 installer from the official repository releases and avoid third-party 'enhanced' repacks. It plays only your own files, so use media you have the right to own. Hotkeys and picture settings can be adjusted to taste, and long-time users can carry their configuration to a new machine.",
+   "install_en": "Windows only: download the x64 installer (.exe) from the official releases. There is no macOS version.",
+   "tagline_tw": "Windows 經典輕量播放器",
+   "intro_tw": "MPC-HC 是 Windows 上用了很多年的經典輕量播放器，介面簡單、啟動快，不跟你搶資源。這一維護分支內建 LAV Filters 和 MPC Video Renderer，本地高畫質檔案、複雜字幕、多音軌基本開箱就能播，渲染和色彩設定也給得細，適合在電腦上認真看片、驗片的人。它只有 Windows 版，沒有 macOS 包，Mac 使用者請看目錄裡的 IINA。盒子使用者的用法很實際：新到的檔案先在電腦上用 MPC-HC 開啟確認編碼、字幕和音軌沒問題，再進媒體庫，免得傳到盒子才發現播不了。下載認準官方倉庫 Release 的 x64 安裝包，第三方打包的所謂增強版不要碰。它只播放你自己的檔案，內容請使用有權擁有的媒體。快捷鍵和畫面設定都能按習慣改，老使用者換機後把配置帶過去就能接著用。",
+   "install_tw": "Windows 專用：從官方 Release 下載 x64 安裝包（.exe）安裝；沒有 macOS 版。",
+   "platforms": [
+    "windows"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1poqRh7LFCgc-4Pjs5Gfc_w",
+   "baidu_pwd": "uhui",
+   "baidu_version": "2.8.7",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/a92d5438c6bb",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "smplayer",
+   "name": "SMPlayer",
+   "repo": "smplayer-dev/smplayer",
+   "category": "点播",
+   "tagline": "记住进度与字幕设置的 mpv 外壳",
+   "intro": "SMPlayer 是给 mpv 内核套的图形外壳，解码能力继承 mpv，操作却照顾普通用户：它会记住每个文件的播放进度、音量和字幕设置，下次打开接着上次看，字幕延迟、倍速、均衡器这些常用调整都在菜单里，不用记快捷键。Windows 和 macOS 都有官方包，适合在电脑上整理和预看片源、再传给盒子的人。要如实提醒：官方 Windows x64 安装包文件名带 unsigned，即未做代码签名，安装时系统可能弹出未知发布者提示，这一点请知情后再装，务必从官方 Release 下载、核对来源，别去第三方站下同名包。它只播放你自己的文件和有权使用的地址，内容请使用有权拥有的媒体。播放列表和收藏夹也做得顺手，适合把常看的本地收藏按自己的习惯排好。",
+   "install": "从官方 Release 按系统下载：Windows 为 x64 安装包（文件名带 unsigned，未签名，系统可能提示未知发布者），macOS 按芯片选 arm64/x86_64 的 dmg。",
+   "download_url": "https://github.com/smplayer-dev/smplayer/releases",
+   "tagline_en": "An mpv front-end that remembers position and subtitle settings",
+   "intro_en": "SMPlayer is a graphical front-end around the mpv core: decoding inherits mpv's strengths, while the interface looks after ordinary users. It remembers each file's playback position, volume and subtitle settings, so reopening a file picks up where you left off, and subtitle delay, speed and equaliser adjustments live in menus instead of keyboard shortcuts. Official packages exist for both Windows and macOS, suiting anyone who organises and previews media on a computer before sending it to the box. One honest caveat: the official Windows x64 installer is named 'unsigned', meaning it carries no code signature, so Windows may warn about an unknown publisher. Know that before installing, download only from the official releases, and avoid same-named packages from third-party sites. It plays only your own files and addresses you are entitled to use, so keep to media you have the right to own. Playlists and favourites are handled smoothly too, suiting a local collection arranged the way you like it.",
+   "install_en": "Download from the official releases: Windows gets the x64 installer (named 'unsigned' — no code signature, so Windows may warn about an unknown publisher); on macOS pick the arm64 or x86_64 dmg for your chip.",
+   "tagline_tw": "記住進度與字幕設定的 mpv 外殼",
+   "intro_tw": "SMPlayer 是給 mpv 核心套的圖形外殼，解碼能力繼承 mpv，操作卻照顧普通使用者：它會記住每個檔案的播放進度、音量和字幕設定，下次開啟接著上次看，字幕延遲、倍速、均衡器這些常用調整都在選單裡，不用記快捷鍵。Windows 和 macOS 都有官方包，適合在電腦上整理和預看片源、再傳給盒子的人。要如實提醒：官方 Windows x64 安裝包檔名帶 unsigned，即未做程式碼簽名，安裝時系統可能彈出未知釋出者提示，這一點請知情後再裝，務必從官方 Release 下載、核對來源，別去第三方站下同名包。它只播放你自己的檔案和有權使用的地址，內容請使用有權擁有的媒體。播放列表和收藏夾也做得順手，適合把常看的本地收藏按自己的習慣排好。",
+   "install_tw": "從官方 Release 按系統下載：Windows 為 x64 安裝包（檔名帶 unsigned，未簽名，系統可能提示未知釋出者），macOS 按晶片選 arm64/x86_64 的 dmg。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/14nhqbGc0zSXvjK1u36MQ-Q",
+   "baidu_pwd": "utzu",
+   "baidu_version": "v26.8.29",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/118b385a4f68",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "qmplay2",
+   "name": "QMPlay2",
+   "repo": "zaps166/QMPlay2",
+   "category": "点播",
+   "tagline": "FFmpeg 全格式播放器 带播放列表与电台",
+   "intro": "QMPlay2 是基于 FFmpeg 的全格式桌面播放器，Windows 和 macOS 都有官方包，更新节奏很快。它不只播本地文件：播放列表、章节与音视频流信息、均衡器、网络电台都集成在一个窗口里，文件能不能播、是什么编码、几条音轨，一眼能看清。盒子用户拿它验片源很顺手，确认无误再进媒体库；平时在电脑上听电台、看本地收藏也不用再开别的软件。界面信息量大，第一次打开会觉得密，用惯了反而省事。下载认准官方 Release，Windows 选 Win64 安装包，macOS 选 dmg。它只播放你自己的文件和有权使用的内容，在线功能请遵守对应平台条款。它还支持下载与歌词等扩展功能，装一个顶几个小工具，桌面上少开几个窗口。",
+   "install": "从官方 Release 下载：Windows 选 QMPlay2-Win64 安装包（.exe），macOS 选 dmg，装好即可播放本地文件。",
+   "download_url": "https://github.com/zaps166/QMPlay2/releases",
+   "tagline_en": "An FFmpeg all-format player with playlists and radio",
+   "intro_en": "QMPlay2 is an FFmpeg-based all-format desktop player with official Windows and macOS packages and a fast update pace. It does more than play local files: playlists, chapter and stream information, an equaliser and internet radio all live in one window, so whether a file plays, what codec it uses and how many audio tracks it has are visible at a glance. That makes it handy for box owners checking media before it enters the library, and it doubles as an everyday desktop player for local collections and radio. The interface is dense at first sight, but once familiar it saves time. Download from the official releases — the Win64 installer on Windows, the dmg on macOS. It plays only your own files and content you are entitled to use; follow each platform's terms for any online features. Downloader and lyrics features are built in as well, so one program replaces several small utilities on the desktop.",
+   "install_en": "Download from the official releases: the QMPlay2-Win64 installer (.exe) on Windows or the dmg on macOS, then open your local files.",
+   "tagline_tw": "FFmpeg 全格式播放器 帶播放列表與電臺",
+   "intro_tw": "QMPlay2 是基於 FFmpeg 的全格式桌面播放器，Windows 和 macOS 都有官方包，更新節奏很快。它不只播本地檔案：播放列表、章節與音影片流資訊、均衡器、網路電臺都整合在一個視窗裡，檔案能不能播、是什麼編碼、幾條音軌，一眼能看清。盒子使用者拿它驗片源很順手，確認無誤再進媒體庫；平時在電腦上聽電臺、看本地收藏也不用再開別的軟體。介面資訊量大，第一次開啟會覺得密，用慣了反而省事。下載認準官方 Release，Windows 選 Win64 安裝包，macOS 選 dmg。它只播放你自己的檔案和有權使用的內容，線上功能請遵守對應平臺條款。它還支援下載與歌詞等擴充套件功能，裝一個頂幾個小工具，桌面上少開幾個視窗。",
+   "install_tw": "從官方 Release 下載：Windows 選 QMPlay2-Win64 安裝包（.exe），macOS 選 dmg，裝好即可播放本地檔案。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": "screens/qmplay2.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/zaps166/GitHubCommonContents/master/Screenshots/QMPlay2.webp",
+   "baidu_share_url": "https://pan.baidu.com/s/1eLxQVLDJDcAbOuXaOd-tjg",
+   "baidu_pwd": "gk02",
+   "baidu_version": "26.12.21",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/1984f4f68a45",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "jellyfin-desktop",
+   "name": "Jellyfin Desktop",
+   "repo": "jellyfin/jellyfin-desktop",
+   "category": "点播",
+   "tagline": "Jellyfin 官方桌面客户端 直放免转码",
+   "intro": "目录里已有 Jellyfin 服务端和安卓、电视客户端，桌面客户端这次补齐。Jellyfin Desktop 是官方桌面客户端，基于 Qt WebEngine 和 libmpv，好处是很多格式能在电脑上直接播放、不用服务端转码，硬件解码和音频直通也支持，在电脑上看自有媒体库的体验接近本地播放器。家里已经有 Jellyfin 服务端的人，书房电脑、笔记本上装一个，进度和盒子端互通。要如实说明：官方稳定版发布节奏偏慢，仓库里还有开发构建，普通用户建议装稳定版 Release，别追 nightly。下载认准官方仓库，Windows 选 x64 安装包，macOS 按芯片选 dmg。它只连接你自己的 Jellyfin 服务端，片库请使用自己有权拥有的媒体。多用户和家长控制沿用服务端设置，家里谁看什么、看到哪，互不干扰。",
+   "install": "先有自己的 Jellyfin 服务端，再从官方 Release 装稳定版：Windows 选 windows-x64 安装包，macOS 按芯片选 AppleSilicon/Intel 的 dmg，登录服务端地址即可。",
+   "download_url": "https://github.com/jellyfin/jellyfin-desktop/releases",
+   "tagline_en": "The official Jellyfin desktop client, direct play without transcoding",
+   "intro_en": "This directory already lists the Jellyfin server plus its Android and TV clients; the desktop client completes the set. Jellyfin Desktop is the official client built on Qt WebEngine and libmpv, and its advantage is direct play: many formats play on the computer without the server transcoding, with hardware decoding and audio passthrough supported, so watching your own library on a computer feels like a local player. If you already run a Jellyfin server at home, installing this on a study PC or laptop keeps progress in sync with the TV box. One honest note: stable releases move slowly and the repository also offers development builds, so ordinary users should stick to the stable release rather than chasing nightly builds. Download from the official repository — the x64 installer on Windows, the dmg for your chip on macOS. It connects only to your own Jellyfin server, so fill the library with media you have the right to own. Multi-user accounts and parental controls follow the server settings, so everyone at home keeps their own place.",
+   "install_en": "You need your own Jellyfin server first. Install the stable build from the official releases — windows-x64 installer on Windows, AppleSilicon or Intel dmg on macOS — then sign in to your server.",
+   "tagline_tw": "Jellyfin 官方桌面客戶端 直放免轉碼",
+   "intro_tw": "目錄裡已有 Jellyfin 服務端和安卓、電視客戶端，桌面客戶端這次補齊。Jellyfin Desktop 是官方桌面客戶端，基於 Qt WebEngine 和 libmpv，好處是很多格式能在電腦上直接播放、不用服務端轉碼，硬體解碼和音訊直通也支援，在電腦上看自有媒體庫的體驗接近本地播放器。家裡已經有 Jellyfin 服務端的人，書房電腦、筆記本上裝一個，進度和盒子端互通。要如實說明：官方穩定版釋出節奏偏慢，倉庫裡還有開發構建，普通使用者建議裝穩定版 Release，別追 nightly。下載認準官方倉庫，Windows 選 x64 安裝包，macOS 按晶片選 dmg。它只連線你自己的 Jellyfin 服務端，片庫請使用自己有權擁有的媒體。多使用者和家長控制沿用服務端設定，家裡誰看什麼、看到哪，互不干擾。",
+   "install_tw": "先有自己的 Jellyfin 服務端，再從官方 Release 裝穩定版：Windows 選 windows-x64 安裝包，macOS 按晶片選 AppleSilicon/Intel 的 dmg，登入服務端地址即可。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": "screens/jellyfin-desktop.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/jellyfin/jellyfin-desktop/HEAD/screenshots/video_player.png",
+   "baidu_share_url": "https://pan.baidu.com/s/1pVmPgl1SRAT4uDkNbfCb6A",
+   "baidu_pwd": "662q",
+   "baidu_version": "v1.12.0",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/44d74a3c725a",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "tunarr",
+   "name": "Tunarr",
+   "repo": "chrisbenincasa/tunarr",
+   "category": "直播",
+   "tagline": "把自有媒体库编成电视频道与节目单",
+   "intro": "Tunarr 解决的是一个很具体的念想：片库太大了，选片比看片累，不如编成电视频道打开就看。它连接你自己的 Plex、Jellyfin 或 Emby 媒体库，把电影剧集按规则排成带节目单的虚拟频道，再以 IPTV 方式输出，盒子上的直播应用就能像看电视一样换台、看节目指南。频道怎么编、几点播什么，完全由你自己的收藏决定。它不含任何频道源，也不提供任何影视内容，只用自有媒体库，这一点务必清楚。Windows 官方包是 zip 压缩包、没有安装器，macOS 有 dmg；它更适合装在常开的电脑或 NAS 上长期运行。下载认准官方 Release。排台规则可以按类型、年代、系列来编，周末电影台、深夜动画台随手就能搭。",
+   "install": "装在常开的电脑或 NAS 上：Windows 下载 win-x64 的 zip 解压运行（无安装器），macOS 选对应芯片 dmg；启动后在网页界面连接自己的 Plex/Jellyfin/Emby 媒体库编频道。",
+   "download_url": "https://github.com/chrisbenincasa/tunarr/releases",
+   "tagline_en": "Turn your own library into TV channels with a programme guide",
+   "intro_en": "Tunarr answers a specific feeling: the library has grown so large that choosing takes longer than watching, so why not turn it into television channels you simply switch on. It connects to your own Plex, Jellyfin or Emby library, schedules films and episodes into virtual channels with a programme guide, and outputs them as IPTV, so live-TV apps on the box can change channels and browse the guide like real television. What each channel plays and when is decided entirely by your own collection. It contains no channel sources and provides no films or shows; it works only with your own library, and that boundary matters. The official Windows package is a zip with no installer, while macOS gets a dmg, and it is best run on an always-on computer or NAS. Download from the official releases. Channels can be built by genre, era or series, so a weekend movie channel or a late-night animation channel takes minutes to assemble.",
+   "install_en": "Run it on an always-on computer or NAS: unzip the win-x64 zip on Windows (no installer) or use the dmg for your chip on macOS, then connect your own Plex, Jellyfin or Emby library in the web interface and build channels.",
+   "tagline_tw": "把自有媒體庫編成電影片道與節目單",
+   "intro_tw": "Tunarr 解決的是一個很具體的念想：片庫太大了，選片比看片累，不如編成電影片道開啟就看。它連線你自己的 Plex、Jellyfin 或 Emby 媒體庫，把電影劇集按規則排成帶節目單的虛擬頻道，再以 IPTV 方式輸出，盒子上的直播應用就能像看電視一樣換臺、看節目指南。頻道怎麼編、幾點播什麼，完全由你自己的收藏決定。它不含任何頻道源，也不提供任何影視內容，只用自有媒體庫，這一點務必清楚。Windows 官方包是 zip 壓縮包、沒有安裝器，macOS 有 dmg；它更適合裝在常開的電腦或 NAS 上長期執行。下載認準官方 Release。排臺規則可以按型別、年代、系列來編，週末電影臺、深夜動畫臺隨手就能搭。",
+   "install_tw": "裝在常開的電腦或 NAS 上：Windows 下載 win-x64 的 zip 解壓執行（無安裝器），macOS 選對應晶片 dmg；啟動後在網頁介面連線自己的 Plex/Jellyfin/Emby 媒體庫編頻道。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "web"
+   ],
+   "screenshot": "screens/tunarr.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/chrisbenincasa/tunarr/HEAD/design/tunarr-guide.png",
+   "baidu_share_url": "https://pan.baidu.com/s/1DyxZM5Rzkoe_NwibMSMbGw",
+   "baidu_pwd": "bwgz",
+   "baidu_version": "v2026.12.1",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/126a2809e4e5",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "moonlight-qt",
+   "name": "Moonlight Qt",
+   "repo": "moonlight-stream/moonlight-qt",
+   "category": "电视游戏",
+   "tagline": "Moonlight 官方桌面串流客户端",
+   "intro": "目录里已有 Moonlight 安卓版和串流主机端 Sunshine，桌面客户端这次补上，闭环就齐了。Moonlight Qt 是 Moonlight 的官方桌面客户端，装在笔记本或另一台电脑上，连接自家游戏电脑上的 Sunshine，把游戏画面串流过来玩，键鼠和手柄输入都能回传。适合游戏电脑在书房、人想在客厅或卧室的电脑上玩的场景，局域网有线连接时延迟控制得不错。它只连接你自己的电脑，不提供任何游戏，游戏请使用自己正版购买的。配对方式和盒子端一样，在 Sunshine 管理页输入客户端显示的 PIN 码。下载认准官方 Release，Windows 选 Setup 安装包，macOS 选 dmg。画质和码率可以在客户端里调，网络一般时降一点码率，流畅比清晰更重要。",
+   "install": "游戏电脑先装好 Sunshine 并同网段，桌面端从官方 Release 装 Moonlight（Windows 选 Setup 安装包，macOS 选 dmg），配对时在 Sunshine 管理页输入 PIN 码。",
+   "download_url": "https://github.com/moonlight-stream/moonlight-qt/releases",
+   "tagline_en": "The official Moonlight streaming client for desktop",
+   "intro_en": "This directory already lists Moonlight for Android and the Sunshine streaming host; the desktop client completes the loop. Moonlight Qt is the official desktop client: install it on a laptop or second computer, connect to Sunshine running on your own gaming PC, and play with the picture streamed across the network and keyboard, mouse and controller input sent back. It suits the setup where the gaming PC lives in the study but you want to play from a computer in the living room or bedroom, and delay stays respectable on a wired local network. It connects only to your own computer and provides no games; play titles you legitimately own. Pairing works as on the box: type the PIN shown by the client into Sunshine's management page. Download from the official releases — the Setup installer on Windows, the dmg on macOS. Quality and bitrate are adjustable in the client; on a weaker network, lowering bitrate for smoothness beats chasing sharpness.",
+   "install_en": "Install Sunshine on the gaming PC on the same network first, then Moonlight from the official releases (Setup installer on Windows, dmg on macOS) and enter the pairing PIN in Sunshine's management page.",
+   "tagline_tw": "Moonlight 官方桌面串流客戶端",
+   "intro_tw": "目錄裡已有 Moonlight 安卓版和串流主機端 Sunshine，桌面客戶端這次補上，閉環就齊了。Moonlight Qt 是 Moonlight 的官方桌面客戶端，裝在筆記本或另一臺電腦上，連線自家遊戲電腦上的 Sunshine，把遊戲畫面串流過來玩，鍵鼠和手柄輸入都能回傳。適合遊戲電腦在書房、人想在客廳或臥室的電腦上玩的場景，區域網有線連線時延遲控制得不錯。它只連線你自己的電腦，不提供任何遊戲，遊戲請使用自己正版購買的。配對方式和盒子端一樣，在 Sunshine 管理頁輸入客戶端顯示的 PIN 碼。下載認準官方 Release，Windows 選 Setup 安裝包，macOS 選 dmg。畫質和位元速率可以在客戶端裡調，網路一般時降一點位元速率，流暢比清晰更重要。",
+   "install_tw": "遊戲電腦先裝好 Sunshine 並同網段，桌面端從官方 Release 裝 Moonlight（Windows 選 Setup 安裝包，macOS 選 dmg），配對時在 Sunshine 管理頁輸入 PIN 碼。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1UgdJuDt7-7z11KV7k4sZgQ",
+   "baidu_pwd": "lyjb",
+   "baidu_version": "v6.2.0",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/344cd0ee5fb0",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "chiaki-ng",
+   "name": "chiaki-ng",
+   "repo": "streetpea/chiaki-ng",
+   "category": "电视游戏",
+   "tagline": "开源 PlayStation 远程游玩客户端",
+   "intro": "chiaki-ng 是开源的 PlayStation Remote Play 客户端，让你在电脑上串流自家 PS4 或 PS5 的画面来玩，主机在客厅、人坐在书房电脑前也能接着打。它是社区维护的开源实现，不是索尼官方应用，配对和连接走的是主机本身的远程游玩功能，账号与主机都得是你自己的。局域网内体验取决于网络质量，有线优先，无线就看路由器脸色。macOS 官方包目前只有 arm64 版本，Intel Mac 用户请先确认。下载认准官方 Release，Windows 选 win_x64 安装包。它不提供任何游戏，游戏与账号请使用自己正版购买和注册的，串流也只连自家主机。手柄支持主流型号，键位可以在设置里改，第一次配对成功后以后打开就能连。",
+   "install": "主机先开启远程游玩并与电脑同网段，电脑端从官方 Release 装 chiaki-ng（Windows 选 win_x64 安装包，macOS 只有 arm64 的 dmg），按提示与自家 PS4/PS5 配对。",
+   "download_url": "https://github.com/streetpea/chiaki-ng/releases",
+   "tagline_en": "Open-source PlayStation Remote Play client",
+   "intro_en": "chiaki-ng is an open-source PlayStation Remote Play client that streams your own PS4 or PS5 to a computer, so the console can stay in the living room while you keep playing at a desk in the study. It is a community-maintained open-source implementation, not a Sony app; pairing and connection use the console's own Remote Play feature, and both the account and the console must be yours. On a local network the experience depends on connection quality — wired first, and on Wi-Fi you are at the router's mercy. The official macOS package is currently arm64-only, so Intel Mac owners should check before downloading. Get the win_x64 installer on Windows from the official releases. It provides no games; use titles and an account you legitimately own, and stream only from your own console. Mainstream controllers are supported with remappable buttons, and after the first pairing, later connections are one click.",
+   "install_en": "Enable Remote Play on your console on the same network, install chiaki-ng from the official releases (win_x64 installer on Windows; macOS dmg is arm64-only), then pair it with your own PS4 or PS5.",
+   "tagline_tw": "開源 PlayStation 遠端遊玩客戶端",
+   "intro_tw": "chiaki-ng 是開源的 PlayStation Remote Play 客戶端，讓你在電腦上串流自家 PS4 或 PS5 的畫面來玩，主機在客廳、人坐在書房電腦前也能接著打。它是社群維護的開源實現，不是索尼官方應用，配對和連線走的是主機本身的遠端遊玩功能，賬號與主機都得是你自己的。區域網內體驗取決於網路質量，有線優先，無線就看路由器臉色。macOS 官方包目前只有 arm64 版本，Intel Mac 使用者請先確認。下載認準官方 Release，Windows 選 win_x64 安裝包。它不提供任何遊戲，遊戲與賬號請使用自己正版購買和註冊的，串流也只連自家主機。手柄支援主流型號，鍵位可以在設定裡改，第一次配對成功後以後開啟就能連。",
+   "install_tw": "主機先開啟遠端遊玩並與電腦同網段，電腦端從官方 Release 裝 chiaki-ng（Windows 選 win_x64 安裝包，macOS 只有 arm64 的 dmg），按提示與自家 PS4/PS5 配對。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/12yjytSWTJOv5yDJfEtDyIA",
+   "baidu_pwd": "0rzd",
+   "baidu_version": "v1.10.1",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/8ee877e67c4f",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "open-video-downloader",
+   "name": "Open Video Downloader",
+   "repo": "jely2002/youtube-dl-gui",
+   "category": "工具",
+   "tagline": "yt-dlp 的图形界面下载器",
+   "intro": "目录里已有命令行 yt-dlp，图形版这次补上。Open Video Downloader 是 yt-dlp 的图形外壳，粘贴链接、选画质和格式、要不要字幕与元数据，点下载即可，不用记参数，支持的站点范围跟随 yt-dlp 本身。下载好的文件放进媒体库，盒子上离线看，不受网络波动影响。Windows 和 macOS 都有官方安装包，包体积不大。必须说清：它只是下载工具，只下载你有权保存的内容，比如自己上传的、已获授权的或平台明确允许保存的视频，并遵守版权与平台条款，本站不提供也不推荐用它抓取盗版内容。下载认准官方 Release，Windows 选 x64-setup 安装包，macOS 按芯片选 dmg。下载队列和历史记录都在界面里，批量保存自己有权保存的播放列表也方便。",
+   "install": "从官方 Release 下载：Windows 选 x64-setup 安装包，macOS 按芯片选 x64/aarch64 的 dmg；只下载自己有权保存的内容。",
+   "download_url": "https://github.com/jely2002/youtube-dl-gui/releases",
+   "tagline_en": "A graphical downloader built on yt-dlp",
+   "intro_en": "This directory already lists the command-line yt-dlp; this is its graphical counterpart. Open Video Downloader wraps yt-dlp in a window: paste a link, pick quality and format, choose whether to include subtitles and metadata, and click download, with no parameters to memorise and site support following yt-dlp itself. Saved files can go into your library for offline viewing on the box, free from network hiccups. Official installers exist for both Windows and macOS and are small. To be clear: it is only a download tool. Download only content you have the right to save — your own uploads, material you are licensed to keep, or videos a platform explicitly allows saving — and respect copyright and platform terms; this directory does not offer or recommend using it to grab pirated content. Get it from the official releases: the x64-setup installer on Windows, the dmg for your chip on macOS. The download queue and history live in the interface, making batches of playlists you are entitled to save easy to manage.",
+   "install_en": "Download from the official releases: the x64-setup installer on Windows or the x64/aarch64 dmg on macOS. Only download content you have the right to save.",
+   "tagline_tw": "yt-dlp 的圖形介面下載器",
+   "intro_tw": "目錄裡已有命令列 yt-dlp，圖形版這次補上。Open Video Downloader 是 yt-dlp 的圖形外殼，貼上連結、選畫質和格式、要不要字幕與後設資料，點下載即可，不用記引數，支援的站點範圍跟隨 yt-dlp 本身。下載好的檔案放進媒體庫，盒子上離線看，不受網路波動影響。Windows 和 macOS 都有官方安裝包，包體積不大。必須說清：它只是下載工具，只下載你有權儲存的內容，比如自己上傳的、已獲授權的或平臺明確允許儲存的影片，並遵守版權與平臺條款，本站不提供也不推薦用它抓取盜版內容。下載認準官方 Release，Windows 選 x64-setup 安裝包，macOS 按晶片選 dmg。下載佇列和歷史記錄都在介面裡，批次儲存自己有權儲存的播放列表也方便。",
+   "install_tw": "從官方 Release 下載：Windows 選 x64-setup 安裝包，macOS 按晶片選 x64/aarch64 的 dmg；只下載自己有權儲存的內容。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1mEuUtYoK4Ytr-uQnNsmP1g",
+   "baidu_pwd": "jq5s",
+   "baidu_version": "app-v3.2.1",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/754720f4da25",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "nextcloud-desktop",
+   "name": "Nextcloud Desktop",
+   "repo": "nextcloud/desktop",
+   "category": "文件",
+   "tagline": "自建 Nextcloud 的桌面同步客户端",
+   "intro": "目录里已有 Nextcloud 安卓端和服务端，桌面同步端这次补齐。Nextcloud Desktop 把电脑上的文件夹与你自建的 Nextcloud 服务器双向同步，照片、文档、字幕包在电脑改完，服务器和手机、盒子那边就跟着更新，数据在自己手里，不经过第三方云盘。它支持选择性同步，硬盘小的笔记本可以只同步需要的目录。官方安装包发布在 Nextcloud 官方 releases 仓库，Windows 是 msi、macOS 是 pkg，认准官方来源，别下第三方打包版。同步不是备份，误删也会同步过去，重要文件请另外做备份，并善用服务器端的版本与回收站功能。连接只填你自己的服务器地址。同步状态在系统托盘里随时可见，哪个文件在传、哪个冲突了，一眼能看清。",
+   "install": "先有自己的 Nextcloud 服务端，再从官方 releases 仓库下载桌面端（Windows 选 x64 的 msi，macOS 选 pkg），登录自家服务器并选择要同步的文件夹。",
+   "download_url": "https://github.com/nextcloud-releases/desktop/releases",
+   "tagline_en": "Desktop sync client for your self-hosted Nextcloud",
+   "intro_en": "This directory already lists Nextcloud for Android and the server; the desktop sync client completes the set. Nextcloud Desktop keeps folders on your computer in two-way sync with your self-hosted Nextcloud server, so photos, documents and subtitle packs edited on the computer update on the server, phone and box, with the data staying in your hands instead of a third-party cloud drive. Selective sync lets a laptop with a small drive mirror only the folders it needs. Official installers are published in Nextcloud's official releases repository — an msi on Windows and a pkg on macOS — so stick to that source and avoid third-party repacks. Sync is not backup: deletions sync too, so keep a real backup of important files and use the server's versions and trash features. Connect it only to your own server. Sync status is always visible in the system tray, so what is transferring and what conflicted is clear at a glance.",
+   "install_en": "You need your own Nextcloud server first. Download the desktop client from the official releases repository (x64 msi on Windows, pkg on macOS), sign in to your server and choose folders to sync.",
+   "tagline_tw": "自建 Nextcloud 的桌面同步客戶端",
+   "intro_tw": "目錄裡已有 Nextcloud 安卓端和服務端，桌面同步端這次補齊。Nextcloud Desktop 把電腦上的資料夾與你自建的 Nextcloud 伺服器雙向同步，照片、文件、字幕包在電腦改完，伺服器和手機、盒子那邊就跟著更新，資料在自己手裡，不經過第三方雲盤。它支援選擇性同步，硬碟小的筆記本可以只同步需要的目錄。官方安裝包釋出在 Nextcloud 官方 releases 倉庫，Windows 是 msi、macOS 是 pkg，認準官方來源，別下第三方打包版。同步不是備份，誤刪也會同步過去，重要檔案請另外做備份，並善用伺服器端的版本與回收站功能。連線只填你自己的伺服器地址。同步狀態在系統托盤裡隨時可見，哪個檔案在傳、哪個衝突了，一眼能看清。",
+   "install_tw": "先有自己的 Nextcloud 服務端，再從官方 releases 倉庫下載桌面端（Windows 選 x64 的 msi，macOS 選 pkg），登入自家伺服器並選擇要同步的資料夾。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": "screens/nextcloud-desktop.jpg",
+   "screenshot_source": "https://raw.githubusercontent.com/nextcloud/desktop/HEAD/doc/images/main_dialog_christine.png",
+   "baidu_share_url": "https://pan.baidu.com/s/1Jt9izzrqGh88RsutJcEY-A",
+   "baidu_pwd": "i2zd",
+   "baidu_version": "v35.0.7",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/d08ef81fe9fd",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "cryptomator",
+   "name": "Cryptomator",
+   "repo": "cryptomator/cryptomator",
+   "category": "文件",
+   "tagline": "给云盘文件夹加密的保险库",
+   "intro": "Cryptomator 解决的是把文件放进云盘又不放心的问题：它在本地建一个加密保险库，你往里面放文件，它加密后再同步到云盘，云盘上看到的只是密文，密码只在你手里。配合目录里的同步与备份工具用很顺，照片、证件扫描件这类敏感文件先加密再上云。它是本地加密工具，不提供云存储空间，也不帮你找回密码——保险库密码丢了，里面的文件就找不回来，务必离线妥善保存。Windows 和 macOS 都有官方包，下载认准官方 Release，Windows 选 x64 安装包，macOS 按芯片选 dmg。加密的是你自己的文件，请只处理有权处理的内容。保险库可以建多个，工作文件和私人照片分开加密，密码也可以各设各的。",
+   "install": "从官方 Release 下载：Windows 选 x64 安装包（.exe），macOS 按芯片选 arm64/x64 的 dmg；建保险库时设好密码并离线保存，丢了无法找回。",
+   "download_url": "https://github.com/cryptomator/cryptomator/releases",
+   "tagline_en": "An encrypted vault for your cloud folders",
+   "intro_en": "Cryptomator answers the unease of putting files in a cloud drive: it creates an encrypted vault locally, you drop files in, and only ciphertext syncs to the cloud, where the provider sees scrambled data while the password stays with you. It pairs well with the sync and backup tools in this directory — encrypt sensitive material such as photos and scanned documents before it goes online. It is a local encryption tool: it provides no cloud storage and cannot recover your password. Lose the vault password and the files inside are gone, so store it offline and carefully. Official packages exist for Windows and macOS; download from the official releases, the x64 installer on Windows and the dmg for your chip on macOS. It encrypts your own files, so only handle content you have the right to handle. You can create several vaults — work files and private photos encrypted separately, each with its own password.",
+   "install_en": "Download from the official releases: the x64 installer (.exe) on Windows or the arm64/x64 dmg on macOS. Set the vault password carefully and store it offline — it cannot be recovered.",
+   "tagline_tw": "給雲盤資料夾加密的保險庫",
+   "intro_tw": "Cryptomator 解決的是把檔案放進雲盤又不放心的問題：它在本地建一個加密保險庫，你往裡面放檔案，它加密後再同步到雲盤，雲盤上看到的只是密文，密碼只在你手裡。配合目錄裡的同步與備份工具用很順，照片、證件掃描件這類敏感檔案先加密再上雲。它是本地加密工具，不提供雲端儲存空間，也不幫你找回密碼——保險庫密碼丟了，裡面的檔案就找不回來，務必離線妥善儲存。Windows 和 macOS 都有官方包，下載認準官方 Release，Windows 選 x64 安裝包，macOS 按晶片選 dmg。加密的是你自己的檔案，請只處理有權處理的內容。保險庫可以建多個，工作檔案和私人照片分開加密，密碼也可以各設各的。",
+   "install_tw": "從官方 Release 下載：Windows 選 x64 安裝包（.exe），macOS 按晶片選 arm64/x64 的 dmg；建保險庫時設好密碼並離線儲存，丟了無法找回。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1lVOFgUnc5S0YvHZP1in-bg",
+   "baidu_pwd": "1wns",
+   "baidu_version": "1.20.0",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/745387bb5943",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "backrest",
+   "name": "Backrest",
+   "repo": "garethgeorge/backrest",
+   "category": "文件",
+   "tagline": "restic 的图形备份界面",
+   "intro": "目录里已有命令行 restic，图形版这次补上。Backrest 给 restic 套了一个网页管理界面，备份计划、仓库、快照浏览、定时执行都在页面上点选完成，不用记命令，备份目标可以是本地硬盘、NAS 或经 rclone 到达的云存储，加密和去重还是 restic 那套可靠逻辑。适合愿意把家庭照片和文档备份做扎实、但不想敲命令的人，装在常开电脑或 NAS 上长期运行。仓库密码丢了数据找不回来，务必离线保存；备份完定期试恢复，别等出事才发现备份是坏的。Windows 有官方安装包，macOS 是 app 压缩包，下载认准官方 Release。备份计划可以设保留策略，老快照自动清理，硬盘不会被备份悄悄吃满。",
+   "install": "装在常开电脑或 NAS 上：Windows 从官方 Release 下载 Setup 安装包，macOS 选对应芯片的 app.zip；启动后在网页界面建仓库和备份计划，仓库密码离线保存。",
+   "download_url": "https://github.com/garethgeorge/backrest/releases",
+   "tagline_en": "A graphical backup interface for restic",
+   "intro_en": "This directory already lists the command-line restic; Backrest adds the graphical layer. It wraps restic in a web management interface where backup plans, repositories, snapshot browsing and scheduling are handled by clicking instead of memorising commands, while encryption and deduplication remain restic's dependable logic. Destinations can be a local drive, a NAS, or cloud storage reached through rclone. It suits people who want home photos and documents properly backed up without living in a terminal, running on an always-on computer or NAS. Lose the repository password and the data is unrecoverable, so store it offline, and test restores regularly instead of discovering a broken backup during an emergency. Windows gets an official installer and macOS an app zip; download from the official releases. Plans support retention policies, so old snapshots are pruned automatically instead of quietly filling the disk.",
+   "install_en": "Run it on an always-on computer or NAS: the Setup installer on Windows or the app.zip for your chip on macOS, both from the official releases. Create repositories and plans in the web interface, and store the repository password offline.",
+   "tagline_tw": "restic 的圖形備份介面",
+   "intro_tw": "目錄裡已有命令列 restic，圖形版這次補上。Backrest 給 restic 套了一個網頁管理介面，備份計劃、倉庫、快照瀏覽、定時執行都在頁面上點選完成，不用記命令，備份目標可以是本地硬碟、NAS 或經 rclone 到達的雲端儲存，加密和去重還是 restic 那套可靠邏輯。適合願意把家庭照片和文件備份做紮實、但不想敲命令的人，裝在常開電腦或 NAS 上長期執行。倉庫密碼丟了資料找不回來，務必離線儲存；備份完定期試恢復，別等出事才發現備份是壞的。Windows 有官方安裝包，macOS 是 app 壓縮包，下載認準官方 Release。備份計劃可以設保留策略，老快照自動清理，硬碟不會被備份悄悄吃滿。",
+   "install_tw": "裝在常開電腦或 NAS 上：Windows 從官方 Release 下載 Setup 安裝包，macOS 選對應晶片的 app.zip；啟動後在網頁介面建倉庫和備份計劃，倉庫密碼離線儲存。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": "screens/backrest.jpg",
+   "screenshot_source": "https://f000.backblazeb2.com/file/gshare/screenshots/backrest-1.11.1-dashboard.png",
+   "baidu_share_url": "https://pan.baidu.com/s/1LEfCfPWtTf1exM2PV2sjDQ",
+   "baidu_pwd": "yfjy",
+   "baidu_version": "v1.15.1",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/11f6eb038ab3",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "rpcs3",
+   "name": "RPCS3",
+   "repo": "RPCS3/rpcs3",
+   "category": "电视游戏",
+   "tagline": "PS3 模拟器 游戏与固件自备正版",
+   "intro": "RPCS3 是开源的 PlayStation 3 模拟器，让正版 PS3 游戏在电脑上运行，分辨率和帧率可以比原机更高，老游戏在现代显示器上也更清楚。它对电脑性能要求不低，处理器越强体验越稳，具体游戏的兼容情况请查官网兼容列表，别指望所有游戏都完美。必须说清：模拟器本体不含任何游戏和固件，游戏与 PS3 固件都须自备正版——固件从索尼官方渠道获取，游戏用自己正版购买的，本站不提供任何游戏或固件下载。官方包不在 GitHub Release 发布，GitHub 仓库是源码，下载请到 RPCS3 官网，认准官网别下第三方打包版。Windows 和 macOS 官网都有包。手柄支持主流型号，键位可改，第一次配置花点时间，之后打开就能玩。",
+   "install": "官网包：到 RPCS3 官网下载页按系统下载（GitHub 仓库只有源码）；游戏与固件须自备正版，固件走索尼官方渠道，本站不提供下载。",
+   "download_url": "https://rpcs3.net/download",
+   "tagline_en": "PS3 emulator — bring your own legitimate games and firmware",
+   "intro_en": "RPCS3 is the open-source PlayStation 3 emulator that runs legitimate PS3 games on a computer, often at higher resolution and frame rates than the original console, so older games look clearer on modern displays. It asks a lot of the computer — a stronger processor means a steadier experience — and per-game compatibility varies, so check the official compatibility list rather than expecting every title to be perfect. To be clear: the emulator ships with no games and no firmware. Both must be your own legitimate copies — firmware from Sony's official channels and games you bought yourself — and this directory provides no game or firmware downloads. Official packages are not published as GitHub releases; the GitHub repository is source code, so download from the RPCS3 website and avoid third-party repacks. The official site offers Windows and macOS builds. Mainstream controllers are supported with remappable buttons; the first setup takes a little time, after that it just launches.",
+   "install_en": "Official-site package: download for your system from the RPCS3 website (the GitHub repository is source only). Games and firmware must be your own legitimate copies, firmware via Sony's official channels; no downloads are provided here.",
+   "tagline_tw": "PS3 模擬器 遊戲與韌體自備正版",
+   "intro_tw": "RPCS3 是開源的 PlayStation 3 模擬器，讓正版 PS3 遊戲在電腦上執行，解析度和幀率可以比原機更高，老遊戲在現代顯示器上也更清楚。它對電腦效能要求不低，處理器越強體驗越穩，具體遊戲的相容情況請查官網相容列表，別指望所有遊戲都完美。必須說清：模擬器本體不含任何遊戲和韌體，遊戲與 PS3 韌體都須自備正版——韌體從索尼官方渠道獲取，遊戲用自己正版購買的，本站不提供任何遊戲或韌體下載。官方包不在 GitHub Release 釋出，GitHub 倉庫是原始碼，下載請到 RPCS3 官網，認準官網別下第三方打包版。Windows 和 macOS 官網都有包。手柄支援主流型號，鍵位可改，第一次配置花點時間，之後開啟就能玩。",
+   "install_tw": "官網包：到 RPCS3 官網下載頁按系統下載（GitHub 倉庫只有原始碼）；遊戲與韌體須自備正版，韌體走索尼官方渠道，本站不提供下載。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null
+  },
+  {
+   "slug": "pcsx2",
+   "name": "PCSX2",
+   "repo": "PCSX2/pcsx2",
+   "category": "电视游戏",
+   "tagline": "PS2 模拟器 BIOS 与游戏自备正版",
+   "intro": "PCSX2 是开源的 PlayStation 2 模拟器，维护了很多年，兼容性在同类里数一数二，正版 PS2 游戏在电脑上可以提升分辨率运行，老游戏在现代屏幕上不再糊成一团，手柄映射和即时存档也齐全。必须说清：模拟器本体不含 BIOS 和游戏，BIOS 须从自己拥有的 PS2 主机提取，游戏用自己正版购买的碟或自制镜像，本站不提供任何 BIOS 或游戏下载，网上打包好的所谓全套版不要碰。Windows 有官方安装包，macOS 官方包是 tar.xz 压缩包、不是 dmg，解压使用。下载认准官方 Release。电脑性能决定上限，分辨率别一上来拉满。即时存档和加速功能对重温老游戏很友好，卡关时不用再从存档点重跑。",
+   "install": "从官方 Release 下载：Windows 选 windows-x64-installer 安装包，macOS 选 macos-Qt 的 tar.xz 解压；BIOS 从自己拥有的 PS2 提取、游戏自备正版，本站不提供下载。",
+   "download_url": "https://github.com/PCSX2/pcsx2/releases",
+   "tagline_en": "PS2 emulator — bring your own legitimate BIOS and games",
+   "intro_en": "PCSX2 is the open-source PlayStation 2 emulator maintained for many years, with compatibility among the best of its kind. Legitimate PS2 games can run at raised resolutions so they no longer blur across modern screens, and controller mapping plus save states are all included. To be clear: the emulator ships with no BIOS and no games. The BIOS must be dumped from a PS2 console you own, and games must be discs you bought or images you made from them; this directory provides no BIOS or game downloads, and pre-packed 'complete' bundles from elsewhere should be avoided. Windows gets an official installer, while the macOS package is a tar.xz archive rather than a dmg — extract and run. Download from the official releases, and remember your computer's performance sets the ceiling, so do not max out resolution on day one. Save states and fast-forward are kind to revisiting old games, with no more replaying from the last save point.",
+   "install_en": "Download from the official releases: the windows-x64-installer on Windows or the macos-Qt tar.xz on macOS. Dump the BIOS from your own PS2 and use games you legitimately own; no downloads are provided here.",
+   "tagline_tw": "PS2 模擬器 BIOS 與遊戲自備正版",
+   "intro_tw": "PCSX2 是開源的 PlayStation 2 模擬器，維護了很多年，相容性在同類裡數一數二，正版 PS2 遊戲在電腦上可以提升解析度執行，老遊戲在現代螢幕上不再糊成一團，手柄對映和即時存檔也齊全。必須說清：模擬器本體不含 BIOS 和遊戲，BIOS 須從自己擁有的 PS2 主機提取，遊戲用自己正版購買的碟或自制映象，本站不提供任何 BIOS 或遊戲下載，網上打包好的所謂全套版不要碰。Windows 有官方安裝包，macOS 官方包是 tar.xz 壓縮包、不是 dmg，解壓使用。下載認準官方 Release。電腦效能決定上限，解析度別一上來拉滿。即時存檔和加速功能對重溫老遊戲很友好，卡關時不用再從存檔點重跑。",
+   "install_tw": "從官方 Release 下載：Windows 選 windows-x64-installer 安裝包，macOS 選 macos-Qt 的 tar.xz 解壓；BIOS 從自己擁有的 PS2 提取、遊戲自備正版，本站不提供下載。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1dI_6isYmtGxM98TnaOb0wQ",
+   "baidu_pwd": "2n2o",
+   "baidu_version": "v2.8.2",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/00bca5593220",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "mgba",
+   "name": "mGBA",
+   "repo": "mgba-emu/mgba",
+   "category": "电视游戏",
+   "tagline": "GBA 模拟器 游戏自备正版",
+   "intro": "mGBA 是开源的 Game Boy Advance 模拟器，以准确和轻快著称，老电脑也能流畅跑，即时存档、加速、画面滤镜、手柄支持都齐全，还能联机模拟 GBA 的联机线。它本体体积不大，Windows 和 macOS 都有官方包，装好就能玩自己收藏的游戏。必须说清：模拟器不含任何游戏，游戏 ROM 须自备正版——用自己正版购买的卡带自制备份，本站不提供任何游戏下载，网上打包的游戏合集不要碰。下载认准官方 Release，Windows 选 win64-installer 安装包，macOS 选 dmg。想在大屏上玩的，电脑接电视加一个手柄就是很舒服的怀旧组合。画面缩放和滤镜可以按喜好调，接大屏时也不会糊得难受。",
+   "install": "从官方 Release 下载：Windows 选 win64-installer 安装包，macOS 选 dmg；游戏 ROM 须自备正版（自有卡带备份），本站不提供下载。",
+   "download_url": "https://github.com/mgba-emu/mgba/releases",
+   "tagline_en": "GBA emulator — bring your own legitimate games",
+   "intro_en": "mGBA is the open-source Game Boy Advance emulator known for accuracy and lightness: it runs smoothly even on older computers, with save states, fast-forward, display filters, controller support, and even emulated link-cable multiplayer. The program itself is small, with official Windows and macOS packages, ready for games from your own collection. To be clear: it ships with no games. ROMs must be your own legitimate copies, backed up from cartridges you bought yourself; this directory provides no game downloads, and pre-packed game collections from elsewhere should be avoided. Download from the official releases — the win64-installer on Windows, the dmg on macOS. For the big screen, a computer plugged into the TV with a controller makes a very comfortable retro setup. Scaling and display filters adjust to taste, so the picture stays pleasant even on a large screen.",
+   "install_en": "Download from the official releases: the win64-installer on Windows or the dmg on macOS. ROMs must be your own legitimate copies backed up from your cartridges; no downloads are provided here.",
+   "tagline_tw": "GBA 模擬器 遊戲自備正版",
+   "intro_tw": "mGBA 是開源的 Game Boy Advance 模擬器，以準確和輕快著稱，老電腦也能流暢跑，即時存檔、加速、畫面濾鏡、手柄支援都齊全，還能聯機模擬 GBA 的聯機線。它本體體積不大，Windows 和 macOS 都有官方包，裝好就能玩自己收藏的遊戲。必須說清：模擬器不含任何遊戲，遊戲 ROM 須自備正版——用自己正版購買的卡帶自制備份，本站不提供任何遊戲下載，網上打包的遊戲合集不要碰。下載認準官方 Release，Windows 選 win64-installer 安裝包，macOS 選 dmg。想在大屏上玩的，電腦接電視加一個手柄就是很舒服的懷舊組合。畫面縮放和濾鏡可以按喜好調，接大屏時也不會糊得難受。",
+   "install_tw": "從官方 Release 下載：Windows 選 win64-installer 安裝包，macOS 選 dmg；遊戲 ROM 須自備正版（自有卡帶備份），本站不提供下載。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1pmdvHr0UMADrtPbI2AaYLw",
+   "baidu_pwd": "d8w1",
+   "baidu_version": "0.11.0",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/282fe1bc8a13",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "cemu",
+   "name": "Cemu",
+   "repo": "cemu-project/Cemu",
+   "category": "电视游戏",
+   "tagline": "Wii U 模拟器 游戏自备正版",
+   "intro": "Cemu 是开源的 Wii U 模拟器，正版 Wii U 游戏在电脑上可以提升分辨率运行，画面比原机清楚，手柄映射、图形包这些增强功能也齐全，适合把自家收藏的老游戏搬到现代电脑和电视上重温。必须说清：模拟器本体不含任何游戏，游戏须自备正版——用自己正版购买的游戏自制备份，本站不提供任何游戏下载。要如实说明版本情况：官方稳定版发布间隔较长，普通用户装稳定版 Release 就好，别追开发构建。Windows 官方包是 zip 压缩包、没有安装器，解压运行；macOS 官方 dmg 目前只有 x64 版，苹果芯片用户请先确认。下载认准官方 Release。图形包可以按游戏单独开关，分辨率、帧率补丁按自己电脑的性能来选。",
+   "install": "从官方 Release 下载稳定版：Windows 选 windows-x64 的 zip 解压运行（无安装器），macOS 选 dmg（目前只有 x64 版）；游戏须自备正版，本站不提供下载。",
+   "download_url": "https://github.com/cemu-project/Cemu/releases",
+   "tagline_en": "Wii U emulator — bring your own legitimate games",
+   "intro_en": "Cemu is the open-source Wii U emulator that runs legitimate Wii U games on a computer at raised resolutions, sharper than the original console, with controller mapping and graphics packs for further enhancement — a good way to revisit your own collection on a modern computer and TV. To be clear: it ships with no games. Titles must be your own legitimate copies, backed up from games you bought yourself, and this directory provides no game downloads. One honest note on versions: stable releases arrive at long intervals, so ordinary users should install the stable release rather than chasing development builds. The official Windows package is a zip with no installer — extract and run — and the macOS dmg is currently x64-only, so Apple silicon owners should check first. Download from the official releases. Graphics packs toggle per game, so resolution and frame-rate options can match your computer's performance.",
+   "install_en": "Download the stable build from the official releases: the windows-x64 zip on Windows (extract and run, no installer) or the dmg on macOS (currently x64-only). Games must be your own legitimate copies; no downloads are provided here.",
+   "tagline_tw": "Wii U 模擬器 遊戲自備正版",
+   "intro_tw": "Cemu 是開源的 Wii U 模擬器，正版 Wii U 遊戲在電腦上可以提升解析度執行，畫面比原機清楚，手柄對映、圖形包這些增強功能也齊全，適合把自家收藏的老遊戲搬到現代電腦和電視上重溫。必須說清：模擬器本體不含任何遊戲，遊戲須自備正版——用自己正版購買的遊戲自制備份，本站不提供任何遊戲下載。要如實說明版本情況：官方穩定版釋出間隔較長，普通使用者裝穩定版 Release 就好，別追開發構建。Windows 官方包是 zip 壓縮包、沒有安裝器，解壓執行；macOS 官方 dmg 目前只有 x64 版，蘋果晶片使用者請先確認。下載認準官方 Release。圖形包可以按遊戲單獨開關，解析度、幀率補丁按自己電腦的效能來選。",
+   "install_tw": "從官方 Release 下載穩定版：Windows 選 windows-x64 的 zip 解壓執行（無安裝器），macOS 選 dmg（目前只有 x64 版）；遊戲須自備正版，本站不提供下載。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1PosKQ1pDsL1zehrEhUu5iQ",
+   "baidu_pwd": "dfyw",
+   "baidu_version": "v2.6",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/06ea9e581766",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "shotcut",
+   "name": "Shotcut",
+   "repo": "mltframework/shotcut",
+   "category": "工具",
+   "tagline": "开源视频剪辑 处理自有素材",
+   "intro": "Shotcut 是开源视频剪辑软件，时间线、滤镜、转场、字幕、音频混音这些剪辑该有的都有，不收订阅费，也没有水印，适合剪自己的录屏、家庭视频和自制内容，剪好导出放进媒体库，盒子上就能播。它和目录里的 HandBrake、LosslessCut、OBS Studio 正好成一条链：OBS 录、Shotcut 剪、HandBrake 转码。学习曲线真实存在，第一次用先拿一小段素材练手，导出参数用预设起步。Windows 和 macOS 都有官方包，体积不小，下载认准官方 Release，Windows 选 win64 安装包，macOS 选 dmg。只剪辑自己有权处理的素材。导出预设覆盖常见平台和格式，剪完选预设就能出片，不用研究编码参数。",
+   "install": "从官方 Release 下载：Windows 选 win64 安装包（.exe），macOS 选 dmg；先用小段自有素材练手，导出用预设起步。",
+   "download_url": "https://github.com/mltframework/shotcut/releases",
+   "tagline_en": "Open-source video editing for your own footage",
+   "intro_en": "Shotcut is an open-source video editor with the essentials covered — timeline, filters, transitions, subtitles and audio mixing — with no subscription and no watermark. It suits editing your own screen recordings, family videos and home-made content, then exporting into your library for playback on the box. Together with HandBrake, LosslessCut and OBS Studio in this directory it forms a tidy chain: record in OBS, edit in Shotcut, transcode with HandBrake. The learning curve is real, so practise on a short clip first and start exports from presets. Official Windows and macOS packages are fairly large; download from the official releases, the win64 installer on Windows and the dmg on macOS. Only edit footage you have the right to handle. Export presets cover common platforms and formats, so finishing a video needs no encoder research.",
+   "install_en": "Download from the official releases: the win64 installer (.exe) on Windows or the dmg on macOS. Practise on a short clip of your own footage and start exports from presets.",
+   "tagline_tw": "開源影片剪輯 處理自有素材",
+   "intro_tw": "Shotcut 是開源影片剪輯軟體，時間線、濾鏡、轉場、字幕、音訊混音這些剪輯該有的都有，不收訂閱費，也沒有水印，適合剪自己的錄屏、家庭影片和自制內容，剪好匯出放進媒體庫，盒子上就能播。它和目錄裡的 HandBrake、LosslessCut、OBS Studio 正好成一條鏈：OBS 錄、Shotcut 剪、HandBrake 轉碼。學習曲線真實存在，第一次用先拿一小段素材練手，匯出引數用預設起步。Windows 和 macOS 都有官方包，體積不小，下載認準官方 Release，Windows 選 win64 安裝包，macOS 選 dmg。只剪輯自己有權處理的素材。匯出預設覆蓋常見平臺和格式，剪完選預設就能出片，不用研究編碼引數。",
+   "install_tw": "從官方 Release 下載：Windows 選 win64 安裝包（.exe），macOS 選 dmg；先用小段自有素材練手，匯出用預設起步。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": "screens/shotcut.jpg",
+   "screenshot_source": "https://www.shotcut.org/assets/img/screenshots/Shotcut-18.11.18.png",
+   "baidu_share_url": "https://pan.baidu.com/s/1I4bQLAcN8waqYx7wea-NAA",
+   "baidu_pwd": "6hub",
+   "baidu_version": "v26.11.15",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/88953c93cc87",
+   "quark_pwd": ""
+  },
+  {
+   "slug": "calibre",
+   "name": "Calibre",
+   "repo": "kovidgoyal/calibre",
+   "category": "文件",
+   "tagline": "电子书库管理与格式转换",
+   "intro": "目录里已有 Calibre-Web，桌面本体这次补上。Calibre 是开源电子书管理软件，把自有电子书集中成库，封面、作者、标签整理得井井有条，还能在常见电子书格式之间转换，给阅读器和手机传书也方便。家里书多的人，用它管库比在文件夹里翻找强得多，配合 Calibre-Web 还能在浏览器和盒子上翻自己的书库。官方包体积不小，Windows 是 msi 安装包，macOS 是 dmg，下载认准官方 Release，别下第三方打包版。必须说清：它只是管理工具，书籍请使用自己有权拥有的正版电子书，本站不提供任何书籍下载，转换也只处理自己有权处理的文件。元数据可以批量编辑，作者名、系列、封面一次整理好，以后找书省很多事。",
+   "install": "从官方 Release 下载：Windows 选 64bit 的 msi 安装包，macOS 选 dmg；只管理自己有权拥有的正版电子书，本站不提供书籍下载。",
+   "download_url": "https://github.com/kovidgoyal/calibre/releases",
+   "tagline_en": "E-book library management and format conversion",
+   "intro_en": "This directory already lists Calibre-Web; the desktop program itself completes the pair. Calibre is the open-source e-book manager that gathers your own books into a library with covers, authors and tags kept tidy, converts between common e-book formats, and sends books to e-readers and phones without fuss. Anyone with a large collection will find it far better than digging through folders, and paired with Calibre-Web the same library can be browsed from a browser or the TV box. Official packages are fairly large — an msi installer on Windows and a dmg on macOS — so download from the official releases and avoid third-party repacks. To be clear: it is only a management tool. Use e-books you legitimately own, convert only files you have the right to handle, and note that this directory provides no book downloads. Metadata can be edited in batches — authors, series and covers tidied in one pass makes finding books later much easier.",
+   "install_en": "Download from the official releases: the 64-bit msi installer on Windows or the dmg on macOS. Manage only e-books you legitimately own; no book downloads are provided here.",
+   "tagline_tw": "電子書庫管理與格式轉換",
+   "intro_tw": "目錄裡已有 Calibre-Web，桌面本體這次補上。Calibre 是開源電子書管理軟體，把自有電子書集中成庫，封面、作者、標籤整理得井井有條，還能在常見電子書格式之間轉換，給閱讀器和手機傳書也方便。家裡書多的人，用它管庫比在資料夾裡翻找強得多，配合 Calibre-Web 還能在瀏覽器和盒子上翻自己的書庫。官方包體積不小，Windows 是 msi 安裝包，macOS 是 dmg，下載認準官方 Release，別下第三方打包版。必須說清：它只是管理工具，書籍請使用自己有權擁有的正版電子書，本站不提供任何書籍下載，轉換也只處理自己有權處理的檔案。後設資料可以批次編輯，作者名、系列、封面一次整理好，以後找書省很多事。",
+   "install_tw": "從官方 Release 下載：Windows 選 64bit 的 msi 安裝包，macOS 選 dmg；只管理自己有權擁有的正版電子書，本站不提供書籍下載。",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "screenshot": null,
+   "screenshot_source": null,
+   "baidu_share_url": "https://pan.baidu.com/s/1cffvH6BZP9UjXQOJpjSMbQ",
+   "baidu_pwd": "1snd",
+   "baidu_version": "v9.21.0",
+   "baidu_synced": "2026-12-27",
+   "quark_share_url": "https://pan.quark.cn/s/4a78b7b1d18b",
+   "quark_pwd": ""
   }
  ],
  "categories": [

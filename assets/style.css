@@ -81,3 +81,5 @@ footer{border-top:1px solid #dcebee;padding:26px 28px;color:#6a8891;font-size:14
 .detail-plats .filter-label{padding-top:2px;min-width:0}
 .card{gap:10px}
 @media(max-width:640px){.filter-label{min-width:30px}.filters button,.filters .pbtn{padding:7px 12px;font-size:13px}}
+
+.screenwrap{margin:0;text-align:center}.screen{max-width:100%;max-height:560px;object-fit:contain;border-radius:14px;border:1px solid #dcebee;background:#f4f8f9}.screenwrap figcaption{font-size:12px;color:#6b7f88;margin-top:6px}

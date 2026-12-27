@@ -31,7 +31,7 @@ UI = {
                hero="为 TVBox 与 Android TV 精选 {n} 个正版开源应用：中文介绍、版本每日同步、下载直达开发者官方 Release。只收录应用本身，不碰盗版接口与破解版。",
                search_ph="搜索应用，如 SmartTube、文件、投屏", all="全部", more="加载更多应用",
                more_left="加载更多应用（还剩 {n} 个）", empty="没有匹配的应用，换个关键词试试。",
-               see_dl="见官方下载", icon_alt="{name} 图标", banner_alt="{name} GitHub 仓库预览图",
+               see_dl="见官方下载", icon_alt="{name} 图标", banner_alt="{name} GitHub 仓库预览图", screen_alt="{name} 界面截图", screen_cap="界面截图来自 {name} 官方仓库 README（{repo}），版权归原项目所有。",
                crumb_dir="应用目录", version="版本", updated="更新", license="开源许可证",
                about="这个应用怎么样", install="安装要点", dl_btn="官方下载（GitHub Release）",
                dl_btn_repo="查看仓库下载", dl_btn_official="官方下载",
@@ -59,7 +59,7 @@ UI = {
                hero="{n} hand-picked open-source apps for TVBox and Android TV: English write-ups, versions synced daily, downloads straight from each developer's official GitHub release. Apps only — no pirated sources, no cracked builds.",
                search_ph="Search apps, e.g. SmartTube, files, casting", all="All", more="Load more apps",
                more_left="Load more apps ({n} left)", empty="No matching apps. Try another keyword.",
-               see_dl="See official download", icon_alt="{name} icon", banner_alt="{name} GitHub repository preview",
+               see_dl="See official download", icon_alt="{name} icon", banner_alt="{name} GitHub repository preview", screen_alt="{name} interface screenshot", screen_cap="Screenshot from the official {name} repository README ({repo}); copyright the original project.",
                crumb_dir="App Directory", version="Version", updated="Updated", license="Open-source license",
                about="What it's like", install="Install notes", dl_btn="Official download (GitHub Release)",
                dl_btn_repo="Download via repository", dl_btn_official="Official download",
@@ -87,7 +87,7 @@ UI = {
                hero="為 TVBox 與 Android TV 精選 {n} 個正版開源應用：繁體介紹、版本每日同步、下載直達開發者官方 Release。只收錄應用本身，不碰盜版介面與破解版。",
                search_ph="搜尋應用，如 SmartTube、檔案、投屏", all="全部", more="載入更多應用",
                more_left="載入更多應用（還剩 {n} 個）", empty="沒有符合的應用，換個關鍵字試試。",
-               see_dl="見官方下載", icon_alt="{name} 圖示", banner_alt="{name} GitHub 倉庫預覽圖",
+               see_dl="見官方下載", icon_alt="{name} 圖示", banner_alt="{name} GitHub 倉庫預覽圖", screen_alt="{name} 介面截圖", screen_cap="介面截圖來自 {name} 官方倉庫 README（{repo}），版權歸原專案所有。",
                crumb_dir="應用目錄", version="版本", updated="更新", license="開源授權",
                about="這個應用怎麼樣", install="安裝要點", dl_btn="官方下載（GitHub Release）",
                dl_btn_repo="查看倉庫下載", dl_btn_official="官方下載",
@@ -264,7 +264,7 @@ def head(title, desc, url, site, lang, path, extra=""):
 <meta property="og:site_name" content="{esc(ui['site_name'])}">
 <link rel="icon" href="{esc(site['main_site'])}/favicon.ico">
 <link rel="apple-touch-icon" href="{esc(site['main_site'])}/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=20261227a">{extra}</head><body>
+<link rel="stylesheet" href="/assets/style.css?v=20261227b">{extra}</head><body>
 <header class="top"><a class="logo" href="{p}/">TVBox <span>{esc(ui['logo_span'])}</span></a>
 <nav><a href="{esc(site['main_site'])}/">{esc(ui['nav_home'])}</a><a class="on" aria-current="page" href="{p}/">{esc(ui['nav_dir'])}</a><a href="https://yuan.tvbox.org{p}/">{esc(ui['nav_live'])}</a><a href="{esc(site['main_site'])}{p}/portal/">{esc(ui['nav_vod'])}</a><a href="{esc(site['main_site'])}/forum.php">{esc(ui['nav_forum'])}</a></nav><span class="langsw">{switch}</span></header>"""
 
@@ -276,7 +276,7 @@ def foot(site, lang):
 <p>{esc(ui['foot1'])}</p>
 <p><a href="{esc(site['main_site'])}{p}/about/">{trust[0]}</a> · <a href="{esc(site['main_site'])}{p}/contact/">{trust[1]}</a> · <a href="{esc(site['main_site'])}{p}/privacy/">{trust[2]}</a></p>
 <p><a href="{esc(site['main_site'])}">{esc(ui['foot2'])}</a> · {esc(ui['foot3'])}</p></footer>
-<script src="/assets/app.js?v=20261227a"></script><script>/* tvb lang inherit 2026-12-20: choice in .tvbox.org cookie, nav links follow; no auto-redirect */
+<script src="/assets/app.js?v=20261227b"></script><script>/* tvb lang inherit 2026-12-20: choice in .tvbox.org cookie, nav links follow; no auto-redirect */
 (function(){{document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[data-lang]');if(a)document.cookie='tvb_lang='+a.getAttribute('data-lang')+'; domain=.tvbox.org; path=/; max-age=31536000; SameSite=Lax';}});
 var m=document.cookie.match(/(?:^|; )tvb_lang=(zh|en|tw)/);if(!m)return;var p=m[1]==='zh'?'':'/'+m[1];
 document.querySelectorAll('header.top nav a').forEach(function(a){{try{{var u=new URL(a.href);
@@ -407,6 +407,17 @@ def build(cfg, cache):
                   "inLanguage": lcfg["html_lang"],
                   "url": f"{site['domain']}{p}{path}", "downloadUrl": dl,
                   "description": tagline}
+            screen_file = ROOT/"assets"/"screens"/(app["slug"]+".jpg")
+            if screen_file.exists():
+                alt = esc(ui["screen_alt"].format(name=app["name"]))
+                cap = esc(ui["screen_cap"].format(name=app["name"], repo=app["repo"]))
+                hero_img = ('<figure class="screenwrap"><img class="screen" src="/assets/screens/'
+                            + app["slug"] + '.jpg" alt="' + alt + '" loading="lazy">'
+                            + '<figcaption>' + cap + '</figcaption></figure>')
+                ld["image"] = site["domain"] + "/assets/screens/" + app["slug"] + ".jpg"
+            else:
+                hero_img = ('<img class="banner" src="' + banner + '" alt="'
+                            + esc(ui["banner_alt"].format(name=app["name"])) + '" loading="lazy">')
             page = head(f"{app['name']} - {tagline} | {ui['site_name']}", intro[:110],
                         f"{site['domain']}{p}{path}", site, lang, path,
                         f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>') + f"""
@@ -417,7 +428,7 @@ def build(cfg, cache):
 <span>{esc(ui['version'])} {esc(c.get('version') or ui['see_dl'])}</span><span>{esc(ui['updated'])} {esc(c.get('updated') or c.get('pushed_at') or '-')}</span>
 <span>{esc(c.get('license') or ui['license'])}</span></div>
 <div class="platbadges detail-plats"><span class="filter-label">{esc(ui['supports'])}</span>{plat_badges}</div></div></div>
-<img class="banner" src="{banner}" alt="{esc(ui['banner_alt'].format(name=app['name']))}" loading="lazy">
+{hero_img}
 {AD_SLOT}
 <section><h2>{esc(ui['about'])}</h2><p>{esc(intro)}</p></section>
 <section><h2>{esc(ui['install'])}</h2><p>{esc(install)}</p></section>

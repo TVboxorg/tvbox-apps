@@ -1,1093 +1,1464 @@
 {
  "tvboxos": {
-  "stars": 3127,
+  "stars": 3162,
   "license": "AGPL-3.0",
   "version": "",
   "updated": "2026-12-04",
   "release_url": "",
-  "synced_at": "2026-12-16",
-  "no_release": true
+  "synced_at": "2026-12-27",
+  "no_release": true,
+  "pushed_at": "2026-12-04"
  },
  "fongmi-tv": {
-  "stars": 11110,
+  "stars": 11210,
   "license": "GPL-3.0",
   "version": "",
   "updated": "2026-12-15",
   "release_url": "",
-  "synced_at": "2026-12-16",
-  "no_release": true
+  "synced_at": "2026-12-24",
+  "no_release": true,
+  "pushed_at": "2026-12-23"
  },
  "smarttube": {
-  "stars": 37239,
+  "stars": 37505,
   "license": "MIT",
-  "version": "32.97s",
-  "updated": "2026-12-14",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "version": "32.99s",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/yuliskov/SmartTube/releases/tag/32.99s",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-21",
+  "no_release": false
  },
  "jellyfin-androidtv": {
-  "stars": 4819,
+  "stars": 4845,
   "license": "GPL-2.0",
-  "version": "v0.20.2",
-  "updated": "2026-12-07",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "version": "v0.20.3",
+  "updated": "2026-12-22",
+  "release_url": "https://github.com/jellyfin/jellyfin-androidtv/releases/tag/v0.20.3",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "newpipe": {
-  "stars": 41431,
+  "stars": 41583,
   "license": "GPL-3.0",
   "version": "v0.29.3",
   "updated": "2026-11-10",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-22",
+  "no_release": false
  },
  "kodi": {
-  "stars": 21627,
+  "stars": 21657,
   "license": "GPL-2.0",
   "version": "21.3-Omega",
   "updated": "2025-10-31",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/xbmc/xbmc/releases/tag/21.3-Omega",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "tvheadend": {
-  "stars": 3603,
+  "stars": 3607,
   "license": "GPL-3.0",
   "version": "",
   "updated": "2026-12-14",
   "release_url": "",
-  "synced_at": "2026-12-16"
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": true
  },
  "vlc-android": {
-  "stars": 4217,
+  "stars": 4234,
   "license": "GPL-2.0",
   "version": "",
   "updated": "2026-12-15",
   "release_url": "",
-  "synced_at": "2026-12-16"
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-18",
+  "no_release": true
  },
  "mpv-android": {
-  "stars": 3777,
+  "stars": 3800,
   "license": "MIT",
   "version": "2026-09-17",
   "updated": "2026-09-17",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/mpv-android/mpv-android/releases/tag/2026-09-17",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-06",
+  "no_release": false
  },
  "just-player": {
-  "stars": 2850,
+  "stars": 2866,
   "license": "Unlicense",
   "version": "v0.220",
   "updated": "2026-11-12",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/moneytoo/Player/releases/tag/v0.220",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-22",
+  "no_release": false
  },
  "localsend": {
-  "stars": 104095,
+  "stars": 105814,
   "license": "Apache-2.0",
   "version": "v1.19.1",
   "updated": "2026-12-12",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-14",
+  "no_release": false
  },
  "scrcpy": {
-  "stars": 158159,
+  "stars": 158946,
   "license": "Apache-2.0",
-  "version": "v5.1",
-  "updated": "2026-12-11",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "version": "v5.2",
+  "updated": "2026-12-22",
+  "release_url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.2",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "material-files": {
-  "stars": 9776,
+  "stars": 9860,
   "license": "GPL-3.0",
   "version": "v1.7.5",
   "updated": "2026-09-20",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/zhanghai/MaterialFiles/releases/tag/v1.7.5",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-10-15",
+  "no_release": false
  },
  "syncthing-fork": {
-  "stars": 3624,
+  "stars": 3700,
   "license": "MPL-2.0",
   "version": "v2.2.0.2",
   "updated": "2026-12-15",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.2",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-22",
+  "no_release": false
  },
  "nextcloud": {
-  "stars": 5786,
+  "stars": 5809,
   "license": "GPL-2.0",
-  "version": "35.1.0",
-  "updated": "2026-11-18",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "version": "35.1.1",
+  "updated": "2026-12-16",
+  "release_url": "https://github.com/nextcloud/android/releases/tag/35.1.1",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "immich": {
-  "stars": 121538,
+  "stars": 123739,
   "license": "AGPL-3.0",
-  "version": "v3.4.2",
-  "updated": "2026-11-18",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "version": "v4.0.1",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/immich-app/immich/releases/tag/v4.0.1",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "termux": {
-  "stars": 67107,
+  "stars": 67728,
   "license": "GPL-3.0",
   "version": "v0.118.3",
   "updated": "2025-05-22",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/termux/termux-app/releases/tag/v0.118.3",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-19",
+  "no_release": false
  },
  "f-droid": {
-  "stars": 3392,
+  "stars": 3416,
   "license": "GPL-3.0",
   "version": "1.18.0",
   "updated": "2024-01-24",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/f-droid/fdroidclient/releases/tag/1.18.0",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-16",
+  "no_release": false
  },
  "obtainium": {
-  "stars": 22644,
+  "stars": 22999,
   "license": "GPL-3.0",
-  "version": "v1.7.5",
-  "updated": "2026-11-23",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "version": "v1.7.6",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.6",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "droid-ify": {
-  "stars": 7913,
+  "stars": 7949,
   "license": "GPL-3.0",
   "version": "v0.7.8",
   "updated": "2026-09-12",
-  "release_url": "",
-  "synced_at": "2026-12-16"
+  "release_url": "https://github.com/Droid-ify/client/releases/tag/v0.7.8",
+  "synced_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "findroid": {
-  "synced_at": "2026-12-16",
-  "stars": 4329,
+  "synced_at": "2026-12-24",
+  "stars": 4333,
   "license": "GPL-3.0",
   "version": "v1.2.1",
-  "release_url": "https://github.com/jarnedemeulemeester/findroid/releases/tag/v1.2.1"
+  "release_url": "https://github.com/jarnedemeulemeester/findroid/releases/tag/v1.2.1",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-11-29",
+  "no_release": false
  },
  "nova-video-player": {
-  "synced_at": "2026-12-16",
-  "stars": 4885,
+  "synced_at": "2026-12-24",
+  "stars": 4905,
   "license": "Apache-2.0",
-  "version": "v6.6.14",
-  "release_url": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.14"
+  "version": "v6.6.16",
+  "release_url": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.16",
+  "pushed_at": "2026-12-20",
+  "updated": "2026-12-18",
+  "no_release": false
  },
  "next-player": {
-  "synced_at": "2026-12-16",
-  "stars": 4917,
+  "synced_at": "2026-12-24",
+  "stars": 5031,
   "license": "GPL-3.0",
-  "version": "v0.21.0",
-  "release_url": "https://github.com/anilbeesetti/nextplayer/releases/tag/v0.21.0"
+  "version": "v0.22.0",
+  "release_url": "https://github.com/anilbeesetti/nextplayer/releases/tag/v0.22.0",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-12-17",
+  "no_release": false
  },
  "mpvkt": {
-  "synced_at": "2026-12-16",
-  "stars": 1334,
+  "synced_at": "2026-12-24",
+  "stars": 1337,
   "license": "Apache-2.0",
   "version": "v0.1.6",
-  "release_url": "https://github.com/abdallahmehiz/mpvKt/releases/tag/v0.1.6"
+  "release_url": "https://github.com/abdallahmehiz/mpvKt/releases/tag/v0.1.6",
+  "pushed_at": "2026-11-22",
+  "updated": "2024-09-14",
+  "no_release": false
  },
  "libretube": {
-  "synced_at": "2026-12-16",
-  "stars": 13181,
+  "synced_at": "2026-12-24",
+  "stars": 13227,
   "license": "GPL-3.0",
   "version": "v32.1",
-  "release_url": "https://github.com/libre-tube/LibreTube/releases/tag/v32.1"
+  "release_url": "https://github.com/libre-tube/LibreTube/releases/tag/v32.1",
+  "pushed_at": "2026-12-16",
+  "updated": "2026-08-20",
+  "no_release": false
  },
  "pipepipe": {
-  "synced_at": "2026-12-16",
-  "stars": 7464,
+  "synced_at": "2026-12-24",
+  "stars": 7541,
   "license": "GPL-3.0",
-  "version": "v5.6.2",
-  "release_url": "https://github.com/InfinityLoop1308/PipePipe/releases/tag/v5.6.2"
+  "version": "v5.7.1",
+  "release_url": "https://github.com/InfinityLoop1308/PipePipe/releases/tag/v5.7.1",
+  "pushed_at": "2026-12-21",
+  "updated": "2026-12-21",
+  "no_release": false
  },
  "moonlight-android": {
-  "synced_at": "2026-12-16",
-  "stars": 7810,
+  "synced_at": "2026-12-24",
+  "stars": 7900,
   "license": "GPL-3.0",
   "version": "v12.2",
-  "release_url": "https://github.com/moonlight-stream/moonlight-android/releases/tag/v12.2"
+  "release_url": "https://github.com/moonlight-stream/moonlight-android/releases/tag/v12.2",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-09-12",
+  "no_release": false
  },
  "sunshine": {
-  "synced_at": "2026-12-16",
-  "stars": 44922,
+  "synced_at": "2026-12-24",
+  "stars": 45325,
   "license": "GPL-3.0",
   "version": "v2026.914.233613",
-  "release_url": "https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613"
+  "release_url": "https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-09-15",
+  "no_release": false
  },
  "freetube": {
-  "synced_at": "2026-12-16",
-  "stars": 22713,
+  "synced_at": "2026-12-24",
+  "stars": 22785,
   "license": "AGPL-3.0",
   "no_release": true,
-  "release_url": ""
+  "release_url": "",
+  "pushed_at": "2026-12-23",
+  "version": ""
  },
  "invidious": {
-  "synced_at": "2026-12-16",
-  "stars": 26382,
+  "synced_at": "2026-12-24",
+  "stars": 26441,
   "license": "AGPL-3.0",
   "version": "v2.20261114.0",
-  "release_url": "https://github.com/iv-org/invidious/releases/tag/v2.20261114.0"
+  "release_url": "https://github.com/iv-org/invidious/releases/tag/v2.20261114.0",
+  "pushed_at": "2026-12-18",
+  "updated": "2026-11-14",
+  "no_release": false
  },
  "peertube": {
-  "synced_at": "2026-12-16",
-  "stars": 15477,
+  "synced_at": "2026-12-24",
+  "stars": 15479,
   "license": "AGPL-3.0",
   "version": "v9.0.1",
-  "release_url": "https://github.com/Chocobozzz/PeerTube/releases/tag/v9.0.1"
+  "release_url": "https://github.com/Chocobozzz/PeerTube/releases/tag/v9.0.1",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-12-15",
+  "no_release": false
  },
  "owncast": {
-  "synced_at": "2026-12-16",
-  "stars": 11757,
+  "synced_at": "2026-12-24",
+  "stars": 11777,
   "license": "MIT",
   "version": "v0.3.0",
-  "release_url": "https://github.com/owncast/owncast/releases/tag/v0.3.0"
+  "release_url": "https://github.com/owncast/owncast/releases/tag/v0.3.0",
+  "pushed_at": "2026-12-18",
+  "updated": "2026-09-03",
+  "no_release": false
  },
  "streamlink": {
-  "synced_at": "2026-12-16",
-  "stars": 12046,
+  "synced_at": "2026-12-24",
+  "stars": 12064,
   "license": "BSD-2-Clause",
   "version": "8.6.3",
-  "release_url": "https://github.com/streamlink/streamlink/releases/tag/8.6.3"
+  "release_url": "https://github.com/streamlink/streamlink/releases/tag/8.6.3",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-10-29",
+  "no_release": false
  },
  "yt-dlp": {
-  "synced_at": "2026-12-16",
-  "stars": 215752,
+  "synced_at": "2026-12-24",
+  "stars": 217809,
   "license": "Unlicense",
   "version": "2026.12.12",
-  "release_url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12"
+  "release_url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-12-13",
+  "no_release": false
  },
  "jellyfin-server": {
-  "synced_at": "2026-12-16",
-  "stars": 60544,
+  "synced_at": "2026-12-24",
+  "stars": 60838,
   "license": "GPL-2.0",
   "version": "v12.4",
-  "release_url": "https://github.com/jellyfin/jellyfin/releases/tag/v12.4"
+  "release_url": "https://github.com/jellyfin/jellyfin/releases/tag/v12.4",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-10-26",
+  "no_release": false
  },
  "navidrome": {
-  "synced_at": "2026-12-16",
-  "stars": 25364,
+  "synced_at": "2026-12-24",
+  "stars": 25516,
   "license": "GPL-3.0",
-  "version": "v0.65.0",
-  "release_url": "https://github.com/navidrome/navidrome/releases/tag/v0.65.0"
+  "version": "v0.66.0",
+  "release_url": "https://github.com/navidrome/navidrome/releases/tag/v0.66.0",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-12-22",
+  "no_release": false
  },
  "audiobookshelf-app": {
-  "synced_at": "2026-12-16",
-  "stars": 2879,
+  "synced_at": "2026-12-24",
+  "stars": 2893,
   "license": "GPL-3.0",
   "no_release": true,
-  "release_url": ""
+  "release_url": "",
+  "pushed_at": "2026-11-19",
+  "version": ""
  },
  "finamp": {
-  "synced_at": "2026-12-16",
-  "stars": 4671,
+  "synced_at": "2026-12-24",
+  "stars": 4705,
   "license": "MPL-2.0",
   "version": "1.0.2",
-  "release_url": "https://github.com/finamp-app/finamp/releases/tag/1.0.2"
+  "release_url": "https://github.com/finamp-app/finamp/releases/tag/1.0.2",
+  "pushed_at": "2026-12-17",
+  "updated": "2026-10-29",
+  "no_release": false
  },
  "antennapod": {
-  "synced_at": "2026-12-16",
-  "stars": 8462,
+  "synced_at": "2026-12-24",
+  "stars": 8482,
   "license": "GPL-3.0",
   "version": "3.13.0",
-  "release_url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.13.0"
+  "release_url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.13.0",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-11-22",
+  "no_release": false
  },
  "jellyfin-android": {
-  "synced_at": "2026-12-16",
-  "stars": 2922,
+  "synced_at": "2026-12-24",
+  "stars": 2936,
   "license": "GPL-2.0",
   "version": "v2.7.3",
-  "release_url": "https://github.com/jellyfin/jellyfin-android/releases/tag/v2.7.3"
+  "release_url": "https://github.com/jellyfin/jellyfin-android/releases/tag/v2.7.3",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-09-14",
+  "no_release": false
  },
  "kde-connect": {
-  "synced_at": "2026-12-16",
-  "stars": 1557,
+  "synced_at": "2026-12-24",
+  "stars": 1573,
   "license": "GPL-2.0",
   "no_release": true,
-  "release_url": ""
+  "release_url": "",
+  "pushed_at": "2026-12-23",
+  "version": ""
  },
  "pairdrop": {
-  "synced_at": "2026-12-16",
-  "stars": 12041,
+  "synced_at": "2026-12-24",
+  "stars": 12087,
   "license": "GPL-3.0",
-  "version": "v1.11.3",
-  "release_url": "https://github.com/schlagmichdoch/PairDrop/releases/tag/v1.11.3"
+  "version": "v1.11.5",
+  "release_url": "https://github.com/schlagmichdoch/PairDrop/releases/tag/v1.11.5",
+  "pushed_at": "2026-12-21",
+  "updated": "2026-12-21",
+  "no_release": false
  },
  "snapdrop": {
   "license": "GPL-3.0",
   "no_release": true,
-  "release_url": ""
+  "release_url": "",
+  "stars": 52,
+  "pushed_at": "2026-09-15",
+  "version": "",
+  "synced_at": "2026-12-25"
  },
  "kore": {
-  "synced_at": "2026-12-16",
-  "stars": 735,
+  "synced_at": "2026-12-24",
+  "stars": 736,
   "license": "Apache-2.0",
   "version": "v3.1.0",
-  "release_url": "https://github.com/xbmc/Kore/releases/tag/v3.1.0"
+  "release_url": "https://github.com/xbmc/Kore/releases/tag/v3.1.0",
+  "pushed_at": "2026-12-23",
+  "updated": "2024-01-09",
+  "no_release": false
  },
  "sndcpy": {
-  "synced_at": "2026-12-16",
+  "synced_at": "2026-12-24",
   "stars": 3571,
   "license": "MIT",
   "version": "v1.1",
-  "release_url": "https://github.com/rom1v/sndcpy/releases/tag/v1.1"
+  "release_url": "https://github.com/rom1v/sndcpy/releases/tag/v1.1",
+  "pushed_at": "2026-07-15",
+  "updated": "2021-11-29",
+  "no_release": false
  },
  "connectbot": {
-  "synced_at": "2026-12-16",
-  "stars": 3674,
+  "synced_at": "2026-12-24",
+  "stars": 3696,
   "license": "Apache-2.0",
-  "version": "v1.12.0",
-  "release_url": "https://github.com/connectbot/connectbot/releases/tag/v1.12.0"
+  "version": "v1.12.1",
+  "release_url": "https://github.com/connectbot/connectbot/releases/tag/v1.12.1",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-12-16",
+  "no_release": false
  },
  "http-shortcuts": {
-  "synced_at": "2026-12-16",
-  "stars": 1893,
+  "synced_at": "2026-12-24",
+  "stars": 1897,
   "license": "MIT",
   "version": "v4.10.0",
-  "release_url": "https://github.com/Waboodoo/HTTP-Shortcuts/releases/tag/v4.10.0"
+  "release_url": "https://github.com/Waboodoo/HTTP-Shortcuts/releases/tag/v4.10.0",
+  "pushed_at": "2026-12-20",
+  "updated": "2026-11-13",
+  "no_release": false
  },
  "easer": {
-  "synced_at": "2026-12-16",
+  "synced_at": "2026-12-24",
   "stars": 1004,
   "license": "GPL-3.0",
   "version": "v0.8.2.3",
-  "release_url": "https://github.com/renyuneyun/Easer/releases/tag/v0.8.2.3"
+  "release_url": "https://github.com/renyuneyun/Easer/releases/tag/v0.8.2.3",
+  "pushed_at": "2026-12-20",
+  "updated": "2022-04-24",
+  "no_release": false
  },
  "seal": {
-  "synced_at": "2026-12-16",
-  "stars": 31657,
+  "synced_at": "2026-12-24",
+  "stars": 31918,
   "license": "GPL-3.0",
   "version": "v1.13.1",
-  "release_url": "https://github.com/junkfood02/Seal/releases/tag/v1.13.1"
+  "release_url": "https://github.com/JunkFood02/Seal/releases/tag/v1.13.1",
+  "pushed_at": "2026-11-25",
+  "updated": "2024-10-16",
+  "no_release": false
  },
  "ytdlnis": {
-  "synced_at": "2026-12-16",
-  "stars": 11603,
+  "synced_at": "2026-12-24",
+  "stars": 11749,
   "license": "GPL-3.0",
   "version": "v1.9.1.1",
-  "release_url": "https://github.com/deniscerri/ytdlnis/releases/tag/v1.9.1.1"
+  "release_url": "https://github.com/deniscerri/ytdlnis/releases/tag/v1.9.1.1",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-10-19",
+  "no_release": false
  },
  "gopeed": {
-  "synced_at": "2026-12-16",
-  "stars": 29976,
+  "synced_at": "2026-12-24",
+  "stars": 30383,
   "license": "GPL-3.0",
   "version": "v2.0.0",
-  "release_url": "https://github.com/gopeedlab/gopeed/releases/tag/v2.0.0"
+  "release_url": "https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-11-25",
+  "no_release": false
  },
  "ab-download-manager": {
-  "synced_at": "2026-12-16",
-  "stars": 19894,
+  "synced_at": "2026-12-24",
+  "stars": 20030,
   "license": "Apache-2.0",
   "version": "v1.12.0",
-  "release_url": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0"
+  "release_url": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0",
+  "pushed_at": "2026-12-14",
+  "updated": "2026-12-11",
+  "no_release": false
  },
  "libretorrent": {
-  "synced_at": "2026-12-16",
-  "stars": 4193,
+  "synced_at": "2026-12-25",
+  "stars": 4238,
   "license": "GPL-3.0",
   "version": "4.1.1",
-  "release_url": "https://github.com/proninyaroslav/libretorrent/releases/tag/4.1.1"
+  "release_url": "https://github.com/proninyaroslav/libretorrent/releases/tag/4.1.1",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-07-24",
+  "no_release": false
  },
  "aria2": {
-  "synced_at": "2026-12-16",
-  "stars": 43828,
+  "synced_at": "2026-12-25",
+  "stars": 43890,
   "license": "GPL-2.0",
   "version": "release-1.37.0",
-  "release_url": "https://github.com/aria2/aria2/releases/tag/release-1.37.0"
+  "release_url": "https://github.com/aria2/aria2/releases/tag/release-1.37.0",
+  "pushed_at": "2026-06-25",
+  "updated": "2023-11-15",
+  "no_release": false
  },
  "motrix": {
-  "synced_at": "2026-12-16",
-  "stars": 59685,
+  "synced_at": "2026-12-25",
+  "stars": 60072,
   "license": "MIT",
-  "version": "v2.6.1",
-  "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.6.1"
+  "version": "v2.7.2",
+  "release_url": "https://github.com/agalwood/Motrix/releases/tag/v2.7.2",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-23",
+  "no_release": false
  },
  "ariang": {
-  "synced_at": "2026-12-16",
-  "stars": 13301,
+  "synced_at": "2026-12-25",
+  "stars": 13312,
   "license": "MIT",
   "version": "1.3.15",
-  "release_url": "https://github.com/mayswind/AriaNg/releases/tag/1.3.15"
+  "release_url": "https://github.com/mayswind/AriaNg/releases/tag/1.3.15",
+  "pushed_at": "2026-10-05",
+  "updated": "2026-10-05",
+  "no_release": false
  },
  "qbittorrent": {
-  "synced_at": "2026-12-16",
-  "stars": 42741,
+  "synced_at": "2026-12-25",
+  "stars": 43023,
   "license": "GPL-2.0-or-later",
-  "version": "release-5.3.1",
-  "release_url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.1"
+  "version": "release-5.3.2",
+  "release_url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.2",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-24",
+  "no_release": false
  },
  "transmission": {
-  "synced_at": "2026-12-16",
-  "stars": 15558,
+  "synced_at": "2026-12-25",
+  "stars": 15606,
   "license": "GPL-2.0-or-later",
   "version": "4.1.5",
-  "release_url": "https://github.com/transmission/transmission/releases/tag/4.1.5"
+  "release_url": "https://github.com/transmission/transmission/releases/tag/4.1.5",
+  "pushed_at": "2026-12-20",
+  "updated": "2026-12-08",
+  "no_release": false
  },
  "rclone": {
-  "synced_at": "2026-12-16",
-  "stars": 61707,
+  "synced_at": "2026-12-25",
+  "stars": 61927,
   "license": "MIT",
   "version": "v1.76.1",
-  "release_url": "https://github.com/rclone/rclone/releases/tag/v1.76.1"
+  "release_url": "https://github.com/rclone/rclone/releases/tag/v1.76.1",
+  "pushed_at": "2026-12-21",
+  "updated": "2026-12-09",
+  "no_release": false
  },
  "round-sync": {
-  "synced_at": "2026-12-16",
-  "stars": 2472,
+  "synced_at": "2026-12-25",
+  "stars": 2481,
   "license": "GPL-3.0",
   "version": "v2.5.6",
-  "release_url": "https://github.com/newhinton/Round-Sync/releases/tag/v2.5.6"
+  "release_url": "https://github.com/newhinton/Round-Sync/releases/tag/v2.5.6",
+  "pushed_at": "2025-11-16",
+  "updated": "2024-09-10",
+  "no_release": false
  },
  "amaze-file-manager": {
-  "synced_at": "2026-12-16",
-  "stars": 6510,
+  "synced_at": "2026-12-25",
+  "stars": 6533,
   "license": "GPL-3.0",
   "version": "v3.11.5",
-  "release_url": "https://github.com/TeamAmaze/AmazeFileManager/releases/tag/v3.11.5"
+  "release_url": "https://github.com/TeamAmaze/AmazeFileManager/releases/tag/v3.11.5",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-11-29",
+  "no_release": false
  },
  "fossify-file-manager": {
-  "synced_at": "2026-12-16",
-  "stars": 1946,
+  "synced_at": "2026-12-25",
+  "stars": 1964,
   "license": "GPL-3.0",
   "version": "1.6.5",
-  "release_url": "https://github.com/FossifyOrg/File-Manager/releases/tag/1.6.5"
+  "release_url": "https://github.com/FossifyOrg/File-Manager/releases/tag/1.6.5",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-11-21",
+  "no_release": false
  },
  "aves": {
-  "synced_at": "2026-12-16",
-  "stars": 5672,
+  "synced_at": "2026-12-25",
+  "stars": 5701,
   "license": "BSD-3-Clause",
   "version": "v1.15.14",
-  "release_url": "https://github.com/deckerst/aves/releases/tag/v1.15.14"
+  "release_url": "https://github.com/deckerst/aves/releases/tag/v1.15.14",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-12-05",
+  "no_release": false
  },
  "ente-photos": {
-  "synced_at": "2026-12-16",
-  "stars": 31092,
+  "synced_at": "2026-12-25",
+  "stars": 31318,
   "license": "AGPL-3.0",
-  "version": "photos-v1.3.72",
-  "release_url": "https://github.com/ente/ente/releases/tag/photos-v1.3.72"
+  "version": "ente-cli-v0.4.10",
+  "release_url": "https://github.com/ente/ente/releases/tag/ente-cli-v0.4.10",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-23",
+  "no_release": false
  },
  "seafile-android": {
-  "synced_at": "2026-12-16",
+  "synced_at": "2026-12-25",
   "stars": 641,
   "license": "AGPL-3.0",
   "version": "v4.0.17",
-  "release_url": "https://github.com/haiwen/seadroid/releases/tag/v4.0.17"
+  "release_url": "https://github.com/haiwen/seadroid/releases/tag/v4.0.17",
+  "pushed_at": "2026-12-15",
+  "updated": "2026-12-14",
+  "no_release": false
  },
  "owncloud-android": {
-  "synced_at": "2026-12-16",
-  "stars": 4186,
+  "synced_at": "2026-12-25",
+  "stars": 4189,
   "license": "GPL-2.0",
-  "version": "v4.8.4",
-  "release_url": "https://github.com/owncloud/android/releases/tag/v4.8.4"
+  "version": "v5.0.0",
+  "release_url": "https://github.com/owncloud/android/releases/tag/v5.0.0",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-12-17",
+  "no_release": false
  },
  "davx5": {
-  "synced_at": "2026-12-16",
-  "stars": 3105,
+  "synced_at": "2026-12-25",
+  "stars": 3126,
   "license": "GPL-3.0",
-  "version": "v4.5.22-ose",
-  "release_url": "https://github.com/bitfireAT/davx5-ose/releases/tag/v4.5.22-ose"
+  "version": "v4.5.24.1-ose",
+  "release_url": "https://github.com/bitfireAT/davx5-ose/releases/tag/v4.5.24.1-ose",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-20",
+  "no_release": false
  },
  "filebrowser": {
-  "synced_at": "2026-12-16",
-  "stars": 35805,
+  "synced_at": "2026-12-25",
+  "stars": 35798,
   "license": "Apache-2.0",
   "version": "v2.63.23",
-  "release_url": "https://github.com/filebrowser/filebrowser/releases/tag/v2.63.23"
+  "release_url": "https://github.com/filebrowser/filebrowser/releases/tag/v2.63.23",
+  "pushed_at": "2026-07-31",
+  "updated": "2026-07-27",
+  "no_release": false
  },
  "copyparty": {
-  "synced_at": "2026-12-16",
+  "synced_at": "2026-12-25",
   "version": "v1.20.29",
   "release_url": "https://github.com/9001/copyparty/releases/tag/v1.20.29",
-  "license": "MIT"
+  "license": "MIT",
+  "stars": 47738,
+  "pushed_at": "2026-12-06",
+  "updated": "2026-12-04",
+  "no_release": false
  },
  "fossify-gallery": {
-  "synced_at": "2026-12-16",
-  "stars": 4021,
+  "synced_at": "2026-12-25",
+  "stars": 4071,
   "license": "GPL-3.0",
   "version": "1.14.3",
-  "release_url": "https://github.com/FossifyOrg/Gallery/releases/tag/1.14.3"
+  "release_url": "https://github.com/FossifyOrg/Gallery/releases/tag/1.14.3",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-11-21",
+  "no_release": false
  },
  "shizuku": {
-  "synced_at": "2026-12-16",
-  "stars": 36776,
+  "synced_at": "2026-12-25",
+  "stars": 37719,
   "license": "Apache-2.0",
   "version": "v13.6.0",
-  "release_url": "https://github.com/RikkaApps/Shizuku/releases/tag/v13.6.0"
+  "release_url": "https://github.com/RikkaApps/Shizuku/releases/tag/v13.6.0",
+  "pushed_at": "2025-06-18",
+  "updated": "2025-05-25",
+  "no_release": false
  },
  "app-manager": {
-  "synced_at": "2026-12-16",
-  "stars": 9950,
+  "synced_at": "2026-12-25",
+  "stars": 10051,
   "license": "GPL-3.0-or-later",
   "version": "v4.1.1",
-  "release_url": "https://github.com/MuntashirAkon/AppManager/releases/tag/v4.1.1"
+  "release_url": "https://github.com/MuntashirAkon/AppManager/releases/tag/v4.1.1",
+  "pushed_at": "2026-11-03",
+  "updated": "2026-09-04",
+  "no_release": false
  },
  "hail": {
-  "synced_at": "2026-12-16",
-  "stars": 7778,
+  "synced_at": "2026-12-25",
+  "stars": 7891,
   "license": "GPL-3.0",
   "version": "v1.11.0",
-  "release_url": "https://github.com/aistra0528/Hail/releases/tag/v1.11.0"
+  "release_url": "https://github.com/aistra0528/Hail/releases/tag/v1.11.0",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-08-26",
+  "no_release": false
  },
  "sd-maid-se": {
-  "synced_at": "2026-12-16",
-  "stars": 8606,
+  "synced_at": "2026-12-25",
+  "stars": 8802,
   "license": "GPL-3.0",
   "version": "v2.3.0-rc0",
-  "release_url": "https://github.com/d4rken-org/sdmaid-se/releases/tag/v2.3.0-rc0"
+  "release_url": "https://github.com/d4rken-org/sdmaid-se/releases/tag/v2.3.0-rc0",
+  "pushed_at": "2026-12-20",
+  "updated": "2026-12-11",
+  "no_release": false
  },
  "adaway": {
-  "synced_at": "2026-12-16",
-  "stars": 9756,
+  "synced_at": "2026-12-25",
+  "stars": 9771,
   "license": "GPL-3.0",
   "version": "v6.1.4",
-  "release_url": "https://github.com/AdAway/AdAway/releases/tag/v6.1.4"
+  "release_url": "https://github.com/AdAway/AdAway/releases/tag/v6.1.4",
+  "pushed_at": "2026-11-11",
+  "updated": "2024-10-27",
+  "no_release": false
  },
  "netguard": {
-  "synced_at": "2026-12-16",
-  "stars": 4083,
+  "synced_at": "2026-12-25",
+  "stars": 4100,
   "license": "GPL-3.0",
   "version": "2.337",
-  "release_url": "https://github.com/M66B/NetGuard/releases/tag/2.337"
+  "release_url": "https://github.com/M66B/NetGuard/releases/tag/2.337",
+  "pushed_at": "2026-08-01",
+  "updated": "2026-08-01",
+  "no_release": false
  },
  "rethinkdns": {
-  "synced_at": "2026-12-16",
-  "stars": 6134,
+  "synced_at": "2026-12-25",
+  "stars": 6180,
   "license": "Apache-2.0",
   "version": "v0.5.8",
-  "release_url": "https://github.com/celzero/rethink-app/releases/tag/v0.5.8"
+  "release_url": "https://github.com/celzero/rethink-app/releases/tag/v0.5.8",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-10-13",
+  "no_release": false
  },
  "wireguard-android": {
-  "synced_at": "2026-12-16",
-  "stars": 1694,
-  "license": "Apache-2.0"
- },
- "tailscale-android": {
-  "synced_at": "2026-12-16",
-  "stars": 3060,
-  "license": "BSD-3-Clause",
-  "version": "1.106.6-1-t30c547a20-g2cd930343",
-  "release_url": "https://github.com/tailscale/tailscale-android/releases/tag/1.106.6-1-t30c547a20-g2cd930343"
- },
- "orbot": {
-  "synced_at": "2026-12-16",
-  "stars": 3793,
-  "license": "BSD-3-Clause",
-  "version": "17.9.9-RC-2-tor-0.4.9.18.1",
-  "release_url": "https://github.com/guardianproject/orbot-android/releases/tag/17.9.9-RC-2-tor-0.4.9.18.1"
- },
- "tv-bro": {
-  "synced_at": "2026-12-16",
-  "stars": 2017,
-  "license": "BSD-3-Clause",
-  "version": "v3.2.0",
-  "release_url": "https://github.com/truefedex/tv-bro/releases/tag/v3.2.0"
- },
- "firefox-android": {
-  "synced_at": "2026-12-16",
-  "stars": 1835,
-  "license": "MPL-2.0"
- },
- "cromite": {
-  "synced_at": "2026-12-16",
-  "stars": 8628,
-  "license": "GPL-3.0",
-  "version": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
-  "release_url": "https://github.com/uazo/cromite/releases/tag/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a"
- },
- "brave": {
-  "synced_at": "2026-12-16",
-  "stars": 24489,
-  "license": "MPL-2.0",
-  "version": "v1.101.63",
-  "release_url": "https://github.com/brave/brave-browser/releases/tag/v1.101.63"
- },
- "duckduckgo": {
-  "synced_at": "2026-12-16",
-  "stars": 4959,
+  "synced_at": "2026-12-25",
+  "stars": 1713,
   "license": "Apache-2.0",
-  "version": "5.308.0",
-  "release_url": "https://github.com/duckduckgo/Android/releases/tag/5.308.0"
- },
- "aerial-views": {
-  "synced_at": "2026-12-16",
-  "stars": 1256,
-  "license": "GPL-3.0",
-  "version": "1.9.1",
-  "release_url": "https://github.com/theothernt/AerialViews/releases/tag/1.9.1"
- },
- "kiss-launcher": {
-  "synced_at": "2026-12-16",
-  "stars": 3583,
-  "license": "GPL-3.0",
-  "version": "v3.30.2",
-  "release_url": "https://github.com/Neamar/KISS/releases/tag/v3.30.2"
- },
- "lawnchair": {
-  "synced_at": "2026-12-16",
-  "stars": 14190,
-  "license": "Apache-2.0",
-  "version": "1.2.0.1884",
-  "release_url": "https://github.com/LawnchairLauncher/lawnchair/releases/tag/1.2.0.1884"
- },
- "florisboard": {
-  "synced_at": "2026-12-16",
-  "stars": 8852,
-  "license": "Apache-2.0",
-  "version": "v0.5.2",
-  "release_url": "https://github.com/florisboard/florisboard/releases/tag/v0.5.2"
- },
- "heliboard": {
-  "synced_at": "2026-12-16",
-  "stars": 6824,
-  "license": "GPL-3.0",
-  "version": "v4.2",
-  "release_url": "https://github.com/HeliBorg/HeliBoard/releases/tag/v4.2"
- },
- "trime": {
-  "synced_at": "2026-12-16",
-  "stars": 4885,
-  "license": "GPL-3.0",
-  "version": "v3.3.13",
-  "release_url": "https://github.com/osfans/trime/releases/tag/v3.3.13"
- },
- "magisk": {
-  "synced_at": "2026-12-16",
-  "stars": 64823,
-  "license": "GPL-3.0",
-  "version": "v31.1",
-  "release_url": "https://github.com/topjohnwu/Magisk/releases/tag/v31.1"
- },
- "kernelsu": {
-  "synced_at": "2026-12-16",
-  "stars": 22055,
-  "license": "GPL-3.0",
-  "version": "v3.3.2",
-  "release_url": "https://github.com/tiann/KernelSU/releases/tag/v3.3.2"
- },
- "apatch": {
-  "synced_at": "2026-12-16",
-  "stars": 8357,
-  "license": "GPL-3.0",
-  "version": "11307",
-  "release_url": "https://github.com/bmax121/APatch/releases/tag/11307"
- },
- "retroarch": {
-  "synced_at": "2026-12-16",
-  "stars": 14850,
-  "license": "GPL-3.0",
-  "version": "v1.22.2",
-  "release_url": "https://github.com/libretro/RetroArch/releases/tag/v1.22.2"
- },
- "dolphin": {
-  "synced_at": "2026-12-16",
-  "stars": 15979,
-  "license": "GPL-2.0-or-later"
- },
- "ppsspp": {
-  "synced_at": "2026-12-16",
-  "stars": 15282,
-  "license": "GPL-2.0-or-later",
-  "version": "v2.0",
-  "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0"
- },
- "lemuroid": {
-  "synced_at": "2026-12-16",
-  "stars": 4613,
-  "license": "GPL-3.0",
-  "version": "1.17.0",
-  "release_url": "https://github.com/Swordfish90/Lemuroid/releases/tag/1.17.0"
- },
- "koreader": {
-  "synced_at": "2026-12-16",
-  "stars": 31832,
-  "license": "AGPL-3.0",
-  "version": "v2026.07.1",
-  "release_url": "https://github.com/koreader/koreader/releases/tag/v2026.07.1"
- },
- "mihon": {
-  "synced_at": "2026-12-16",
-  "stars": 26213,
-  "license": "Apache-2.0",
-  "version": "v0.21.3",
-  "release_url": "https://github.com/mihonapp/mihon/releases/tag/v0.21.3"
- },
- "pegasus-frontend": {
-  "stars": 2000,
-  "license": "GPL-3.0",
+  "pushed_at": "2026-06-29",
   "version": "",
-  "updated": "",
   "release_url": "",
-  "synced_at": ""
- },
- "azahar": {
-  "stars": 9000,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "melonds-android": {
-  "stars": 1800,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "flycast": {
-  "stars": 2700,
-  "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "vita3k": {
-  "stars": 6100,
-  "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "armsx2": {
-  "stars": 2800,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "scummvm": {
-  "stars": 2900,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "mupen64plus-ae": {
-  "stars": 500,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "supertuxkart": {
-  "stars": 5500,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "mindustry": {
-  "stars": 30000,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "artemis": {
-  "stars": 4400,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "apollo": {
-  "stars": 12000,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "luanti": {
-  "stars": 14000,
-  "license": "LGPL-2.1",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "unciv": {
-  "stars": 12000,
-  "license": "MPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "shattered-pixel-dungeon": {
-  "stars": 7000,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "metrolist": {
-  "stars": 16000,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "gramophone": {
-  "stars": 2400,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "retro-music": {
-  "stars": 5400,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "radiodroid": {
-  "stars": 1100,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "voice-audiobook": {
-  "stars": 3400,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "auxio": {
-  "stars": 4600,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "phonograph-plus": {
-  "stars": 800,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "podcini": {
-  "stars": 200,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "symphony": {
-  "stars": 1700,
-  "license": "AGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
- },
- "vanilla-music": {
-  "stars": 1400,
-  "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": "",
   "no_release": true
  },
- "piliplus": {
-  "stars": 22000,
+ "tailscale-android": {
+  "synced_at": "2026-12-25",
+  "stars": 3140,
+  "license": "BSD-3-Clause",
+  "version": "1.106.7-t6e0a772fa-gcadacfb78",
+  "release_url": "https://github.com/tailscale/tailscale-android/releases/tag/1.106.7-t6e0a772fa-gcadacfb78",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-12-17",
+  "no_release": false
+ },
+ "orbot": {
+  "synced_at": "2026-12-25",
+  "stars": 3889,
+  "license": "BSD-3-Clause",
+  "version": "17.9.9-RC-2-tor-0.4.9.18.1",
+  "release_url": "https://github.com/guardianproject/orbot-android/releases/tag/17.9.9-RC-2-tor-0.4.9.18.1",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-12-04",
+  "no_release": false
+ },
+ "tv-bro": {
+  "synced_at": "2026-12-25",
+  "stars": 2057,
+  "license": "BSD-3-Clause",
+  "version": "v3.2.0",
+  "release_url": "https://github.com/truefedex/tv-bro/releases/tag/v3.2.0",
+  "pushed_at": "2026-12-12",
+  "updated": "2026-12-11",
+  "no_release": false
+ },
+ "firefox-android": {
+  "synced_at": "2026-12-25",
+  "stars": 1831,
+  "license": "MPL-2.0",
+  "pushed_at": "2024-06-17",
+  "version": "components-v125.3.0",
+  "updated": "2024-04-29",
+  "release_url": "https://github.com/mozilla-mobile/firefox-android/releases/tag/components-v125.3.0",
+  "no_release": false
+ },
+ "cromite": {
+  "synced_at": "2026-12-25",
+  "stars": 8660,
+  "license": "GPL-3.0",
+  "version": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
+  "release_url": "https://github.com/uazo/cromite/releases/tag/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-09-15",
+  "no_release": false
+ },
+ "brave": {
+  "synced_at": "2026-12-25",
+  "stars": 24591,
+  "license": "MPL-2.0",
+  "version": "v1.101.68",
+  "release_url": "https://github.com/brave/brave-browser/releases/tag/v1.101.68",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-22",
+  "no_release": false
+ },
+ "duckduckgo": {
+  "synced_at": "2026-12-25",
+  "stars": 4969,
+  "license": "Apache-2.0",
+  "version": "5.308.0",
+  "release_url": "https://github.com/duckduckgo/Android/releases/tag/5.308.0",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-14",
+  "no_release": false
+ },
+ "aerial-views": {
+  "synced_at": "2026-12-25",
+  "stars": 1272,
+  "license": "GPL-3.0",
+  "version": "1.9.1",
+  "release_url": "https://github.com/theothernt/AerialViews/releases/tag/1.9.1",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-10",
+  "no_release": false
+ },
+ "kiss-launcher": {
+  "synced_at": "2026-12-25",
+  "stars": 3603,
+  "license": "GPL-3.0",
+  "version": "v3.30.3",
+  "release_url": "https://github.com/Neamar/KISS/releases/tag/v3.30.3",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-12-17",
+  "no_release": false
+ },
+ "lawnchair": {
+  "synced_at": "2026-12-25",
+  "stars": 14302,
+  "license": "Apache-2.0",
+  "version": "1.2.0.1884",
+  "release_url": "https://github.com/LawnchairLauncher/lawnchair/releases/tag/1.2.0.1884",
+  "pushed_at": "2026-12-24",
+  "updated": "2018-07-23",
+  "no_release": false
+ },
+ "florisboard": {
+  "synced_at": "2026-12-25",
+  "stars": 8871,
+  "license": "Apache-2.0",
+  "version": "v0.5.2",
+  "release_url": "https://github.com/florisboard/florisboard/releases/tag/v0.5.2",
+  "pushed_at": "2026-12-23",
+  "updated": "2025-11-28",
+  "no_release": false
+ },
+ "heliboard": {
+  "synced_at": "2026-12-25",
+  "stars": 6908,
+  "license": "GPL-3.0",
+  "version": "v4.2",
+  "release_url": "https://github.com/HeliBorg/HeliBoard/releases/tag/v4.2",
+  "pushed_at": "2026-11-15",
+  "updated": "2026-10-12",
+  "no_release": false
+ },
+ "trime": {
+  "synced_at": "2026-12-25",
+  "stars": 4901,
+  "license": "GPL-3.0",
+  "version": "v3.3.13",
+  "release_url": "https://github.com/osfans/trime/releases/tag/v3.3.13",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-11-01",
+  "no_release": false
+ },
+ "magisk": {
+  "synced_at": "2026-12-25",
+  "stars": 65063,
+  "license": "GPL-3.0",
+  "version": "v31.1",
+  "release_url": "https://github.com/topjohnwu/Magisk/releases/tag/v31.1",
+  "pushed_at": "2026-12-17",
+  "updated": "2026-10-25",
+  "no_release": false
+ },
+ "kernelsu": {
+  "synced_at": "2026-12-25",
+  "stars": 22546,
+  "license": "GPL-3.0",
+  "version": "v3.3.2",
+  "release_url": "https://github.com/tiann/KernelSU/releases/tag/v3.3.2",
+  "pushed_at": "2026-12-23",
+  "updated": "2026-12-12",
+  "no_release": false
+ },
+ "apatch": {
+  "synced_at": "2026-12-25",
+  "stars": 8403,
+  "license": "GPL-3.0",
+  "version": "11307",
+  "release_url": "https://github.com/bmax121/APatch/releases/tag/11307",
+  "pushed_at": "2026-12-22",
+  "updated": "2026-12-09",
+  "no_release": false
+ },
+ "retroarch": {
+  "synced_at": "2026-12-25",
+  "stars": 14906,
+  "license": "GPL-3.0",
+  "version": "v1.22.2",
+  "release_url": "https://github.com/libretro/RetroArch/releases/tag/v1.22.2",
+  "pushed_at": "2026-12-24",
+  "updated": "2025-11-20",
+  "no_release": false
+ },
+ "dolphin": {
+  "synced_at": "2026-12-25",
+  "stars": 16007,
+  "license": "GPL-2.0-or-later",
+  "pushed_at": "2026-12-24",
+  "version": "",
+  "release_url": "",
+  "no_release": true
+ },
+ "ppsspp": {
+  "synced_at": "2026-12-25",
+  "stars": 15389,
+  "license": "GPL-2.0-or-later",
+  "version": "v2.0.2",
+  "release_url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-12-22",
+  "no_release": false
+ },
+ "lemuroid": {
+  "synced_at": "2026-12-25",
+  "stars": 4629,
+  "license": "GPL-3.0",
+  "version": "1.17.0",
+  "release_url": "https://github.com/Swordfish90/Lemuroid/releases/tag/1.17.0",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-04-21",
+  "no_release": false
+ },
+ "koreader": {
+  "synced_at": "2026-12-25",
+  "stars": 32022,
+  "license": "AGPL-3.0",
+  "version": "v2026.07.1",
+  "release_url": "https://github.com/koreader/koreader/releases/tag/v2026.07.1",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-08-01",
+  "no_release": false
+ },
+ "mihon": {
+  "synced_at": "2026-12-25",
+  "stars": 26501,
+  "license": "Apache-2.0",
+  "version": "v0.21.3",
+  "release_url": "https://github.com/mihonapp/mihon/releases/tag/v0.21.3",
+  "pushed_at": "2026-12-24",
+  "updated": "2026-10-25",
+  "no_release": false
+ },
+ "pegasus-frontend": {
+  "stars": 1959,
+  "license": "GPL-3.0",
+  "version": "weekly_2024w38",
+  "updated": "2024-10-05",
+  "release_url": "https://github.com/mmatyas/pegasus-frontend/releases/tag/weekly_2024w38",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
+ },
+ "azahar": {
+  "stars": 9065,
+  "license": "GPL-3.0",
+  "version": "2127.1.1",
+  "updated": "2026-12-14",
+  "release_url": "https://github.com/azahar-emu/azahar/releases/tag/2127.1.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
+ },
+ "melonds-android": {
+  "stars": 1853,
+  "license": "GPL-3.0",
+  "version": "2.0.1",
+  "updated": "2026-05-06",
+  "release_url": "https://github.com/rafaelvcaetano/melonDS-android/releases/tag/2.0.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-11-20",
+  "no_release": false
+ },
+ "flycast": {
+  "stars": 2745,
+  "license": "GPL-2.0",
+  "version": "v2.7",
+  "updated": "2026-08-19",
+  "release_url": "https://github.com/flyinghead/flycast/releases/tag/v2.7",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
+ },
+ "vita3k": {
+  "stars": 6113,
+  "license": "GPL-2.0",
+  "version": "continuous",
+  "updated": "2026-12-25",
+  "release_url": "https://github.com/Vita3K/Vita3K/releases/tag/continuous",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
+ },
+ "armsx2": {
+  "stars": 2930,
+  "license": "GPL-3.0",
+  "version": "3.0.6",
+  "updated": "2026-12-24",
+  "release_url": "https://github.com/ARMSX2/ARMSX2/releases/tag/3.0.6",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
+ },
+ "scummvm": {
+  "stars": 2950,
+  "license": "GPL-3.0",
+  "version": "v2026.4.0",
+  "updated": "2026-10-11",
+  "release_url": "https://github.com/scummvm/scummvm/releases/tag/v2026.4.0",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
+ },
+ "mupen64plus-ae": {
+  "stars": 515,
+  "license": "GPL-3.0",
+  "version": "2.4.4",
+  "updated": "2014-12-18",
+  "release_url": "https://github.com/mupen64plus-ae/mupen64plus-ae/releases/tag/2.4.4",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-08-28",
+  "no_release": false
+ },
+ "supertuxkart": {
+  "stars": 5550,
+  "license": "GPL-3.0",
+  "version": "1.5",
+  "updated": "2025-10-20",
+  "release_url": "https://github.com/supertuxkart/stk-code/releases/tag/1.5",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-20",
+  "no_release": false
+ },
+ "mindustry": {
+  "stars": 30235,
+  "license": "GPL-3.0",
+  "version": "v160.9",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/Anuken/Mindustry/releases/tag/v160.9",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-22",
+  "no_release": false
+ },
+ "artemis": {
+  "stars": 4406,
+  "license": "GPL-3.0",
+  "version": "v20.2.6",
+  "updated": "2025-08-08",
+  "release_url": "https://github.com/ClassicOldSong/moonlight-android/releases/tag/v20.2.6",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-09-09",
+  "no_release": false
+ },
+ "apollo": {
+  "stars": 12198,
+  "license": "GPL-3.0",
+  "version": "v0.4.6",
+  "updated": "2025-07-13",
+  "release_url": "https://github.com/ClassicOldSong/Apollo/releases/tag/v0.4.6",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-05-21",
+  "no_release": false
+ },
+ "luanti": {
+  "stars": 14022,
+  "license": "LGPL-2.1",
+  "version": "5.18.1",
+  "updated": "2026-12-01",
+  "release_url": "https://github.com/luanti-org/luanti/releases/tag/5.18.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-22",
+  "no_release": false
+ },
+ "unciv": {
+  "stars": 11773,
+  "license": "MPL-2.0",
+  "version": "5.0.9",
+  "updated": "2026-12-23",
+  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.9",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
+ },
+ "shattered-pixel-dungeon": {
+  "stars": 7010,
+  "license": "GPL-3.0",
+  "version": "v4.0.4",
+  "updated": "2026-12-17",
+  "release_url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/tag/v4.0.4",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-19",
+  "no_release": false
+ },
+ "metrolist": {
+  "stars": 16673,
+  "license": "GPL-3.0",
+  "version": "v14.2.0",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/MetrolistGroup/Metrolist/releases/tag/v14.2.0",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
+ },
+ "gramophone": {
+  "stars": 2459,
+  "license": "GPL-3.0",
+  "version": "1.1.2",
+  "updated": "2026-08-20",
+  "release_url": "https://github.com/FoedusProgramme/Gramophone/releases/tag/1.1.2",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
+ },
+ "retro-music": {
+  "stars": 5452,
+  "license": "GPL-3.0",
+  "version": "v7.0.3",
+  "updated": "2026-08-13",
+  "release_url": "https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases/tag/v7.0.3",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-01",
+  "no_release": false
+ },
+ "radiodroid": {
+  "stars": 1097,
+  "license": "GPL-3.0",
+  "version": "0.86",
+  "updated": "2023-09-28",
+  "release_url": "https://github.com/segler-alex/RadioDroid/releases/tag/0.86",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2024-06-26",
+  "no_release": false
+ },
+ "voice-audiobook": {
+  "stars": 3445,
+  "license": "GPL-3.0",
+  "version": "26.12.5-5449966",
+  "updated": "2026-12-10",
+  "release_url": "https://github.com/PaulWoitaschek/Voice/releases/tag/26.12.5-5449966",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
+ },
+ "auxio": {
+  "stars": 4624,
+  "license": "GPL-3.0",
+  "version": "v4.1.5",
+  "updated": "2026-08-04",
+  "release_url": "https://github.com/OxygenCobalt/Auxio/releases/tag/v4.1.5",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-15",
+  "no_release": false
+ },
+ "phonograph-plus": {
+  "stars": 755,
+  "license": "GPL-3.0",
+  "version": "v2.0.3",
+  "updated": "2026-12-10",
+  "release_url": "https://github.com/chr56/Phonograph_Plus/releases/tag/v2.0.3",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
+ },
+ "podcini": {
+  "stars": 241,
+  "license": "GPL-3.0",
+  "version": "7.3.5",
+  "updated": "2025-01-13",
+  "release_url": "https://github.com/XilinJia/Podcini/releases/tag/7.3.5",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2025-01-15",
+  "no_release": false
+ },
+ "symphony": {
+  "stars": 1730,
+  "license": "AGPL-3.0",
+  "version": "v2024.12.115",
+  "updated": "2024-12-14",
+  "release_url": "https://github.com/zyrouge/symphony/releases/tag/v2024.12.115",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-10-02",
+  "no_release": false
+ },
+ "vanilla-music": {
+  "stars": 1364,
   "license": "GPL-3.0",
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-26",
+  "no_release": true,
+  "pushed_at": "2024-07-15"
+ },
+ "piliplus": {
+  "stars": 22672,
+  "license": "GPL-3.0",
+  "version": "2.2.1",
+  "updated": "2026-11-14",
+  "release_url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "bilipai": {
-  "stars": 5700,
+  "stars": 6009,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v0.15.4",
+  "updated": "2026-12-25",
+  "release_url": "https://github.com/jay3-yy/BiliPai/releases/tag/v0.15.4",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "kazumi": {
-  "stars": 46000,
+  "stars": 46991,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "2.5.1",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/Predidit/Kazumi/releases/tag/2.5.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "animeko": {
-  "stars": 23000,
+  "stars": 22837,
   "license": "AGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v6.4.1",
+  "updated": "2026-11-18",
+  "release_url": "https://github.com/open-ani/animeko/releases/tag/v6.4.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "wholphin": {
-  "stars": 3500,
+  "stars": 3566,
   "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v1.1.2",
+  "updated": "2026-11-20",
+  "release_url": "https://github.com/damontecres/Wholphin/releases/tag/v1.1.2",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "streamyfin": {
-  "stars": 5400,
+  "stars": 5456,
   "license": "MPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v0.55.2",
+  "updated": "2026-10-16",
+  "release_url": "https://github.com/streamyfin/streamyfin/releases/tag/v0.55.2",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "fladder": {
-  "stars": 2800,
+  "stars": 2798,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v0.12.1",
+  "updated": "2026-11-20",
+  "release_url": "https://github.com/DonutWare/Fladder/releases/tag/v0.12.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-04",
+  "no_release": false
  },
  "universal-media-server": {
-  "stars": 2700,
+  "stars": 2690,
   "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "15.10.0",
+  "updated": "2026-11-01",
+  "release_url": "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/tag/15.10.0",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "gerbera": {
-  "stars": 1400,
+  "stars": 1419,
   "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v3.3.0",
+  "updated": "2026-09-20",
+  "release_url": "https://github.com/gerbera/gerbera/releases/tag/v3.3.0",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "castbay": {
-  "stars": 130,
+  "stars": 156,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v1.15.1",
+  "updated": "2026-12-23",
+  "release_url": "https://github.com/weenas/castbay/releases/tag/v1.15.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "bazarr": {
-  "stars": 4500,
+  "stars": 4528,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v1.6.3",
+  "updated": "2026-12-13",
+  "release_url": "https://github.com/morpheus65535/bazarr/releases/tag/v1.6.3",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "subtitle-edit": {
-  "stars": 15000,
+  "stars": 15458,
   "license": "MIT",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v5.5.0",
+  "updated": "2026-12-19",
+  "release_url": "https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "audiobookshelf-server": {
-  "stars": 15000,
+  "stars": 15451,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v3.0.1",
+  "updated": "2026-12-22",
+  "release_url": "https://github.com/audiobookshelf/audiobookshelf/releases/tag/v3.0.1",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "seerr": {
-  "stars": 13500,
+  "stars": 13625,
   "license": "MIT",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v3.5.2",
+  "updated": "2026-11-12",
+  "release_url": "https://github.com/seerr-team/seerr/releases/tag/v3.5.2",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "swiftfin": {
-  "stars": 4000,
+  "stars": 4355,
   "license": "MPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "1.7.2",
+  "updated": "2026-12-15",
+  "release_url": "https://github.com/jellyfin/Swiftfin/releases/tag/1.7.2",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "shairport-sync": {
-  "stars": 9100,
+  "stars": 9093,
   "license": "MIT-style",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "5.9",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/mikebrady/shairport-sync/releases/tag/5.9",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "iina": {
-  "stars": 47500,
+  "stars": 47688,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v1.5.2",
+  "updated": "2026-11-29",
+  "release_url": "https://github.com/iina/iina/releases/tag/v1.5.2",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "komga": {
   "stars": 6900,
   "license": "MIT",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "1.30.3",
+  "updated": "2026-12-08",
+  "release_url": "https://github.com/gotson/komga/releases/tag/1.30.3",
+  "synced_at": "2026-12-26",
+  "no_release": false
  },
  "owntv": {
-  "stars": 1000,
+  "stars": 1055,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v5.2.3",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/ahXN00/OwnTV/releases/tag/v5.2.3",
+  "synced_at": "2026-12-26",
+  "no_release": false,
+  "pushed_at": "2026-12-25"
  },
  "iptvnator": {
-  "stars": 8000,
+  "stars": 8188,
   "license": "MIT",
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25"
  },
  "threadfin": {
-  "stars": 1800,
+  "stars": 1791,
   "license": "MIT",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "1.2.37",
+  "updated": "2025-09-11",
+  "release_url": "https://github.com/Threadfin/Threadfin/releases/tag/1.2.37",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2025-10-03",
+  "no_release": false
  },
  "dispatcharr": {
   "stars": 4600,
   "license": "AGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v0.35.0",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/Dispatcharr/Dispatcharr/releases/tag/v0.35.0",
+  "synced_at": "2026-12-26",
+  "no_release": false
  },
  "obs-studio": {
   "stars": 81000,
@@ -1095,391 +1466,487 @@
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-26"
  },
  "mediamtx": {
-  "stars": 21000,
+  "stars": 21005,
   "license": "MIT",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v1.23.0",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/bluenviron/mediamtx/releases/tag/v1.23.0",
+  "synced_at": "2026-12-26",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "xtra": {
-  "stars": 2400,
+  "stars": 2416,
   "license": "AGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "latest",
+  "updated": "2026-12-01",
+  "release_url": "https://github.com/crackededed/Xtra/releases/tag/latest",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-01",
+  "no_release": false
  },
  "rustdesk": {
-  "stars": 135000,
+  "stars": 137736,
   "license": "AGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "1.5.5",
+  "updated": "2026-12-08",
+  "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "avnc": {
-  "stars": 1200,
-  "license": "GPL-3.0-or-later",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "stars": 1238,
+  "license": "GPL-3.0",
+  "version": "v3.3.1",
+  "updated": "2026-08-05",
+  "release_url": "https://github.com/gujjwal00/avnc/releases/tag/v3.3.1",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-09-12",
+  "no_release": false
  },
  "droidvnc-ng": {
-  "stars": 2500,
+  "stars": 2499,
   "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v2.22.3",
+  "updated": "2026-11-13",
+  "release_url": "https://github.com/bk138/droidVNC-NG/releases/tag/v2.22.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-09",
+  "no_release": false
  },
  "deskflow": {
-  "stars": 32000,
-  "license": "GPL-2.0 (with OpenSSL exception)",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "stars": 32945,
+  "license": "GPL-2.0",
+  "version": "v1.27.0",
+  "updated": "2026-10-01",
+  "release_url": "https://github.com/deskflow/deskflow/releases/tag/v1.27.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "wifi-analyzer": {
-  "stars": 5200,
+  "stars": 5213,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "V3.3.1-F-DROID",
+  "updated": "2026-07-01",
+  "release_url": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/releases/tag/V3.3.1-F-DROID",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-19",
+  "no_release": false
  },
  "iperf3": {
-  "stars": 8900,
+  "stars": 8967,
   "license": "BSD-3-Clause",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "3.22.2",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/esnet/iperf/releases/tag/3.22.2",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "librespeed": {
-  "stars": 15000,
+  "stars": 15412,
   "license": "LGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v6.3.3",
+  "updated": "2026-12-14",
+  "release_url": "https://github.com/librespeed/speedtest/releases/tag/v6.3.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-18",
+  "no_release": false
  },
  "croc": {
-  "stars": 41000,
+  "stars": 41275,
   "license": "MIT",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v11.7.5",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/schollz/croc/releases/tag/v11.7.5",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "magic-wormhole": {
-  "stars": 23000,
+  "stars": 23182,
   "license": "MIT",
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-22",
+  "no_release": true
  },
  "syncthing": {
-  "stars": 92000,
+  "stars": 92189,
   "license": "MPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v2.2.0",
+  "updated": "2026-12-08",
+  "release_url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "handbrake": {
-  "stars": 25000,
+  "stars": 25575,
   "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "1.12.0",
+  "updated": "2026-12-20",
+  "release_url": "https://github.com/HandBrake/HandBrake/releases/tag/1.12.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "losslesscut": {
-  "stars": 47000,
+  "stars": 47622,
   "license": "GPL-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v3.70.2",
+  "updated": "2026-10-28",
+  "release_url": "https://github.com/mifi/lossless-cut/releases/tag/v3.70.2",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-16",
+  "no_release": false
  },
  "home-assistant": {
-  "stars": 93000,
+  "stars": 93294,
   "license": "Apache-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "2026.12.3",
+  "updated": "2026-12-19",
+  "release_url": "https://github.com/home-assistant/core/releases/tag/2026.12.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "duplicati": {
-  "stars": 15000,
+  "stars": 15372,
   "license": "MIT (core; small proprietary directory in repo)",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v2.4.1.2_stable_2026-11-30",
+  "updated": "2026-11-30",
+  "release_url": "https://github.com/duplicati/duplicati/releases/tag/v2.4.1.2_stable_2026-11-30",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "kopia": {
-  "stars": 15000,
+  "stars": 15188,
   "license": "Apache-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v0.23.1",
+  "updated": "2026-06-16",
+  "release_url": "https://github.com/kopia/kopia/releases/tag/v0.23.1",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "restic": {
-  "stars": 38000,
+  "stars": 38234,
   "license": "BSD-2-Clause",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v0.20.0",
+  "updated": "2026-11-19",
+  "release_url": "https://github.com/restic/restic/releases/tag/v0.20.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "seafile-server": {
-  "stars": 15000,
+  "stars": 15568,
   "license": "AGPL-3.0 core / Apache-2.0 web UI (community edition)",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v9.0.5",
+  "updated": "2024-02-27",
+  "release_url": "https://github.com/haiwen/seafile/releases/tag/v9.0.5",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-15",
+  "no_release": false
  },
  "nextcloud-server": {
-  "stars": 38000,
+  "stars": 38042,
   "license": "AGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v35.0.4",
+  "updated": "2026-12-10",
+  "release_url": "https://github.com/nextcloud/server/releases/tag/v35.0.4",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "photoprism": {
-  "stars": 40000,
+  "stars": 40578,
   "license": "AGPL-3.0 (community edition; Plus features paid)",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "261223-0b3d1d45a",
+  "updated": "2026-12-23",
+  "release_url": "https://github.com/photoprism/photoprism/releases/tag/261223-0b3d1d45a",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "librera-reader": {
-  "stars": 2000,
+  "stars": 5200,
   "license": "GPL-3.0-or-later",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "10.3.1",
+  "updated": "2026-12-16",
+  "release_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.3.1",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "calibre-web": {
-  "stars": 18600,
+  "stars": 18748,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "0.6.28",
+  "updated": "2026-12-13",
+  "release_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.28",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-13",
+  "no_release": false
  },
  "kavita": {
-  "stars": 12300,
+  "stars": 12393,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v0.9.2",
+  "updated": "2026-12-17",
+  "release_url": "https://github.com/Kareadita/Kavita/releases/tag/v0.9.2",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "stirling-pdf": {
-  "stars": 98000,
+  "stars": 99928,
   "license": "MIT core (open-core; some directories under separate terms)",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v3.6.3",
+  "updated": "2026-12-24",
+  "release_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "simple-tv-launcher": {
   "stars": 114,
   "license": "Apache-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v2.0.2",
+  "updated": "2026-10-28",
+  "release_url": "https://github.com/alescdb/LauncherTV/releases/tag/v2.0.2",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-10-28",
+  "no_release": false
  },
  "leankeyboard": {
-  "stars": 360,
+  "stars": 422,
   "license": "MIT",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "6.1.31",
+  "updated": "2025-04-22",
+  "release_url": "https://github.com/yuliskov/LeanKeyboard/releases/tag/6.1.31",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-02-12",
+  "no_release": false
  },
  "fcitx5-android": {
-  "stars": 6023,
+  "stars": 6064,
   "license": "LGPL-2.1",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "0.1.3",
+  "updated": "2026-07-26",
+  "release_url": "https://github.com/fcitx5-android/fcitx5-android/releases/tag/0.1.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "aurora-store": {
-  "stars": 3439,
+  "stars": 3570,
   "license": "GPL-3.0",
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": true
  },
  "neo-store": {
-  "stars": 5852,
-  "license": "GPL-3.0-or-later",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "stars": 5929,
+  "license": "GPL-3.0",
+  "version": "1.3.3",
+  "updated": "2026-10-23",
+  "release_url": "https://github.com/NeoApplications/Neo-Store/releases/tag/1.3.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-06",
+  "no_release": false
  },
  "canta": {
-  "stars": 8502,
+  "stars": 8834,
   "license": "LGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v4.1.0",
+  "updated": "2026-10-29",
+  "release_url": "https://github.com/samolego/Canta/releases/tag/v4.1.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-23",
+  "no_release": false
  },
  "shelter": {
-  "stars": 3716,
+  "stars": 3776,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "1.6",
+  "updated": "2020-09-29",
+  "release_url": "https://github.com/PeterCxy/Shelter/releases/tag/1.6",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-09-27",
+  "no_release": false
  },
  "neo-backup": {
-  "stars": 3976,
+  "stars": 3995,
   "license": "AGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "8.4.0-1",
+  "updated": "2026-11-27",
+  "release_url": "https://github.com/NeoApplications/Neo-Backup/releases/tag/8.4.0-1",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-08",
+  "no_release": false
  },
  "vector": {
-  "stars": 13586,
+  "stars": 13701,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v2.2",
+  "updated": "2026-08-04",
+  "release_url": "https://github.com/JingMatrix/Vector/releases/tag/v2.2",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-21",
+  "no_release": false
  },
  "mmrl": {
-  "stars": 2300,
+  "stars": 2335,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v34412",
+  "updated": "2026-12-13",
+  "release_url": "https://github.com/MMRLApp/MMRL/releases/tag/v34412",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-13",
+  "no_release": false
  },
  "key-mapper": {
-  "stars": 2937,
+  "stars": 2963,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v4.7.3",
+  "updated": "2026-12-17",
+  "release_url": "https://github.com/keymapperorg/KeyMapper/releases/tag/v4.7.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-22",
+  "no_release": false
  },
  "trackercontrol": {
-  "stars": 2795,
+  "stars": 2815,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "2026110101",
+  "updated": "2026-11-01",
+  "release_url": "https://github.com/TrackerControl/tracker-control-android/releases/tag/2026110101",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "no_release": false
  },
  "invizible-pro": {
-  "stars": 2929,
-  "license": "GPL-3.0-or-later",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "stars": 2951,
+  "license": "GPL-3.0",
+  "version": "v2.8.0-beta",
+  "updated": "2026-12-24",
+  "release_url": "https://github.com/Gedsh/InviZible/releases/tag/v2.8.0-beta",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "bitwarden": {
-  "stars": 9793,
+  "stars": 9850,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v2026.12.0-bwpm",
+  "updated": "2026-12-11",
+  "release_url": "https://github.com/bitwarden/android/releases/tag/v2026.12.0-bwpm",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "keepassdx": {
-  "stars": 7910,
-  "license": "GPL-3.0-or-later",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "stars": 7989,
+  "license": "GPL-3.0",
+  "version": "4.6.3",
+  "updated": "2026-12-24",
+  "release_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "aegis": {
-  "stars": 13810,
+  "stars": 13938,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v3.4.3",
+  "updated": "2026-09-06",
+  "release_url": "https://github.com/beemdevelopment/Aegis/releases/tag/v3.4.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-11-27",
+  "no_release": false
  },
  "breezy-weather": {
-  "stars": 12358,
+  "stars": 12557,
   "license": "LGPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v6.2.3",
+  "updated": "2026-12-16",
+  "release_url": "https://github.com/breezy-weather/breezy-weather/releases/tag/v6.2.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "fossify-clock": {
-  "stars": 745,
+  "stars": 748,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "1.6.0",
+  "updated": "2026-01-30",
+  "release_url": "https://github.com/FossifyOrg/Clock/releases/tag/1.6.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "muzei": {
-  "stars": 4981,
+  "stars": 4987,
   "license": "Apache-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "api3.4.2",
+  "updated": "2024-06-16",
+  "release_url": "https://github.com/muzei/muzei/releases/tag/api3.4.2",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-24",
+  "no_release": false
  },
  "ankidroid": {
-  "stars": 12470,
+  "stars": 12548,
   "license": "GPL-3.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v2.25.3",
+  "updated": "2026-10-17",
+  "release_url": "https://github.com/ankidroid/Anki-Android/releases/tag/v2.25.3",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "gcompris": {
-  "stars": 63,
+  "stars": 65,
   "license": "AGPL-3.0-only",
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-25",
+  "no_release": true
  },
  "kiwix": {
-  "stars": 1598,
-  "license": "GPL-3.0-or-later",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "stars": 1619,
+  "license": "GPL-3.0",
+  "version": "4.1.0",
+  "updated": "2026-12-25",
+  "release_url": "https://github.com/kiwix/kiwix-android/releases/tag/4.1.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2026-12-25",
+  "no_release": false
  },
  "opentracks": {
-  "stars": 1401,
+  "stars": 1403,
   "license": "Apache-2.0",
-  "version": "",
-  "updated": "",
-  "release_url": "",
-  "synced_at": ""
+  "version": "v4.22.0",
+  "updated": "2025-08-24",
+  "release_url": "https://github.com/OpenTracksApp/OpenTracks/releases/tag/v4.22.0",
+  "synced_at": "2026-12-27",
+  "pushed_at": "2025-08-24",
+  "no_release": false
  },
  "fitotrack": {
   "stars": 0,
@@ -1487,24 +1954,632 @@
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-27",
+  "no_release": true
  },
  "gadgetbridge": {
-  "stars": 4600,
+  "stars": 4630,
   "license": "AGPL-3.0",
   "version": "",
   "updated": "",
   "release_url": "",
-  "synced_at": ""
+  "synced_at": "2026-12-27",
+  "pushed_at": "2024-12-23",
+  "no_release": true
  },
  "cupo-x": {
-  "stars": 370,
+  "stars": 461,
   "license": "MIT",
-  "pushed_at": "2026-12-17",
-  "version": "v1.0.29",
-  "updated": "2026-12-17",
-  "release_url": "https://github.com/kbykb/CupO-X/releases/tag/v1.0.29",
+  "pushed_at": "2026-12-24",
+  "version": "v1.0.34",
+  "updated": "2026-12-24",
+  "release_url": "https://github.com/kbykb/CupO-X/releases/tag/v1.0.34",
   "no_release": false,
-  "synced_at": "2026-12-22"
+  "synced_at": "2026-12-25"
+ },
+ "xiugou-tv": {
+  "stars": 688,
+  "version": "v1.6.0",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-21",
+  "synced_at": "2026-12-26",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/qfw66/xiugou-tv/releases/tag/v1.6.0",
+  "no_release": false
+ },
+ "vlc-ios": {
+  "stars": 1350,
+  "license": "开源许可证",
+  "pushed_at": "2026-12-27",
+  "version": "",
+  "release_url": "",
+  "no_release": true,
+  "synced_at": "2026-12-27"
+ },
+ "moonlight-ios": {
+  "stars": 1765,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "",
+  "release_url": "",
+  "no_release": true,
+  "synced_at": "2026-12-27"
+ },
+ "provenance": {
+  "stars": 6448,
+  "license": "开源许可证",
+  "pushed_at": "2026-12-26",
+  "version": "3.3.0",
+  "updated": "2026-03-14",
+  "release_url": "https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0",
+  "no_release": false,
+  "assets": [
+   "Provenance-3.3.0-iOS.ipa",
+   "Provenance-3.3.0-tvOS.ipa"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "yattee": {
+  "stars": 3886,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-10-31",
+  "version": "v1.5.1",
+  "updated": "2024-01-28",
+  "release_url": "https://github.com/yattee/yattee/releases/tag/v1.5.1",
+  "no_release": false,
+  "assets": [
+   "Yattee-1.5.1-iOS.ipa",
+   "Yattee-1.5.1-macOS.zip",
+   "Yattee-1.5.1-tvOS.ipa"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "plozz": {
+  "stars": 270,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "release/079.5",
+  "updated": "2026-12-22",
+  "release_url": "https://github.com/brandomoore/Plozz/releases/tag/release/079.5",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "stingray": {
+  "stars": 247,
+  "license": "MIT",
+  "pushed_at": "2026-12-18",
+  "version": "v1.4.0",
+  "updated": "2026-09-23",
+  "release_url": "https://github.com/benjaminRoberts01375/Stingray/releases/tag/v1.4.0",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "strimr": {
+  "stars": 181,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-17",
+  "version": "1.3.3",
+  "updated": "2026-11-11",
+  "release_url": "https://github.com/wunax/strimr/releases/tag/1.3.3",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "bro-iptv-player": {
+  "stars": 193,
+  "license": "MIT",
+  "pushed_at": "2026-11-02",
+  "version": "v1.2.0",
+  "updated": "2026-11-02",
+  "release_url": "https://github.com/mikehouse/Apple-TV-Player/releases/tag/v1.2.0",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "smarttube-ios": {
+  "stars": 654,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-22",
+  "version": "",
+  "release_url": "",
+  "no_release": true,
+  "synced_at": "2026-12-27"
+ },
+ "delta": {
+  "stars": 6339,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-10",
+  "version": "v1.6",
+  "updated": "2024-07-11",
+  "release_url": "https://github.com/rileytestut/Delta/releases/tag/v1.6",
+  "no_release": false,
+  "assets": [
+   "Delta_1_6.ipa"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "xplayer": {
+  "stars": 245,
+  "license": "MIT",
+  "pushed_at": "2026-12-24",
+  "version": "2.7.0",
+  "updated": "2026-11-21",
+  "release_url": "https://github.com/TNT-Likely/xplayer/releases/tag/2.7.0",
+  "no_release": false,
+  "assets": [
+   "xplayer-2.7.0-armeabi-v7a.apk",
+   "xplayer-2.7.0-iphoneos.app.zip",
+   "xplayer-2.7.0-universal.apk",
+   "xplayer-2.7.0-unsigned.ipa",
+   "xplayer-2.7.0-windows-x64-portable.zip",
+   "xplayer-2.7.0-windows-x64-setup.exe",
+   "xplayer-2.7.0-x86_64.apk",
+   "xplayer-2.7.0.aab",
+   "xplayer-2.7.0.apk",
+   "xplayer-linux-x64.tar.gz",
+   "xplayer-macos.dmg",
+   "xplayer-macos.zip"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "amperfy": {
+  "stars": 1906,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-11-17",
+  "version": "v2.1.1",
+  "updated": "2026-08-13",
+  "release_url": "https://github.com/BLeeEZ/amperfy/releases/tag/v2.1.1",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "pocket-casts-ios": {
+  "stars": 1847,
+  "license": "MPL-2.0",
+  "pushed_at": "2026-12-23",
+  "version": "8.26.3",
+  "updated": "2026-12-16",
+  "release_url": "https://github.com/Automattic/pocket-casts-ios/releases/tag/8.26.3",
+  "no_release": false,
+  "assets": [
+   "pocket-casts.xcarchive.zip"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "bookplayer": {
+  "stars": 2308,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "6.1.0",
+  "updated": "2026-12-15",
+  "release_url": "https://github.com/TortugaPower/BookPlayer/releases/tag/6.1.0",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "nextcloud-ios": {
+  "stars": 2592,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "35.3.1",
+  "updated": "2026-12-10",
+  "release_url": "https://github.com/nextcloud/ios/releases/tag/35.3.1",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "utm": {
+  "stars": 37646,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-18",
+  "version": "v5.0.9-2",
+  "updated": "2026-11-18",
+  "release_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.9-2",
+  "no_release": false,
+  "assets": [
+   "UTM-HV.ipa",
+   "UTM-Remote-visionOS.ipa",
+   "UTM-Remote.ipa",
+   "UTM-SE-visionOS.ipa",
+   "UTM-SE.ipa",
+   "UTM-visionOS.ipa",
+   "UTM.deb",
+   "UTM.dmg",
+   "UTM.ipa"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "vlc-desktop": {
+  "stars": 20968,
+  "license": "GPL-2.0",
+  "pushed_at": "2026-12-27",
+  "version": "",
+  "release_url": "",
+  "no_release": true,
+  "synced_at": "2026-12-27"
+ },
+ "mpc-hc": {
+  "stars": 16512,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-25",
+  "version": "2.8.7",
+  "updated": "2026-12-17",
+  "release_url": "https://github.com/clsid2/mpc-hc/releases/tag/2.8.7",
+  "no_release": false,
+  "assets": [
+   "MPC-HC.2.8.7.x64.exe",
+   "MPC-HC.2.8.7.x64.zip",
+   "MPC-HC.2.8.7.x86.exe",
+   "MPC-HC.2.8.7.x86.zip"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "smplayer": {
+  "stars": 1102,
+  "license": "GPL-2.0",
+  "pushed_at": "2026-12-27",
+  "version": "v26.8.29",
+  "updated": "2026-08-30",
+  "release_url": "https://github.com/smplayer-dev/smplayer/releases/tag/v26.8.29",
+  "no_release": false,
+  "assets": [
+   "smplayer-26.8.29-1.fc34.x86_64.rpm",
+   "smplayer-26.8.29-1.opensuse.x86_64.rpm",
+   "smplayer-26.8.29-arm64-qt5.dmg",
+   "smplayer-26.8.29-arm64-qt6.dmg",
+   "smplayer-26.8.29-sdk5.12.flatpak",
+   "smplayer-26.8.29-sdk5.15.flatpak",
+   "smplayer-26.8.29-win32-qt5.6-unsigned.exe",
+   "smplayer-26.8.29-x64-noyt.exe",
+   "smplayer-26.8.29-x64-qt5.6-unsigned.exe",
+   "smplayer-26.8.29-x64-unsigned.exe",
+   "smplayer-26.8.29-x86_64-qt5.dmg",
+   "smplayer-26.8.29-x86_64-qt6.dmg",
+   "SMPlayer-26.8.29-x86_64.AppImage",
+   "smplayer-26.8.29.tar.bz2",
+   "smplayer-portable-26.8.29.0-win32-qt5.6.7z",
+   "smplayer-portable-26.8.29.0-x64-qt5.6.7z",
+   "smplayer-portable-26.8.29.0-x64-qt6.7z",
+   "smplayer-portable-26.8.29.0-x64.7z",
+   "smplayer_26.8.29-1.debian-bookworm_amd64.deb",
+   "smplayer_26.8.29-1.debian-bullseye_amd64.deb",
+   "smplayer_26.8.29-1.debian-buster_amd64.deb",
+   "smplayer_26.8.29-1.debian-trixie_amd64.deb",
+   "smplayer_26.8.29-1.debian-trixie_arm64.deb",
+   "smplayer_26.8.29-1.ubuntu-jammy_amd64.deb",
+   "smplayer_26.8.29-1.ubuntu-noble_amd64.deb",
+   "smplayer_26.8.29-1.ubuntu-resolute_amd64.deb",
+   "smplayer_26.8.29_amd64.snap"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "qmplay2": {
+  "stars": 1215,
+  "license": "LGPL-3.0",
+  "pushed_at": "2026-12-25",
+  "version": "26.12.21",
+  "updated": "2026-12-21",
+  "release_url": "https://github.com/zaps166/QMPlay2/releases/tag/26.12.21",
+  "no_release": false,
+  "assets": [
+   "QMPlay2-macOS-26.12.21.dmg",
+   "QMPlay2-src-26.12.21.tar.xz",
+   "QMPlay2-Win32-26.12.21-qt5.exe",
+   "QMPlay2-Win64-26.12.21-portable.7z",
+   "QMPlay2-Win64-26.12.21-qt5-portable.7z",
+   "QMPlay2-Win64-26.12.21-qt5.exe",
+   "QMPlay2-Win64-26.12.21.exe"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "jellyfin-desktop": {
+  "stars": 6230,
+  "license": "GPL-2.0",
+  "pushed_at": "2026-12-20",
+  "version": "v1.12.0",
+  "updated": "2025-03-20",
+  "release_url": "https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0",
+  "no_release": false,
+  "assets": [
+   "jellyfin-media-player_1.12.0-bookworm.deb",
+   "jellyfin-media-player_1.12.0-jammy.deb",
+   "jellyfin-media-player_1.12.0-noble.deb",
+   "jellyfin-media-player_1.12.0-oracular.deb",
+   "jellyfin-media-player_1.12.0-trixie.deb",
+   "JellyfinMediaPlayer-1.12.0-AppleSilicon.dmg",
+   "JellyfinMediaPlayer-1.12.0-Intel.dmg",
+   "JellyfinMediaPlayer-1.12.0-windows-x64-legacy.exe",
+   "JellyfinMediaPlayer-1.12.0-windows-x64.exe",
+   "JellyfinMediaPlayer-1.12.0-windows-x86.exe"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "tunarr": {
+  "stars": 2802,
+  "license": "Zlib",
+  "pushed_at": "2026-12-26",
+  "version": "v2026.12.1",
+  "updated": "2026-12-17",
+  "release_url": "https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.12.1",
+  "no_release": false,
+  "assets": [
+   "tunarr-v2026.12.1-linux-arm64.tar.gz",
+   "tunarr-v2026.12.1-linux-x64.tar.gz",
+   "Tunarr-v2026.12.1-macos-arm64.dmg",
+   "Tunarr-v2026.12.1-macos-x64.dmg",
+   "tunarr-v2026.12.1-win-x64.zip"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "moonlight-qt": {
+  "stars": 20539,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "v6.2.0",
+  "updated": "2026-10-04",
+  "release_url": "https://github.com/moonlight-stream/moonlight-qt/releases/tag/v6.2.0",
+  "no_release": false,
+  "assets": [
+   "Moonlight-6.2.0-x86_64.AppImage",
+   "Moonlight-6.2.0.dmg",
+   "Moonlight-SteamLink-6.2.0.zip",
+   "MoonlightPortable-arm64-6.2.0.zip",
+   "MoonlightPortable-x64-6.2.0.zip",
+   "MoonlightSetup-6.2.0.exe",
+   "MoonlightSrc-6.2.0.tar.gz"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "chiaki-ng": {
+  "stars": 3623,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-26",
+  "version": "v1.10.1",
+  "updated": "2026-11-03",
+  "release_url": "https://github.com/chiaki-ng/chiaki-ng/releases/tag/v1.10.1",
+  "no_release": false,
+  "assets": [
+   "chiaki-ng-macos_arm64-Release.dmg",
+   "chiaki-ng-win_arm64-MSYS2-installer.exe",
+   "chiaki-ng-win_arm64-MSYS2-portable-1.10.1.zip",
+   "chiaki-ng-win_x64-MSYS2-installer.exe",
+   "chiaki-ng-win_x64-MSYS2-portable-1.10.1.zip",
+   "chiaki-ng.AppImage_arm64",
+   "chiaki-ng.AppImage_x86_64"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "open-video-downloader": {
+  "stars": 9961,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-10-31",
+  "version": "app-v3.2.1",
+  "updated": "2026-07-05",
+  "release_url": "https://github.com/jely2002/youtube-dl-gui/releases/tag/app-v3.2.1",
+  "no_release": false,
+  "assets": [
+   "latest.json",
+   "Open.Video.Downloader-3.2.1-1.aarch64.rpm",
+   "Open.Video.Downloader-3.2.1-1.aarch64.rpm.sig",
+   "Open.Video.Downloader-3.2.1-1.x86_64.rpm",
+   "Open.Video.Downloader-3.2.1-1.x86_64.rpm.sig",
+   "Open.Video.Downloader_3.2.1_aarch64.AppImage",
+   "Open.Video.Downloader_3.2.1_aarch64.AppImage.sig",
+   "Open.Video.Downloader_3.2.1_aarch64.dmg",
+   "Open.Video.Downloader_3.2.1_amd64.AppImage",
+   "Open.Video.Downloader_3.2.1_amd64.AppImage.sig",
+   "Open.Video.Downloader_3.2.1_amd64.deb",
+   "Open.Video.Downloader_3.2.1_amd64.deb.sig",
+   "Open.Video.Downloader_3.2.1_arm64-portable.zip",
+   "Open.Video.Downloader_3.2.1_arm64-setup.exe",
+   "Open.Video.Downloader_3.2.1_arm64-setup.exe.sig",
+   "Open.Video.Downloader_3.2.1_arm64.deb",
+   "Open.Video.Downloader_3.2.1_arm64.deb.sig",
+   "Open.Video.Downloader_3.2.1_x64-portable.zip",
+   "Open.Video.Downloader_3.2.1_x64-setup.exe",
+   "Open.Video.Downloader_3.2.1_x64-setup.exe.sig",
+   "Open.Video.Downloader_3.2.1_x64.dmg",
+   "Open.Video.Downloader_aarch64.app.tar.gz",
+   "Open.Video.Downloader_aarch64.app.tar.gz.sig",
+   "Open.Video.Downloader_x64.app.tar.gz",
+   "Open.Video.Downloader_x64.app.tar.gz.sig"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "nextcloud-desktop": {
+  "stars": 4013,
+  "license": "GPL-2.0",
+  "pushed_at": "2026-12-27",
+  "version": "v35.0.7",
+  "updated": "2026-12-22",
+  "release_url": "https://github.com/nextcloud/desktop/releases/tag/v35.0.7",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "cryptomator": {
+  "stars": 16779,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-23",
+  "version": "1.20.0",
+  "updated": "2026-12-17",
+  "release_url": "https://github.com/cryptomator/cryptomator/releases/tag/1.20.0",
+  "no_release": false,
+  "assets": [
+   "cryptomator-1.20.0-aarch64.AppImage",
+   "cryptomator-1.20.0-aarch64.AppImage.asc",
+   "cryptomator-1.20.0-aarch64.AppImage.cdx.json",
+   "cryptomator-1.20.0-aarch64.AppImage.cdx.json.asc",
+   "cryptomator-1.20.0-aarch64.AppImage.zsync",
+   "cryptomator-1.20.0-aarch64.AppImage.zsync.asc",
+   "Cryptomator-1.20.0-arm64.dmg",
+   "Cryptomator-1.20.0-arm64.dmg.asc",
+   "Cryptomator-1.20.0-arm64.dmg.cdx.json",
+   "Cryptomator-1.20.0-arm64.dmg.cdx.json.asc",
+   "Cryptomator-1.20.0-x64.dmg",
+   "Cryptomator-1.20.0-x64.dmg.asc",
+   "Cryptomator-1.20.0-x64.dmg.cdx.json",
+   "Cryptomator-1.20.0-x64.dmg.cdx.json.asc",
+   "Cryptomator-1.20.0-x64.exe",
+   "Cryptomator-1.20.0-x64.exe.asc",
+   "Cryptomator-1.20.0-x64.exe.cdx.json",
+   "Cryptomator-1.20.0-x64.exe.cdx.json.asc",
+   "Cryptomator-1.20.0-x64.msi",
+   "Cryptomator-1.20.0-x64.msi.asc",
+   "Cryptomator-1.20.0-x64.msi.cdx.json",
+   "Cryptomator-1.20.0-x64.msi.cdx.json.asc",
+   "cryptomator-1.20.0-x86_64.AppImage",
+   "cryptomator-1.20.0-x86_64.AppImage.asc",
+   "cryptomator-1.20.0-x86_64.AppImage.cdx.json",
+   "cryptomator-1.20.0-x86_64.AppImage.cdx.json.asc",
+   "cryptomator-1.20.0-x86_64.AppImage.zsync",
+   "cryptomator-1.20.0-x86_64.AppImage.zsync.asc",
+   "cryptomator-1.20.0.tar.gz.asc"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "backrest": {
+  "stars": 8291,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-21",
+  "version": "v1.15.1",
+  "updated": "2026-12-11",
+  "release_url": "https://github.com/garethgeorge/backrest/releases/tag/v1.15.1",
+  "no_release": false,
+  "assets": [
+   "Backrest-macOS-arm64.app.zip",
+   "Backrest-macOS-x86_64.app.zip",
+   "BackrestSetup-x86_64.exe",
+   "backrest_1.15.1_checksums.txt",
+   "backrest_Darwin_arm64.tar.gz",
+   "backrest_Darwin_x86_64.tar.gz",
+   "backrest_Freebsd_arm64.tar.gz",
+   "backrest_Freebsd_x86_64.tar.gz",
+   "backrest_Linux_arm64.tar.gz",
+   "backrest_Linux_armv6.tar.gz",
+   "backrest_Linux_armv7.tar.gz",
+   "backrest_Linux_i386.tar.gz",
+   "backrest_Linux_x86_64.tar.gz",
+   "backrest_Windows_arm64.zip",
+   "backrest_Windows_x86_64.zip"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "rpcs3": {
+  "stars": 20683,
+  "license": "GPL-2.0",
+  "pushed_at": "2026-12-23",
+  "version": "v0.0.44",
+  "updated": "2026-11-30",
+  "release_url": "https://github.com/RPCS3/rpcs3/releases/tag/v0.0.44",
+  "no_release": false,
+  "assets": [],
+  "synced_at": "2026-12-27"
+ },
+ "pcsx2": {
+  "stars": 16329,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "v2.8.2",
+  "updated": "2026-09-04",
+  "release_url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.8.2",
+  "no_release": false,
+  "assets": [
+   "pcsx2-v2.8.2-linux-appimage-x64-Qt.AppImage",
+   "pcsx2-v2.8.2-linux-flatpak-x64-Qt.flatpak",
+   "pcsx2-v2.8.2-macos-Qt.tar.xz",
+   "pcsx2-v2.8.2-windows-x64-installer.exe",
+   "pcsx2-v2.8.2-windows-x64-Qt-symbols.7z",
+   "pcsx2-v2.8.2-windows-x64-Qt.7z"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "mgba": {
+  "stars": 7742,
+  "license": "MPL-2.0",
+  "pushed_at": "2026-12-27",
+  "version": "0.11.0",
+  "updated": "2026-12-24",
+  "release_url": "https://github.com/mgba-emu/mgba/releases/tag/0.11.0",
+  "no_release": false,
+  "assets": [
+   "mGBA-0.11.0-3ds.7z",
+   "mGBA-0.11.0-appimage-arm64.appimage",
+   "mGBA-0.11.0-appimage-x64.appimage",
+   "mGBA-0.11.0-macos.dmg",
+   "mGBA-0.11.0-switch.7z",
+   "mGBA-0.11.0-ubuntu64-focal.tar.xz",
+   "mGBA-0.11.0-ubuntu64-jammy.tar.xz",
+   "mGBA-0.11.0-ubuntu64-noble.tar.xz",
+   "mGBA-0.11.0-ubuntu64-resolute.tar.xz",
+   "mGBA-0.11.0-ubuntu64-stonking.tar.xz",
+   "mGBA-0.11.0-vita.7z",
+   "mGBA-0.11.0-wii.7z",
+   "mGBA-0.11.0-win32-installer.exe",
+   "mGBA-0.11.0-win32.7z",
+   "mGBA-0.11.0-win64-installer.exe",
+   "mGBA-0.11.0-win64.7z"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "cemu": {
+  "stars": 10367,
+  "license": "MPL-2.0",
+  "pushed_at": "2026-12-22",
+  "version": "v2.6",
+  "updated": "2025-02-06",
+  "release_url": "https://github.com/cemu-project/Cemu/releases/tag/v2.6",
+  "no_release": false,
+  "assets": [
+   "cemu-2.6-macos-12-x64.dmg",
+   "cemu-2.6-ubuntu-22.04-x64.zip",
+   "cemu-2.6-windows-x64.zip",
+   "Cemu-2.6-x86_64.AppImage"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "shotcut": {
+  "stars": 16065,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "v26.11.15",
+  "updated": "2026-11-16",
+  "release_url": "https://github.com/mltframework/shotcut/releases/tag/v26.11.15",
+  "no_release": false,
+  "assets": [
+   "md5sums.txt",
+   "sha256sums.txt",
+   "shotcut-linux-x86_64-26.11.15.AppImage",
+   "shotcut-linux-x86_64-26.11.15.txz",
+   "shotcut-macos-26.11.15.dmg",
+   "shotcut-macos-unsigned-26.11.15.dmg",
+   "shotcut-src-26.11.15.txz",
+   "shotcut-win64-26.11.15.exe",
+   "shotcut-win64-26.11.15.zip",
+   "shotcut-win_ARM-26.11.15.exe",
+   "shotcut-win_ARM-26.11.15.zip"
+  ],
+  "synced_at": "2026-12-27"
+ },
+ "calibre": {
+  "stars": 26878,
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-27",
+  "version": "v9.21.0",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/kovidgoyal/calibre/releases/tag/v9.21.0",
+  "no_release": false,
+  "assets": [
+   "calibre-64bit-9.21.0.msi",
+   "calibre-9.21.0-arm64.txz",
+   "calibre-9.21.0-x86_64.txz",
+   "calibre-9.21.0.dmg",
+   "calibre-9.21.0.tar.xz",
+   "calibre-arm64-9.21.0.msi",
+   "calibre-portable-installer-9.21.0.exe"
+  ],
+  "synced_at": "2026-12-27"
  }
 }
